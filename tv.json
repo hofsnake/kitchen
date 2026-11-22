@@ -2,84 +2,6 @@
   "weekly": [],
   "dated": [
     {
-      "date": "2026-11-14",
-      "time": "6:30pm",
-      "show": "Mavs at Cavaliers",
-      "where": "Local TV"
-    },
-    {
-      "date": "2026-11-15",
-      "time": "5pm",
-      "show": "Mavs at Celtics",
-      "where": "Local TV"
-    },
-    {
-      "date": "2026-11-15",
-      "time": "7pm",
-      "show": "90 Day: The Other Way",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-11-15",
-      "time": "9pm",
-      "show": "Sister Wives",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-11-16",
-      "time": "7pm",
-      "show": "90 Day: Hunt for Love",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-11-16",
-      "time": "8pm",
-      "show": "Between the Sheets",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-11-17",
-      "time": "7pm",
-      "show": "RHONY",
-      "where": "Bravo"
-    },
-    {
-      "date": "2026-11-17",
-      "time": "9pm",
-      "show": "The Golden Life",
-      "where": "E!"
-    },
-    {
-      "date": "2026-11-18",
-      "time": "7pm",
-      "show": "RHOSLC",
-      "where": "Bravo"
-    },
-    {
-      "date": "2026-11-18",
-      "time": "7pm",
-      "show": "Mavs vs Warriors",
-      "where": "Local TV"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "7pm",
-      "show": "The Traitors finale pt 1",
-      "where": "NBC"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "8pm",
-      "show": "The Traitors finale pt 2",
-      "where": "NBC"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "8pm",
-      "show": "Southern Charm",
-      "where": "Bravo"
-    },
-    {
       "date": "2026-11-21",
       "time": "7pm",
       "show": "Mavs vs Clippers",
@@ -117,12 +39,6 @@
     },
     {
       "date": "2026-11-24",
-      "time": "7pm",
-      "show": "RHONY",
-      "where": "Bravo"
-    },
-    {
-      "date": "2026-11-24",
       "time": "9pm",
       "show": "The Golden Life",
       "where": "E!"
@@ -141,7 +57,7 @@
     },
     {
       "date": "2026-11-26",
-      "time": "8pm",
+      "time": "7pm",
       "show": "Southern Charm",
       "where": "Bravo"
     },
@@ -162,6 +78,48 @@
       "time": "9pm",
       "show": "Sister Wives",
       "where": "TLC"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "7pm",
+      "show": "90 Day: Hunt for Love",
+      "where": "TLC"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "7pm",
+      "show": "Mavs vs Celtics",
+      "where": "Local TV"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "7pm",
+      "show": "RHONY",
+      "where": "Bravo"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "9pm",
+      "show": "The Golden Life",
+      "where": "E!"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "7pm",
+      "show": "RHOSLC",
+      "where": "Bravo"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "7pm",
+      "show": "Mavs vs Magic",
+      "where": "Local TV"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "8pm",
+      "show": "Southern Charm",
+      "where": "Bravo"
     }
   ],
   "watchlist": [
