@@ -1,0 +1,39 @@
+name: Dashboard data
+
+on:
+  schedule:
+    # Every 15 minutes, 11:00–23:59 UTC and 00:00–05:59 UTC, all week.
+    # Covers the US cash session in both EST and EDT, and evening
+    # Mavericks and Cowboys games on the San Angelo clock.
+    - cron: "*/15 11-23 * * *"
+    - cron: "*/15 0-5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch quotes, scores, and headlines
+        run: python3 scripts/fetch_dashboard_data.py
+
+      - name: Commit data if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard/stocks.json dashboard/sports.json dashboard/headlines.json
+          if git diff --cached --quiet; then
+            echo "No dashboard data change."
+            exit 0
+          fi
+          git commit -m "Update TV dashboard data"
+          git push

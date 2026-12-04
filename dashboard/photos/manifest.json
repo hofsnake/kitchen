@@ -1,0 +1,8 @@
+{
+  "intervalSeconds": 20,
+  "photos": [
+    {"src": "mesa.svg", "caption": "Placeholder · West Texas evening"},
+    {"src": "river.svg", "caption": "Placeholder · river light"},
+    {"src": "night.svg", "caption": "Placeholder · night sky"}
+  ]
+}

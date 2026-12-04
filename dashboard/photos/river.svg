@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="River at dusk">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14233f"/>
+      <stop offset="55%" stop-color="#35557a"/>
+      <stop offset="100%" stop-color="#c9d6c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#dusk)"/>
+  <circle cx="1240" cy="210" r="46" fill="#f4e2b0" opacity="0.85"/>
+  <path d="M0 520 C280 470 420 560 700 530 C980 500 1200 430 1600 490 L1600 900 L0 900 Z" fill="#1d3340"/>
+  <path d="M0 640 C300 600 520 700 860 660 C1160 624 1320 700 1600 660 L1600 900 L0 900 Z" fill="#d5e0ea" opacity="0.35"/>
+  <path d="M90 560 C150 430 210 430 250 560" fill="#1e3a2c"/>
+  <path d="M210 560 C280 400 360 400 410 560" fill="#163226"/>
+  <path d="M1180 500 C1260 360 1360 360 1430 520" fill="#14291f"/>
+  <rect x="150" y="548" width="8" height="80" fill="#2a2118"/>
+  <rect x="330" y="548" width="8" height="90" fill="#2a2118"/>
+  <rect x="1320" y="500" width="8" height="110" fill="#2a2118"/>
+</svg>
