@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-04T12:48:36-06:00",
+  "fetchedAt": "2026-12-04T13:34:47-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Judge allows Kennedy Center to close for two years for renovations",
-      "source": "NBC News"
-    },
     {
       "title": "Live updates: John Bolton faces sentencing in classified documents case",
       "source": "The Hill"
     },
     {
-      "title": "GOP \"hunger\" to remove Lutnick rises in the Senate",
-      "source": "Axios"
+      "title": "Judge allows Kennedy Center to close for two years for renovations",
+      "source": "NBC News"
     },
     {
-      "title": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty",
-      "source": "The Guardian"
+      "title": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
+      "source": "Fox News"
     },
     {
-      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
       "source": "NPR"
+    },
+    {
+      "title": "Democrats ask Trump to rescind executive order on federal contractors they call a 'mob-boss' tactic",
+      "source": "AP News"
     }
   ]
 }
