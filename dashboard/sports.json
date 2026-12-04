@@ -1,0 +1,44 @@
+{
+  "fetchedAt": "2026-12-04T12:35:00-06:00",
+  "source": "ESPN",
+  "teams": [
+    {
+      "id": "mavs",
+      "label": "Mavs",
+      "league": "NBA",
+      "ok": true,
+      "game": {
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-05T02:30:00Z",
+        "timeTbd": false,
+        "homeAway": "home",
+        "opponent": "Spurs",
+        "opponentName": "San Antonio Spurs",
+        "opponentAbbr": "SA",
+        "usAbbr": "DAL",
+        "scoreUs": null,
+        "scoreThem": null
+      }
+    },
+    {
+      "id": "cowboys",
+      "label": "Cowboys",
+      "league": "NFL",
+      "ok": true,
+      "game": {
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-08T01:15:00Z",
+        "timeTbd": false,
+        "homeAway": "away",
+        "opponent": "Seahawks",
+        "opponentName": "Seattle Seahawks",
+        "opponentAbbr": "SEA",
+        "usAbbr": "DAL",
+        "scoreUs": null,
+        "scoreThem": null
+      }
+    }
+  ]
+}

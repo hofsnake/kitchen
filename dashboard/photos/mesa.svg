@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="West Texas evening">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2744"/>
+      <stop offset="42%" stop-color="#b84332"/>
+      <stop offset="70%" stop-color="#f0a05a"/>
+      <stop offset="100%" stop-color="#f6d7a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="560" r="78" fill="#ffe3b5"/>
+  <circle cx="1180" cy="560" r="120" fill="#ffe3b5" opacity="0.18"/>
+  <path d="M0 690 L240 690 L340 540 L560 540 L650 690 L980 690 L1080 580 L1280 580 L1380 690 L1600 690 L1600 900 L0 900 Z" fill="#3a2a24"/>
+  <path d="M0 760 L420 760 L500 680 L760 680 L860 770 L1600 790 L1600 900 L0 900 Z" fill="#1c1411"/>
+  <path d="M180 760 L230 700 L280 760 Z" fill="#241812"/>
+  <path d="M250 760 L310 680 L370 760 Z" fill="#2a1c16"/>
+</svg>

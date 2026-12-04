@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"label": "Mom's 90th", "date": "2027-04-24"},
+    {"label": "Christmas", "month": 12, "day": 25},
+    {"label": "New Year's", "month": 1, "day": 1}
+  ]
+}
