@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-04T23:43:11-06:00",
+  "fetchedAt": "2026-12-05T08:43:33-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
+      "title": "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
+      "source": "NBC News"
+    },
+    {
+      "title": "Trump picks his third White House press secretary this term",
+      "source": "Axios"
+    },
+    {
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
       "source": "Reuters"
     },
     {
-      "title": "President Trump renames California national forest after John Wayne",
-      "source": "CNN"
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "source": "NPR"
     },
     {
-      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-      "source": "AP News"
-    },
-    {
-      "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-      "source": "France 24"
-    },
-    {
-      "title": "Brooklyn chef brutally beaten in subway assault dies",
-      "source": "CBS News"
+      "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
+      "source": "The Guardian"
     }
   ]
 }

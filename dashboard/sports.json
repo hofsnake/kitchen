@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T23:43:11-06:00",
+  "fetchedAt": "2026-12-05T08:43:33-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-05T02:30:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-15T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
-        "opponent": "Spurs",
-        "opponentName": "San Antonio Spurs",
-        "opponentAbbr": "SA",
+        "opponent": "Bucks",
+        "opponentName": "Milwaukee Bucks",
+        "opponentAbbr": "MIL",
         "usAbbr": "DAL",
-        "scoreUs": "122",
-        "scoreThem": "129"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {
