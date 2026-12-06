@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-05T23:26:45-06:00",
+  "fetchedAt": "2026-12-06T08:37:52-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary",
-      "source": "NBC News"
+      "title": "Democratic Senator Chuck Schumer will not seek re-election in 2028",
+      "source": "BBC"
     },
     {
-      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "title": "U.S. military executes Fort Hood shooter by firing squad",
+      "source": "Axios"
+    },
+    {
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
       "source": "Al Jazeera"
     },
     {
-      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-      "source": "AP News"
-    },
-    {
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
       "source": "NPR"
     },
     {
-      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-      "source": "PBS"
+      "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+      "source": "Axios"
     }
   ]
 }

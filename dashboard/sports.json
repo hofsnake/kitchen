@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T23:26:45-06:00",
+  "fetchedAt": "2026-12-06T08:37:52-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -10,12 +10,12 @@
       "game": {
         "state": "pre",
         "statusText": "Scheduled",
-        "start": "2026-12-15T01:00:00Z",
+        "start": "2026-12-11T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
-        "opponent": "Bucks",
-        "opponentName": "Milwaukee Bucks",
-        "opponentAbbr": "MIL",
+        "opponent": "Trail Blazers",
+        "opponentName": "Portland Trail Blazers",
+        "opponentAbbr": "POR",
         "usAbbr": "DAL",
         "scoreUs": null,
         "scoreThem": null
