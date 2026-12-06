@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-05T18:49:14-06:00",
+  "fetchedAt": "2026-12-05T23:26:45-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "U.S. military executes Fort Hood shooter by firing squad",
-      "source": "Axios"
+      "title": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary",
+      "source": "NBC News"
     },
     {
-      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-      "source": "Reuters"
-    },
-    {
-      "title": "What you need to know about new White House press secretary Mike Waltz",
-      "source": "NPR"
-    },
-    {
-      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
       "source": "Al Jazeera"
     },
     {
       "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
       "source": "AP News"
+    },
+    {
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "source": "NPR"
+    },
+    {
+      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "source": "PBS"
     }
   ]
 }
