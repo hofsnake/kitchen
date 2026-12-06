@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-05T12:59:56-06:00",
+  "fetchedAt": "2026-12-05T18:49:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
-      "source": "Reuters"
-    },
-    {
-      "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-      "source": "PBS"
-    },
-    {
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Trump picks his third White House press secretary this term",
+      "title": "U.S. military executes Fort Hood shooter by firing squad",
       "source": "Axios"
     },
     {
-      "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
-      "source": "The Guardian"
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+      "source": "Reuters"
+    },
+    {
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "source": "NPR"
+    },
+    {
+      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+      "source": "AP News"
     }
   ]
 }
