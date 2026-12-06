@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-06T08:37:52-06:00",
+  "fetchedAt": "2026-12-06T12:57:38-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Democratic Senator Chuck Schumer will not seek re-election in 2028",
-      "source": "BBC"
+      "title": "Sen. Chuck Schumer says he will not seek re-election in 2028",
+      "source": "NBC News"
     },
     {
       "title": "U.S. military executes Fort Hood shooter by firing squad",
       "source": "Axios"
     },
     {
+      "title": "See it: State of emergency declared as tornado outbreak leaves Arkansas community in ruins",
+      "source": "FOX Weather"
+    },
+    {
       "title": "New Yorkers march to honour Chinese chef killed in subway attack",
       "source": "Al Jazeera"
     },
     {
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "title": "Israeli strike kills Hamas military chief in Gaza",
       "source": "NPR"
-    },
-    {
-      "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
-      "source": "Axios"
     }
   ]
 }
