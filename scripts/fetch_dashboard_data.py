@@ -5,7 +5,7 @@ Writes dashboard/stocks.json, dashboard/sports.json, and dashboard/headlines.jso
 No API keys. Does not record share counts, cost basis, or position values.
 
 Sources:
-  Quotes    Yahoo Finance chart API (one symbol at a time)
+  Quotes    CNBC's public quote JSON (Yahoo Finance chart API if that fails)
   Scores    ESPN public team schedule and scoreboard JSON
   Headlines Google News top-stories RSS, with NPR as a fill-in
 """
@@ -15,6 +15,7 @@ import re
 import sys
 import traceback
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -181,6 +182,55 @@ def market_state(meta):
     return "closed"
 
 
+def cnbc_market(status):
+    return {"REG_MKT": "open", "PRE_MKT": "pre", "POST_MKT": "post"}.get(status or "", "closed")
+
+
+def parse_quote_num(value):
+    if value is None:
+        return None
+    text = str(value).replace("%", "").replace("+", "").replace(",", "").strip()
+    return round_num(text, 2)
+
+
+def quote_time(value):
+    text = str(value or "").strip()
+    text = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", text)
+    parsed = parse_dt(text)
+    return stamp(parsed) if parsed else None
+
+
+def quotes_cnbc(symbols):
+    url = (
+        "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+        "?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1&symbols="
+        + urllib.parse.quote("|".join(symbols))
+    )
+    payload = json.loads(fetch(url).decode("utf-8"))
+    rows = ((payload.get("FormattedQuoteResult") or {}).get("FormattedQuote") or [])
+    found = {}
+    for row in rows:
+        symbol = str(row.get("symbol") or "").upper()
+        if symbol:
+            found[symbol] = row
+    quotes = []
+    for symbol in symbols:
+        row = found.get(symbol)
+        price = parse_quote_num(row.get("last")) if row else None
+        if not row or row.get("code") or price is None:
+            raise RuntimeError("CNBC missing " + symbol)
+        quotes.append({
+            "symbol": symbol,
+            "price": price,
+            "change": parse_quote_num(row.get("change")),
+            "changePct": parse_quote_num(row.get("change_pct")),
+            "asOf": quote_time(row.get("last_time")),
+            "market": cnbc_market(row.get("curmktstatus")),
+            "ok": True,
+        })
+    return quotes
+
+
 def quote_symbol(symbol):
     url_symbol = symbol.replace(".", "-")
     url = "https://query1.finance.yahoo.com/v8/finance/chart/{}?range=5d&interval=1d".format(url_symbol)
@@ -236,23 +286,36 @@ def update_stocks():
     quotes = []
     markets = []
     trade_times = []
-    for symbol in symbols:
-        try:
-            quote = quote_symbol(symbol)
-            quotes.append(quote)
+    source = "CNBC"
+    try:
+        quotes = quotes_cnbc(symbols)
+        print("quotes from CNBC", len(quotes))
+    except Exception as exc:  # noqa: BLE001
+        print("CNBC quotes failed, trying Yahoo", exc)
+        source = "Yahoo Finance"
+        quotes = []
+    if not quotes:
+        for symbol in symbols:
+            try:
+                quote = quote_symbol(symbol)
+                quotes.append(quote)
+                print("quote", symbol, quote.get("price"), quote.get("change"), quote.get("changePct"))
+            except Exception as exc:  # noqa: BLE001
+                print("quote failed", symbol, exc)
+                kept = old.get(symbol)
+                if kept and kept.get("ok"):
+                    carried = dict(kept)
+                    carried["kept"] = True
+                    quotes.append(carried)
+                else:
+                    quotes.append({"symbol": symbol, "ok": False})
+    for quote in quotes:
+        if quote.get("market"):
             markets.append(quote["market"])
-            if quote.get("asOf"):
-                trade_times.append(quote["asOf"])
-            print("quote", symbol, quote.get("price"), quote.get("change"), quote.get("changePct"))
-        except Exception as exc:  # noqa: BLE001
-            print("quote failed", symbol, exc)
-            kept = old.get(symbol)
-            if kept and kept.get("ok"):
-                carried = dict(kept)
-                carried["kept"] = True
-                quotes.append(carried)
-            else:
-                quotes.append({"symbol": symbol, "ok": False})
+        if quote.get("asOf"):
+            trade_times.append(quote["asOf"])
+        if source == "CNBC":
+            print("quote", quote.get("symbol"), quote.get("price"), quote.get("change"), quote.get("changePct"))
     if not any(q.get("ok") for q in quotes):
         print("stocks: no quotes, keeping previous file")
         return
@@ -278,7 +341,7 @@ def update_stocks():
     save_refresh(DASH / "stocks.json", {
         "fetchedAt": stamp(now_ct()),
         "asOf": as_of,
-        "source": "Yahoo Finance",
+        "source": source,
         "market": market,
         "quotes": public,
     })
