@@ -787,20 +787,87 @@ function renderTicker(data,stale){
   $("ticktrack").innerHTML='<div class="tickgroup">'+html+'</div><div class="tickgroup" aria-hidden="true">'+html+'</div>';
   startTicker();
 }
-function loadStocks(){
+var SYMBOLS=["SPCX","ANT","SPY","QQQ","DIA"];
+function quoteNum(v){
+  var n=parseFloat(String(v==null?"":v).replace(/[+%,\s]/g,""));
+  return n===n?n:null;
+}
+function quoteWhen(v){
+  var s=String(v||"");
+  if(!s)return "";
+  return s.replace(/([+-]\d{2})(\d{2})$/,"$1:$2");
+}
+function cnbcMarket(status){
+  if(status==="REG_MKT")return "open";
+  if(status==="PRE_MKT")return "pre";
+  if(status==="POST_MKT")return "post";
+  return "closed";
+}
+function fromCnbc(j,symbols){
+  var rows,by,i,row,quotes,asOf,market,saw,price,m;
+  rows=j&&j.FormattedQuoteResult&&j.FormattedQuoteResult.FormattedQuote;
+  if(!rows||!rows.length)return null;
+  by={};
+  for(i=0;i<rows.length;i++){
+    row=rows[i];
+    if(row&&row.symbol)by[String(row.symbol).toUpperCase()]=row;
+  }
+  quotes=[];asOf="";market="closed";saw=false;
+  for(i=0;i<symbols.length;i++){
+    row=by[symbols[i]];
+    price=row?quoteNum(row.last):null;
+    if(!row||row.code||price==null){quotes.push({symbol:symbols[i],ok:false});continue;}
+    quotes.push({symbol:symbols[i],price:price,change:quoteNum(row.change),changePct:quoteNum(row.change_pct),ok:true});
+    saw=true;
+    if(row.last_time&&String(row.last_time)>asOf)asOf=String(row.last_time);
+    m=cnbcMarket(row.curmktstatus);
+    if(m==="open")market="open";
+    else if(market!=="open"&&m!=="closed")market=m;
+  }
+  if(!saw)return null;
+  return {quotes:quotes,asOf:quoteWhen(asOf),market:market,source:"CNBC",fetchedAt:new Date().toISOString()};
+}
+function cnbcUrl(symbols){
+  return "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1&symbols="+encodeURIComponent(symbols.join("|"));
+}
+function loadSymbolList(cb){
+  xhr(bust("symbols.json"),function(err,j){
+    var raw,list,i,s;
+    raw=(!err&&j&&j.symbols)||[];
+    list=[];
+    for(i=0;i<raw.length;i++){
+      s=String(raw[i]||"").toUpperCase().replace(/[^A-Z0-9.\-]/g,"");
+      if(s&&list.indexOf(s)<0)list.push(s);
+    }
+    cb(list.length?list:SYMBOLS.slice());
+  });
+}
+function loadStocksFile(){
   xhr(bust("stocks.json"),function(err,j){
-    var cached,stale;
+    var cached;
     if(err||!j){
       cached=cacheGet("dash_stocks");
       if(cached)renderTicker(cached,true);
       else renderTicker(null,true);
-      doneOne();
-      return;
+    }else{
+      cacheSet("dash_stocks",j);
+      renderTicker(j,isStale(j.fetchedAt));
     }
-    stale=isStale(j.fetchedAt);
-    cacheSet("dash_stocks",j);
-    renderTicker(j,stale);
     doneOne();
+  });
+}
+function loadStocks(){
+  loadSymbolList(function(symbols){
+    xhr(cnbcUrl(symbols),function(err,j){
+      var pack=(!err&&j)?fromCnbc(j,symbols):null;
+      if(pack){
+        cacheSet("dash_stocks",pack);
+        renderTicker(pack,false);
+        doneOne();
+        return;
+      }
+      loadStocksFile();
+    });
   });
 }
 

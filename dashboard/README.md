@@ -40,7 +40,7 @@ No keys are stored in the page.
 
 | Panel | Source |
 | --- | --- |
-| Quotes | GitHub Action runs `scripts/fetch_dashboard_data.py`, which reads Yahoo Finance's keyless chart API and writes `stocks.json`. |
+| Quotes | The page asks CNBC's public quote feed directly every few minutes (no key). `stocks.json`, written by the GitHub Action from that same feed, is the backup if the live request fails. |
 | Mavs and Cowboys | The same Action reads ESPN's public schedule and scoreboard JSON and writes `sports.json`. |
 | Headlines | The same Action reads the Google News top-stories RSS (paywalled publishers are skipped when a free source is available) and fills from NPR if needed. It writes `headlines.json`. |
 | Weather | The page calls Open-Meteo directly from the browser (San Angelo, 31.4638, -100.4370, Fahrenheit, mph). |
@@ -53,7 +53,7 @@ Each quote, score, and headline file includes `fetchedAt`. If that time is more 
 
 ## If the ticker is not moving
 
-GitHub has to allow Actions on this repo. The workflow file has to be on `main` (it is, once this change is merged). The first run sometimes sits until someone opens the Actions tab and approves it. After that it runs on its own.
+While the page is open it reloads prices from CNBC every few minutes, so a late GitHub Action does not leave Friday's close up on a Monday afternoon. The Action still refreshes `stocks.json` as a backup. GitHub's own scheduler often skips the 15-minute slot, which is why the file alone was not enough.
 
 If a ruleset blocks the Actions bot from pushing to `main`, the JSON files stop updating. The page will keep showing the last committed numbers and, after a few hours, label them stale. Allow `github-actions[bot]` to push, or run the workflow by hand once and merge the result.
 
