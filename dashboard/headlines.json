@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-08T03:30:35-06:00",
+  "fetchedAt": "2026-12-08T16:08:51-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-      "source": "Reuters"
+      "title": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+      "source": "NBC News"
     },
     {
-      "title": "2 teens face murder charges as thousands demand justice for NYC chef killed in subway attack",
-      "source": "ABC7 Los Angeles"
-    },
-    {
-      "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
-      "source": "The Hill"
-    },
-    {
-      "title": "House GOP leaders prepare to advance bare-bones funding bill",
+      "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap",
       "source": "Politico"
     },
     {
-      "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium",
+      "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
+      "source": "ABC7 New York"
+    },
+    {
+      "title": "Supreme Court hears arguments in dispute over Arizona voting laws",
       "source": "CBS News"
+    },
+    {
+      "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+      "source": "DW.com"
     }
   ]
 }
