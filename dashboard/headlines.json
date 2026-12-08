@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-07T14:02:24-06:00",
+  "fetchedAt": "2026-12-07T18:09:03-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+      "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+      "source": "AP News"
+    },
+    {
+      "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+      "source": "Axios"
+    },
+    {
+      "title": "Supreme Court invokes ‘Hunger Games’ in battle over parental rights and trans youth",
+      "source": "The Hill"
+    },
+    {
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
       "source": "BBC"
     },
     {
-      "title": "Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live",
-      "source": "The Guardian"
-    },
-    {
-      "title": "House GOP leaders prepare to advance bare-bones funding bill",
+      "title": "Congress strikes long-elusive deal on air safety overhaul",
       "source": "Politico"
-    },
-    {
-      "title": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
-      "source": "NBC News"
-    },
-    {
-      "title": "A fatal New York subway beating sparks a protest from China",
-      "source": "AP News"
     }
   ]
 }
