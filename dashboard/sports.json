@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T18:09:03-06:00",
+  "fetchedAt": "2026-12-08T03:30:35-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -29,12 +29,12 @@
       "game": {
         "state": "pre",
         "statusText": "Scheduled",
-        "start": "2026-12-08T01:15:00Z",
+        "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
-        "opponent": "Seahawks",
-        "opponentName": "Seattle Seahawks",
-        "opponentAbbr": "SEA",
+        "opponent": "Rams",
+        "opponentName": "Los Angeles Rams",
+        "opponentAbbr": "LAR",
         "usAbbr": "DAL",
         "scoreUs": null,
         "scoreThem": null
