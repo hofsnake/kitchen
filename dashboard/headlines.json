@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-08T16:08:51-06:00",
+  "fetchedAt": "2026-12-09T00:42:42-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
-      "source": "NBC News"
-    },
-    {
-      "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap",
+      "title": "Senate GOP debuts funding patch to scuttle House ‘jam’",
       "source": "Politico"
     },
     {
-      "title": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
-      "source": "ABC7 New York"
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "source": "BBC"
     },
     {
-      "title": "Supreme Court hears arguments in dispute over Arizona voting laws",
-      "source": "CBS News"
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "source": "CNBC"
     },
     {
-      "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
-      "source": "DW.com"
+      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+      "source": "Reuters"
+    },
+    {
+      "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
+      "source": "AP News"
     }
   ]
 }
