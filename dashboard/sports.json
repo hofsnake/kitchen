@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T21:59:08-06:00",
+  "fetchedAt": "2026-12-11T07:18:29-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-11T01:00:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-15T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
-        "opponent": "Trail Blazers",
-        "opponentName": "Portland Trail Blazers",
-        "opponentAbbr": "POR",
+        "opponent": "Bucks",
+        "opponentName": "Milwaukee Bucks",
+        "opponentAbbr": "MIL",
         "usAbbr": "DAL",
-        "scoreUs": "129",
-        "scoreThem": "95"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {

@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-10T21:59:08-06:00",
+  "fetchedAt": "2026-12-11T07:18:29-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
-      "source": "NBC News"
+      "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+      "source": "NPR"
     },
     {
-      "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+      "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+      "source": "Axios"
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "source": "CNBC"
+    },
+    {
+      "title": "Punch the snow monkey dies in Japan",
       "source": "Reuters"
     },
     {
-      "title": "Why Trump is targeting the American Bar Association",
-      "source": "CNN"
-    },
-    {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "source": "BBC"
-    },
-    {
-      "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+      "title": "Top general grilled by senators about deadly Kuwait attack early in Iran war",
       "source": "CBS News"
     }
   ]
