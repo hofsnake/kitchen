@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-10T06:37:03-06:00",
+  "fetchedAt": "2026-12-10T21:59:08-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Netanyahu on the brink with Israeli parliament set to vote in new government",
+      "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+      "source": "NBC News"
+    },
+    {
+      "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
       "source": "Reuters"
     },
     {
-      "title": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+      "title": "Why Trump is targeting the American Bar Association",
       "source": "CNN"
     },
     {
-      "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
-      "source": "The Hill"
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "source": "BBC"
     },
     {
-      "title": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
+      "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
       "source": "CBS News"
-    },
-    {
-      "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
-      "source": "NBC News"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T06:37:03-06:00",
+  "fetchedAt": "2026-12-10T21:59:08-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "pre",
-        "statusText": "Scheduled",
+        "state": "post",
+        "statusText": "Final",
         "start": "2026-12-11T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -17,8 +17,8 @@
         "opponentName": "Portland Trail Blazers",
         "opponentAbbr": "POR",
         "usAbbr": "DAL",
-        "scoreUs": null,
-        "scoreThem": null
+        "scoreUs": "129",
+        "scoreThem": "95"
       }
     },
     {
