@@ -2,7 +2,7 @@
    Everything personal lives in this phone's localStorage. Answers are also sent (insert-only) to Rick's Supabase table. */
 (function(){
 "use strict";
-var VERSION="2.0";
+var VERSION="2.1";
 var CFG=window.FAMILY_CONFIG||{};
 var LS="familyKitchen.v2", LS1="familyKitchen.v1";
 var app=document.getElementById("app");
@@ -49,14 +49,15 @@ var STEPS={
  avoid:{q:"Anything you won't eat?",hint:"We'll tuck those recipes away (we check the real ingredients).",type:"chips",chips:AVOID_CHIPS,other:"avoid_other",ph:"Anything else? (like olives, liver)"},
  allergies:{q:"Any allergies or diet needs?",hint:"We'll warn you and show which ingredient is the problem.",type:"chips",chips:ALLERGY_CHIPS,other:"allergies_other",ph:"Anything else we should know?"},
  city:{q:"Where do you live?",hint:"For your weather. A city or ZIP code. Skip to use San Angelo, TX.",type:"place"},
- music:{q:"What music do you like?",hint:"We'll put matching stations on your music card. Optional.",type:"chips",chips:MUSIC_CHIPS,other:"music_other",ph:"Favorite artist or band? (like George Strait)"}
+ music:{q:"What music do you like?",hint:"We'll put matching stations on your music card. Optional.",type:"chips",chips:MUSIC_CHIPS,other:"music_other",ph:"Favorite artist or band? (like George Strait)"},
+ music_app:{q:"Which music app do you use?",hint:"Tapping a station on your music card will open this app. You can change it later in Settings.",type:"music_app"}
 };
-var FIRST_RUN=["name","theme","favorites","avoid","allergies","city","music"];
+var FIRST_RUN=["name","theme","favorites","avoid","allergies","city","music","music_app"];
 
 /* ---------- state ---------- */
 var DEFAULT_PLACE={label:"San Angelo, TX",lat:31.4638,lon:-100.4370};
 function blankProfile(){var c={};CARD_LIST.forEach(function(x){c[x[0]]=true;});
-  return {name:"",theme:"terracotta",favorites:[],favorites_other:"",avoid:[],avoid_other:"",allergies:[],allergies_other:"",music:[],music_other:"",city:"",place:null,wants:[],cards:c};}
+  return {name:"",theme:"terracotta",favorites:[],favorites_other:"",avoid:[],avoid_other:"",allergies:[],allergies_other:"",music:[],music_other:"",music_app:"pandora",city:"",place:null,wants:[],cards:c};}
 var S=jget(LS)||{};
 if(!S.device_id){
   var v1=jget(LS1);
@@ -105,7 +106,7 @@ function makeIcon(size,t,initial){
 function shade(hex,amt){var n=parseInt(hex.slice(1),16),r=(n>>16)+amt,g=((n>>8)&255)+amt,b=(n&255)+amt;
   function cl(x){return Math.max(0,Math.min(255,x));}return "#"+((1<<24)+(cl(r)<<16)+(cl(g)<<8)+cl(b)).toString(16).slice(1);}
 function profileToken(){
-  if(!P)return "";var o={};["name","theme","favorites","favorites_other","avoid","avoid_other","allergies","allergies_other","music","music_other","city","place","cards"].forEach(function(k){o[k]=P[k];});
+  if(!P)return "";var o={};["name","theme","favorites","favorites_other","avoid","avoid_other","allergies","allergies_other","music","music_other","music_app","city","place","cards"].forEach(function(k){o[k]=P[k];});
   return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
 }
 var lastManifestUrl=null, ICON180="";
@@ -297,6 +298,8 @@ function step(){
   }else if(s.type==="chips"){
     h+='<div class="chips">'+s.chips.map(function(c){return '<button type="button" class="chip'+(d[key].indexOf(c)>-1?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>';}).join("")+'</div>';
     h+='<input type="text" id="o" value="'+esc(d[s.other])+'" placeholder="'+esc(s.ph)+'" maxlength="200">';
+  }else if(s.type==="music_app"){
+    h+=musicAppPicker(d.music_app||"pandora");
   }else if(s.type==="place"){
     h+='<input type="text" id="t" value="'+esc(d.city)+'" placeholder="City, state or ZIP (like Abilene, TX)" maxlength="80" autocapitalize="words">';
     h+='<p class="hint" id="pv" style="margin-top:10px">'+(d.place?'Now: '+esc(d.place.label):'')+'</p>';
@@ -306,6 +309,7 @@ function step(){
   if($("t")&&key==="name"){var upd=function(){$("pv").textContent=($("t").value.trim()||"Your")+"\u2019s Kitchen";};$("t").oninput=upd;upd();}
   each(".chip",function(el){el.onclick=function(){var c=el.getAttribute("data-c"),arr=d[key],i=arr.indexOf(c);if(i>-1)arr.splice(i,1);else arr.push(c);el.classList.toggle("on");};});
   each("[data-th]",function(el){el.onclick=function(){d.theme=el.getAttribute("data-th");step();};});
+  each("[data-ma]",function(el){el.onclick=function(){d.music_app=el.getAttribute("data-ma");step();};});
   function grab(){if(s.type==="text")d.name=$("t").value.trim().slice(0,24);if(s.type==="chips")d[s.other]=$("o").value.trim();if(s.type==="place")d.city=$("t").value.trim();}
   function advance(){
     if(last){var dn=f.done;flow=null;dn(d);return;}
@@ -384,24 +388,34 @@ function weatherHTML(j){
   h+='<div class="wxdays">'+d.time.map(function(t,i){var dt=new Date(t+"T12:00:00");return '<div>'+(i===0?'Today':dt.toLocaleDateString("en-US",{weekday:"short"}))+'<b>'+wxIcon(d.weather_code[i])+'</b>'+Math.round(d.temperature_2m_max[i])+'&deg;/'+Math.round(d.temperature_2m_min[i])+'&deg;</div>';}).join("")+'</div>';
   return h;
 }
-/* Rick's Pandora stations from the iPad app, matched to music choices. Others link to a Pandora search. */
+/* Music apps a family member can pick in setup or Settings. Station taps open the chosen app by search link (universal link), web page if the app isn't installed. */
+var MUSIC_APPS=[
+ {id:"apple",label:"Apple Music",icon:"\uD83C\uDF4E",url:function(q){return "https://music.apple.com/us/search?term="+encodeURIComponent(q);}},
+ {id:"spotify",label:"Spotify",icon:"\uD83C\uDFA7",url:function(q){return "https://open.spotify.com/search/"+encodeURIComponent(q);}},
+ {id:"pandora",label:"Pandora",icon:"\uD83D\uDCFB",url:function(q){return "https://www.pandora.com/search/"+encodeURIComponent(q)+"/all";}},
+ {id:"iheart",label:"iHeartRadio",icon:"\u2764\uFE0F",url:function(q){return "https://www.iheart.com/search/?q="+encodeURIComponent(q);}},
+ {id:"youtube",label:"YouTube Music",icon:"\u25B6\uFE0F",url:function(q){return "https://music.youtube.com/search?q="+encodeURIComponent(q);}},
+ {id:"amazon",label:"Amazon Music",icon:"\uD83C\uDFB6",url:function(q){return "https://music.amazon.com/search/"+encodeURIComponent(q);}},
+ {id:"none",label:"No music app",icon:"\uD83D\uDD07",url:function(q){return "https://www.google.com/search?q="+encodeURIComponent(q+" radio");}}
+];
+function musicApp(id){for(var i=0;i<MUSIC_APPS.length;i++)if(MUSIC_APPS[i].id===id)return MUSIC_APPS[i];return MUSIC_APPS[2];}
+function musicAppPicker(cur){return '<div class="themes musicapps">'+MUSIC_APPS.map(function(m){return '<button type="button" class="theme'+(m.id===cur?' on':'')+'" data-ma="'+m.id+'"><span class="sw" style="background:var(--soft2,#eee);font-size:24px">'+m.icon+'</span><span>'+esc(m.label)+(m.id==="none"?'<small>Show stations as a web search</small>':'')+'</span></button>';}).join("")+'</div>';}
+/* Rick's Pandora stations from the iPad app, matched to music choices. In Pandora they open his station; in other apps they search for the same station name. */
 var RICK_STATIONS={"80s":{label:"Thompson Twins Radio",url:"https://pandora.app.link/HAOHo0SbR7b"},"90s & 2000s hits":{label:"90s, 2000s & Today's Hits",url:"https://pandora.app.link/gCES1f7fR7b"},
  "Yacht rock":{label:"Sailing Radio",url:"https://pandora.app.link/AbaBEHIfR7b"},"R&B & soul":{label:"Bruno Mars Radio",url:"https://pandora.app.link/vWsf4ScgR7b"}};
 var GENRE_Q={"Country":"Today's Country Radio","Classic rock":"Classic Rock Radio","80s":"80s Hits Radio","90s & 2000s hits":"90s Hits Radio","Today's pop":"Today's Hits Radio","Christmas":"Christmas Radio","Gospel & worship":"Contemporary Christian Radio","Oldies":"Oldies Radio","R&B & soul":"Classic Soul Radio","Hip hop":"Hip Hop Radio","Tejano":"Tejano Radio","Jazz":"Smooth Jazz Radio","Yacht rock":"Yacht Rock Radio","Kids songs":"Kids Radio"};
-function pandoraSearch(q){return "https://www.pandora.com/search/"+encodeURIComponent(q)+"/all";}
 function musicHTML(){
-  var a=P||blankProfile(),out=[];
+  var a=P||blankProfile(),out=[],app=musicApp(a.music_app||"pandora"),sub=app.id==="none"?"Web search":app.label;
   words(a.music_other).forEach(function(artist){
     var A=artist.replace(/\b\w/g,function(c){return c.toUpperCase();});
-    out.push({icon:"\uD83C\uDFA4",label:A+" Radio",sub:"Pandora",url:pandoraSearch(artist+" radio")});
-    out.push({icon:"\uD83C\uDFB5",label:A+" on Apple Music",sub:"Apple Music",url:"https://music.apple.com/us/search?term="+encodeURIComponent(artist)});
+    out.push({icon:"\uD83C\uDFA4",label:A+" Radio",sub:sub,url:app.url(artist+" radio")});
   });
   (a.music||[]).forEach(function(g){
-    if(RICK_STATIONS[g])out.push({icon:"\u2B50",label:RICK_STATIONS[g].label,sub:"Rick\u2019s Pandora station",url:RICK_STATIONS[g].url});
-    else out.push({icon:"\uD83D\uDCFB",label:GENRE_Q[g]||g,sub:"Pandora",url:pandoraSearch(GENRE_Q[g]||g)});
+    if(RICK_STATIONS[g])out.push({icon:"\u2B50",label:RICK_STATIONS[g].label,sub:app.id==="pandora"?"Rick\u2019s Pandora station":sub,url:app.id==="pandora"?RICK_STATIONS[g].url:app.url(RICK_STATIONS[g].label)});
+    else out.push({icon:"\uD83D\uDCFB",label:GENRE_Q[g]||g,sub:sub,url:app.url(GENRE_Q[g]||g)});
   });
-  if(!out.length)Object.keys(RICK_STATIONS).forEach(function(k){out.push({icon:"\u2B50",label:RICK_STATIONS[k].label,sub:"Rick\u2019s Pandora station",url:RICK_STATIONS[k].url});});
-  return '<div class="label"><span>Music</span><button class="btn small alt" data-edit="music">Change</button></div><div class="stations">'+out.slice(0,6).map(function(s){return '<a class="station" href="'+esc(s.url)+'" target="_blank" rel="noopener"><i>'+s.icon+'</i><span>'+esc(s.label)+'<small>'+esc(s.sub)+'</small></span></a>';}).join("")+'</div>';
+  if(!out.length)Object.keys(RICK_STATIONS).forEach(function(k){out.push({icon:"\u2B50",label:RICK_STATIONS[k].label,sub:app.id==="pandora"?"Rick\u2019s Pandora station":sub,url:app.id==="pandora"?RICK_STATIONS[k].url:app.url(RICK_STATIONS[k].label)});});
+  return '<div class="label"><span>Music</span><button class="btn small alt" data-edit="music">Change</button></div><p class="hint" style="margin:0 0 8px">'+(app.id==="none"?'Opens a <b>web search</b>':'Opens in <b>'+esc(app.label)+'</b>')+' &middot; <button class="linkbtn" data-edit="music_app">Change app</button></p><div class="stations">'+out.slice(0,6).map(function(s){return '<a class="station" href="'+esc(s.url)+'" target="_blank" rel="noopener"><i>'+s.icon+'</i><span>'+esc(s.label)+'<small>'+esc(s.sub)+'</small></span></a>';}).join("")+'</div>';
 }
 function timersHTML(){
   return '<div class="label"><span>Kitchen timers</span></div><div class="timers">'+S.timers.map(function(t,i){return '<div class="tmr'+(t.run?' run':'')+'" id="tmr'+i+'"><div class="progress">'+esc(t.label)+'</div><div class="tv" id="tv'+i+'">'+fmtMs(left(t))+'</div><div class="tb">'+
@@ -498,7 +512,8 @@ function home(){
   app.innerHTML=h;bindNav();bindRows(home);bindTimers();
   ["weather","tv","games","countdowns","news"].forEach(function(c){if(on(c))fillCard(c);});
   each("[data-edit=music]",function(b){b.onclick=function(){ui.from="home";startFlow(["music"],P,function(d){P=d;S.profile=P;save();sync();go("home");});};});
-  if($("v2go"))$("v2go").onclick=function(){delete S.v1import;save();ui.from="home";startFlow(["name","theme","city","music"],P,function(d){P=d;S.profile=P;save();applyIdentity();sync();go("home");});};
+  each("[data-edit=music_app]",function(b){b.onclick=function(){ui.from="home";startFlow(["music_app"],P,function(d){P=d;S.profile=P;save();go("home");});};});
+  if($("v2go"))$("v2go").onclick=function(){delete S.v1import;save();ui.from="home";startFlow(["name","theme","city","music","music_app"],P,function(d){P=d;S.profile=P;save();applyIdentity();sync();go("home");});};
   if(on("clock"))clockT=setInterval(function(){var c=$("card-clock");if(c)c.innerHTML=clockHTML();},15000);
 }
 var stableOrder=null;
@@ -534,7 +549,7 @@ function recipeView(){
   h+='<a class="btn alt" href="'+pdfUrl(r)+'" target="_blank" rel="noopener">&#128196; Open the full recipe card</a>';
   h+='<div class="sec">Ingredients ('+ings.length+')</div>';
   if(ings.length)h+='<ul class="ings">'+ings.map(function(l,i){return '<li class="'+(a.lines[i]?'hit':'')+'">'+esc(l)+'</li>';}).join("")+'</ul>';
-  else h+='<p class="hint">No ingredient list for this one yet. Open the full card.</p>';
+  else h+='<p class="hint">No ingredient list for this one yet. Open the full card to see what you need.</p>';
   if(note)h+='<div class="note">'+esc(note)+'</div>';
   h+='</div>'+nav(ui.from==="home"?"home":"recipes");
   app.innerHTML=h;bindNav();
@@ -573,6 +588,7 @@ function settings(){
   h+='<div class="card"><div class="label">Weather location</div><div class="row"><input type="text" id="sc" value="'+esc(a.city||"")+'" placeholder="City, ST or ZIP" style="margin-top:0"><button class="btn small" id="scs" style="min-height:52px">Save</button></div><p class="hint" id="scp" style="margin:8px 0 0">Now: '+esc(place().label)+'</p></div>';
   h+='<div class="card"><div class="label">Your answers</div><p class="hint" style="margin:0">Loves: '+esc((a.favorites||[]).concat(words(a.favorites_other)).join(", ")||"\u2014")+'<br>Skips: '+esc((a.avoid||[]).concat(words(a.avoid_other)).join(", ")||"\u2014")+'<br>Allergies/diet: '+esc((a.allergies||[]).concat(words(a.allergies_other)).join(", ")||"\u2014")+'<br>Music: '+esc((a.music||[]).concat(words(a.music_other)).join(", ")||"\u2014")+'</p>'+
     '<button class="btn alt" id="sfood">Change food answers</button><button class="btn alt" id="smusic">Change music</button></div>';
+  h+='<div class="card" id="set-musicapp"><div class="label">Music app</div><p class="hint" style="margin:0 0 8px">Stations on your Home screen open in this app. Now: <b>'+esc(musicApp(a.music_app||"pandora").label)+'</b></p>'+musicAppPicker(a.music_app||"pandora")+'</div>';
   h+='<div class="card"><div class="label">Cards on my Home screen</div>'+CARD_LIST.map(function(c){return '<label class="tog"><span>'+esc(c[1])+'</span><span class="sw2"><input type="checkbox" data-card="'+c[0]+'" '+(on(c[0])?'checked':'')+'><span></span></span></label>';}).join("")+'</div>';
   h+='<div class="card"><div class="label">Put it on your iPhone</div><div class="row" style="align-items:flex-start"><img src="'+ICON180+'" alt="" style="width:60px;height:60px;border-radius:14px"><p class="hint" style="margin:0">In Safari, tap the Share button <b>&#11014;&#65039;</b>, then <b>Add to Home Screen</b>. It will be called \u201c'+esc(appName())+'\u201d with this icon. If you change your name or colors later, delete the old icon and add it again.</p></div></div>';
   h+='<p class="hint" style="text-align:center">'+(S.pending?'Answers saved on this phone. Will share with Rick when online.':S.synced?'Your answers are shared with Rick &#10003;':'')+'</p>';
@@ -583,6 +599,7 @@ function settings(){
   $("scs").onclick=function(){var v=$("sc").value.trim();if(!v){a.city="";a.place=null;save();applyIdentity();settings();return;}
     $("scp").textContent="Finding "+v+"\u2026";geocode(v).then(function(pl){a.city=v;a.place=pl;save();applyIdentity();syncSoon();settings();toast("Weather set to "+pl.label);},function(){$("scp").textContent="Couldn\u2019t find that place. Try \u201cCity, ST\u201d or a ZIP.";});};
   $("sfood").onclick=function(){ui.from="settings";startFlow(["favorites","avoid","allergies"],P,function(d){P=d;S.profile=P;save();sync();go("settings");});};
+  each("#set-musicapp [data-ma]",function(b){b.onclick=function(){a.music_app=b.getAttribute("data-ma");save();settings();toast("Music opens in "+musicApp(a.music_app).label);};});
   $("smusic").onclick=function(){ui.from="settings";startFlow(["music"],P,function(d){P=d;S.profile=P;save();sync();go("settings");});};
   each("[data-card]",function(c){c.onchange=function(){a.cards=a.cards||{};a.cards[c.getAttribute("data-card")]=c.checked;save();applyIdentity();syncSoon();};});
   $("reset").onclick=function(){if(confirm("Start over? This clears your name, colors, favorites and grocery list on this phone.")){localStorage.removeItem(LS);localStorage.removeItem(LS1);location.href=BASE_URL;}};
