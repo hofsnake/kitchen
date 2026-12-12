@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-11T21:51:42-06:00",
+  "fetchedAt": "2026-12-12T07:24:22-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "2 dead, 1 injured in shooting at Milwaukee Islamic Dawah Center",
-      "source": "WISN"
+      "title": "Man killed in Islamic center shooting was a volunteer at the mosque",
+      "source": "NBC News"
     },
     {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "source": "BBC"
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "source": "Reuters"
+    },
+    {
+      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "source": "NPR"
+    },
+    {
+      "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs",
+      "source": "AP News"
     },
     {
       "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
       "source": "NBC News"
-    },
-    {
-      "title": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
-      "source": "AP News"
-    },
-    {
-      "title": "Harry and Meghan among millions whose passport data may have been breached",
-      "source": "Reuters"
     }
   ]
 }
