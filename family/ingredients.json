@@ -87,6 +87,22 @@
     "1/2 teaspoon fresh thyme leaves"
    ]
   },
+  "chipotle-copycat": {
+   "title": "Chipotle Copycat",
+   "category": "Mains",
+   "ingredients": [
+    "1 pack H-E-B Seasoned for Fajitas Original Pork (about 2 lb), or H-E-B seasoned fajita chicken or beef",
+    "Fajita vegetables (pre-cut bell peppers and onions)",
+    "1 lime",
+    "Cooked rice (cilantro-lime or brown)",
+    "Black or pinto beans, 1 can",
+    "Shredded romaine lettuce",
+    "Pico de gallo (fresh tub)",
+    "2 ripe avocados",
+    "Fresh cilantro, 1 bunch",
+    "Optional: corn, salsa verde, shredded cheese"
+   ]
+  },
   "crispy-portobello-cutlets": {
    "title": "Crispy Portobello Cutlets",
    "category": "Mains",
@@ -310,6 +326,7 @@
     "1/4 tsp black pepper",
     "1 tbsp water",
     "1 tsp cooking oil",
+    "Cooking oil, for stir-frying",
     "1 tsp rice wine",
     "1/2 onion, divided",
     "A few chopped scallions",
@@ -393,6 +410,7 @@
     "1 avocado",
     "1 brick (8 oz) cream cheese",
     "1 jalapeño",
+    "Cooking spray",
     "3 toothpicks",
     "Your favorite steak seasoning",
     "2 Tbsp sugar",
@@ -477,7 +495,7 @@
     "1 tsp coarse black pepper",
     "1 tsp garlic salt",
     "1 tsp kosher salt",
-    "2 cups bite size potatoes, partially"
+    "2 cups bite size potatoes, partially cooked"
    ]
   },
   "mama-sue-s-taco-soup": {
@@ -856,5 +874,5 @@
    ]
   }
  },
- "note": "Keyed by recipe slug (the PDF filename in recipes/ and the 2nd field in recipes/manifest.json). Rebuild with extract.py when recipes are added."
+ "note": "Keyed by recipe slug (PDF filename in recipes/ and 2nd field in recipes/manifest.json)."
 }
