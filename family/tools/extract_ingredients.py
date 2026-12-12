@@ -3,7 +3,7 @@ Run from the repo root on a machine with poppler-utils:  python3 family/tools/ex
 """
 import re,json,subprocess,html
 m=json.load(open('recipes/manifest.json'))
-SKIP=re.compile(r'^(illustration|from foodie|heart-healthy|source didn|note from source|note:|serves|servings|makes|yield|prep|cook|total|chill|ingredients|steps|directions|method|tip:)',re.I)
+SKIP=re.compile(r'^(illustration\b|from foodie\b|heart-healthy\b|source didn|note from source|note:|serves\b|servings\b|makes\b|yield\b|prep\b|cook\b|total\b|chill\b|ingredients\b|steps\b|directions\b|method\b|tip:)',re.I)
 def lines_of(slug):
     subprocess.run(['pdftotext','-bbox-layout',f'recipes/{slug}.pdf','/tmp/b.html'],check=True)
     t=open('/tmp/b.html').read()
@@ -34,7 +34,7 @@ for cat,rs in m.items():
             if not s or SKIP.match(s): prev=None; continue
             if isupperhead(s) and not re.search(r'\d',s): prev=None; continue
             if re.match(r'^\d+\.\s',s): continue
-            cont = prev is not None and l['p']==prev['p'] and (l['y']-prev['y2'])<6 and (s[0].islower() or s[0] in '(,&' or re.search(r'(,|\band|\bor|\bcut|\(|-)$',prev['t'].strip()))
+            cont = prev is not None and l['p']==prev['p'] and (l['y']-prev['y2'])<6 and (s[0].islower() or s[0] in '(,&' or re.match(r'^(Original|Seasoned|Sliced|Shredded|Grated|Chopped|Diced)\b',s) and re.search(r'\b(for|H-E-B|of|and|or)$',prev['t'].strip()) or re.search(r'(,|\band|\bor|\bcut|\(|-)$',prev['t'].strip()))
             if cont and items: items[-1]=items[-1]+' '+s
             else: items.append(s)
             prev=l
@@ -42,6 +42,15 @@ for cat,rs in m.items():
         items=[i for i in items if len(i)>2 and not i.lower().startswith('from ')]
         res[slug]={"title":title,"category":cat,"ingredients":items}
         report.append((slug,len(items)))
+# Hand fixes for wrapped lines the rules can't tell apart.
+FIXES={"chipotle-copycat":[("1 pack H-E-B Seasoned for Fajitas","Original Pork (about 2 lb), or H-E-B seasoned fajita chicken or beef")]}
+for slug_,pairs in FIXES.items():
+    if slug_ in res:
+        its=res[slug_]["ingredients"]
+        for a,b in pairs:
+            if a in its and b in its:
+                i=its.index(a); its[i]=a+" "+b
+                if its.index(b)>i: del its[its.index(b)]
 json.dump({"generated":"2026-12-06","source":"recipes/*.pdf via pdftotext","recipes":res},open('family/ingredients.json','w'),indent=1,ensure_ascii=False)
 for s,n in report: print(n,s)
 
@@ -58,6 +67,10 @@ for s_,r in d.items():
 for s_,r in d.items():
     if not r['ingredients'] and s_.endswith('-original-2015') and s_[:-14] in d:
         r['ingredients']=list(d[s_[:-14]]['ingredients'])
-        r['note']='Scanned card with no text layer; ingredients copied from the newer card.'
+        r['note']='Scanned card with no text layer; ingredients copied from the newer Bacon Jam Roasted Potatoes card.'
 J['note']='Keyed by recipe slug (PDF filename in recipes/ and 2nd field in recipes/manifest.json).'
 json.dump(J,open('family/ingredients.json','w'),indent=1,ensure_ascii=False)
+
+m2=json.load(open('recipes/manifest.json'))
+missing=[r[1] for v in m2.values() for r in v if not J['recipes'].get(r[1],{}).get('ingredients')]
+print('Recipes without ingredients:', ', '.join(missing) if missing else 'none')
