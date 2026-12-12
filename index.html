@@ -272,12 +272,13 @@ var PANDORA_STATIONS = [
   { label: "Bruno Mars Radio", url: "https://pandora.app.link/vWsf4ScgR7b" }
 ];
 /* Kitchen build id. build.txt must match so an installed Home Screen app reloads. */
-var KITCHEN_BUILD = "20261206d";
+var KITCHEN_BUILD = "20261211a";
 /* Foodie recipes come from recipes/manifest.json: category -> [[name, slug, driveId]]. */
 var FOODIE_DRIVE_URL = "https://drive.google.com/drive/folders/0B9HMBn2wtvIJMWN3MWczb1dha0k?resourcekey=0-NPgg2e5zaboIKZtEoId4Yg";
 var RECIPE_ORDER = ["Mains", "Soups & Chili", "Sides", "Apps & Snacks", "Sauces & Dressings", "Desserts"];
 var RECIPES = null;
-(function(){
+/* Checks build.txt for a newer version; runs at load, hourly, and when the iPad wakes. */
+function checkKitchenBuild(){
   var remote, x;
   try{
     x=new XMLHttpRequest();
@@ -289,9 +290,12 @@ var RECIPES = null;
       try{if(sessionStorage.getItem("k_bust")===remote)return;sessionStorage.setItem("k_bust",remote);}catch(e){}
       location.replace(location.pathname+"?v="+encodeURIComponent(remote));
     };
+    x.onerror=function(){};
     x.send();
   }catch(e){}
-})();
+}
+checkKitchenBuild();
+setInterval(checkKitchenBuild,60*60*1000);
 (function(){
 "use strict";
 var TZ="America/Chicago";
@@ -1023,7 +1027,13 @@ tickClock();
   save();
 })();
 paint();
-setInterval(function(){tickClock();checkTimers();},500);
+var tvDay=todayStr();
+// the iPad stays on for days: re-load the TV board when the Chicago date changes
+function checkTvDay(){
+  var d=todayStr();
+  if(d!==tvDay){tvDay=d;loadTv();bootMascot();}
+}
+setInterval(function(){tickClock();checkTimers();checkTvDay();},500);
 loadTv();
 bootMascot();
 loadManifest();
@@ -1032,7 +1042,7 @@ if($("wxclose"))$("wxclose").addEventListener("click",closeForecast,false);
 loadWx();setInterval(loadWx,30*60*1000);
 // when the iPad wakes or the app returns to the front, refresh everything
 document.addEventListener("visibilitychange",function(){
-  if(!document.hidden){tickClock();checkTimers();loadWx();getLock();fitTvBoard();}
+  if(!document.hidden){tickClock();checkTimers();tvDay=todayStr();loadTv();checkKitchenBuild();loadWx();getLock();fitTvBoard();}
 },false);
 // keep the screen on where Safari supports it
 var lock=null;
