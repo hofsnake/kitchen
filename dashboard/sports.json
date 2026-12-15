@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T06:02:21-06:00",
+  "fetchedAt": "2026-12-15T02:06:56-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -10,12 +10,12 @@
       "game": {
         "state": "pre",
         "statusText": "Scheduled",
-        "start": "2026-12-15T01:00:00Z",
+        "start": "2026-12-17T00:30:00Z",
         "timeTbd": false,
-        "homeAway": "home",
-        "opponent": "Bucks",
-        "opponentName": "Milwaukee Bucks",
-        "opponentAbbr": "MIL",
+        "homeAway": "away",
+        "opponent": "Nets",
+        "opponentName": "Brooklyn Nets",
+        "opponentAbbr": "BKN",
         "usAbbr": "DAL",
         "scoreUs": null,
         "scoreThem": null
