@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:35:40-06:00",
+  "fetchedAt": "2026-12-16T14:50:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,11 +7,7 @@
       "source": "The Guardian"
     },
     {
-      "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
-      "source": "Politico"
-    },
-    {
-      "title": "US immigration agent charged over death of Alex Pretti still being sought",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "source": "BBC"
     },
     {
@@ -21,6 +17,10 @@
     {
       "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "source": "NPR"
     }
   ]
 }
