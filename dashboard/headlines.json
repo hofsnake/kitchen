@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T22:58:47-06:00",
+  "fetchedAt": "2026-12-15T23:13:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "CBS News"
     },
     {
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "source": "NPR"
+    },
+    {
       "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
       "source": "The Guardian"
     },
     {
-      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
-      "source": "AP News"
-    },
-    {
-      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-      "source": "NPR"
+      "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+      "source": "BBC"
     }
   ]
 }
