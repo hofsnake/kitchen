@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-16T14:50:40-06:00",
+  "fetchedAt": "2026-12-16T15:20:40-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
-      "source": "The Guardian"
-    },
     {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "source": "BBC"
     },
     {
+      "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+      "source": "Axios"
+    },
+    {
+      "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
+      "source": "Politico"
+    },
+    {
+      "title": "DHS to end temporary protected status for Sudan after 29 years",
+      "source": "Fox News"
+    },
+    {
       "title": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
       "source": "The Christian Science Monitor"
-    },
-    {
-      "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-      "source": "NPR"
     }
   ]
 }
