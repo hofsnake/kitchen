@@ -1,6 +1,6 @@
-# Living-room dashboard
+# TV app
 
-Public TV page for the kitchen site: [https://hofsnake.github.io/kitchen/dashboard/](https://hofsnake.github.io/kitchen/dashboard/)
+TV app (public TV page): [https://hofsnake.github.io/kitchen/dashboard/](https://hofsnake.github.io/kitchen/dashboard/)
 
 Open it in Safari on the iPhone or iPad, turn the device sideways, and AirPlay or screen-mirror it to the Apple TV. It is built for a 16:9 screen across the room: dark background, large type, no buttons. It refreshes data every few minutes and reloads itself about once an hour.
 
