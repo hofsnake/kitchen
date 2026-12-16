@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:43:47-06:00",
+  "fetchedAt": "2026-12-15T20:58:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,19 +7,19 @@
       "source": "Reuters"
     },
     {
-      "title": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
-      "source": "NBC News"
-    },
-    {
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "source": "NPR"
     },
     {
-      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
-      "source": "AP News"
+      "title": "Pentagon policy bill goes down in flames",
+      "source": "Politico"
     },
     {
-      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+      "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+      "source": "NBC News"
+    },
+    {
+      "title": "GOP senators chafe at potential restrictions on Lutnick testimony",
       "source": "Politico"
     }
   ]
