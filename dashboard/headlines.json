@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-15T21:28:47-06:00",
+  "fetchedAt": "2026-12-15T21:43:46-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
-      "source": "Reuters"
+      "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+      "source": "AP News"
     },
     {
-      "title": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
-      "source": "NBC News"
+      "title": "World leaders chart own course, expose rifts with Trump at G20",
+      "source": "Reuters"
     },
     {
       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
@@ -19,8 +19,8 @@
       "source": "Reuters"
     },
     {
-      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
-      "source": "AP News"
+      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+      "source": "Politico"
     }
   ]
 }
