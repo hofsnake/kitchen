@@ -206,7 +206,8 @@ html,body{margin:0;height:100%;overflow:hidden;background:#05060a;color:#f3f0e8;
       <article id="game-cowboys" class="game cowboys"></article>
     </section>
     <section id="photos" class="panel">
-      <div id="photolabel" class="label">Photos</div>
+      <div id="photolabel" class="label">Cactus Hotel cam, live</div>
+      <video id="cactuscam" muted autoplay playsinline webkit-playsinline style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
       <img id="photoA" alt="">
       <img id="photoB" alt="">
       <div id="caption"></div>
@@ -232,6 +233,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#05060a;color:#f3f0e8;
   </footer>
 </div>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script>
 (function(){
 "use strict";
@@ -871,13 +873,30 @@ function loadStocks(){
   });
 }
 
+
+// Cactus Hotel rooftop cam (KLST/KSAN public Nest stream, same feed Traffic Eyes uses). Live video, restarted every 15 minutes.
+var CAM_URL="https://stream-ue1-charlie.dropcam.com/nexus_aac/5c955078ae01458b8b68b06ca3e49a3a/playlist.m3u8?public=uUFOMNMAHo";
+var camHls=null;
+function startCam(){
+  var v=$("cactuscam");if(!v)return;
+  $("caption").textContent="Downtown San Angelo, looking north";
+  var url=CAM_URL+"&t="+Date.now();
+  if(camHls){try{camHls.destroy();}catch(e){}camHls=null;}
+  if(v.canPlayType("application/vnd.apple.mpegurl")){
+    v.src=url;
+  }else if(window.Hls&&Hls.isSupported()){
+    camHls=new Hls({liveSyncDurationCount:3});
+    camHls.loadSource(url);camHls.attachMedia(v);
+    camHls.on(Hls.Events.ERROR,function(e,d){if(d&&d.fatal)setTimeout(startCam,30000);});
+  }else{$("caption").textContent="Live cam not supported on this screen";return;}
+  var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
+}
 function refreshAll(){
   loadWx();
   loadTv();
   loadSports();
   loadStocks();
   loadHeadlines();
-  loadPhotos();
   loadCountdowns();
 }
 function rotatePanels(){
@@ -902,6 +921,10 @@ $("game-cowboys").innerHTML='<div class="grow"><span class="glabel">Cowboys</spa
 tick();
 setInterval(tick,1000);
 refreshAll();
+startCam();
+setInterval(startCam,15*60*1000);
+$("cactuscam").addEventListener("error",function(){setTimeout(startCam,30000);},false);
+$("cactuscam").addEventListener("stalled",function(){setTimeout(startCam,30000);},false);
 setInterval(refreshAll,3*60*1000);
 setInterval(rotatePanels,10*60*1000);
 setTimeout(function(){location.reload();},60*60*1000);
