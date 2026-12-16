@@ -19,6 +19,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#05060a;color:#f3f0e8;
   -webkit-text-size-adjust:100%;-webkit-user-select:none;user-select:none}
 #drift{height:100%;padding:1.5vh 1.5vw 1.1vh;
   -webkit-animation:drift 900s ease-in-out infinite;animation:drift 900s ease-in-out infinite}
+@supports(padding:max(0px)){#drift{padding-left:max(1.5vw,calc(env(safe-area-inset-left) + .5vw));padding-right:max(1.5vw,calc(env(safe-area-inset-right) + .5vw));padding-bottom:max(1.1vh,env(safe-area-inset-bottom))}}
 #screen{height:100%;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;min-height:0}
 #top{display:-webkit-flex;display:flex;-webkit-align-items:flex-end;align-items:flex-end;-webkit-justify-content:space-between;justify-content:space-between;
   -webkit-flex:0 0 auto;flex:0 0 auto;padding:0 .2vw .6vh}
