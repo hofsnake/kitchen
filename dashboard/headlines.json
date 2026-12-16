@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-15T18:58:47-06:00",
+  "fetchedAt": "2026-12-15T19:13:47-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "World leaders chart own course, expose rifts with Trump at G20",
       "source": "Reuters"
-    },
-    {
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "source": "The Guardian"
     },
     {
       "title": "Dashcam shows moments before Border Protection agent fatally shot SF educator",
@@ -19,8 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Pet raccoon mauls 4-month-old girl to death at Florida daycare",
+      "title": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
       "source": "NBC News"
+    },
+    {
+      "title": "4-month-old baby dies after being attacked by pet raccoon at home daycare in Florida, officials say",
+      "source": "ABC7 Los Angeles"
     }
   ]
 }
