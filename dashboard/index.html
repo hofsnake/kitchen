@@ -901,18 +901,24 @@ function loadStocksFile(){
     doneOne();
   });
 }
+// CNBC's keyless quote feed allows cross-origin browser requests, so the ticker reads it
+// directly every 3 minutes. Retry once before falling back to stocks.json.
 function loadStocks(){
   loadSymbolList(function(symbols){
-    xhr(cnbcUrl(symbols),function(err,j){
-      var pack=(!err&&j)?fromCnbc(j,symbols):null;
-      if(pack){
-        cacheSet("dash_stocks",pack);
-        renderTicker(pack,false);
-        doneOne();
-        return;
-      }
-      loadStocksFile();
-    });
+    function attempt(triesLeft){
+      xhr(cnbcUrl(symbols),function(err,j){
+        var pack=(!err&&j)?fromCnbc(j,symbols):null;
+        if(pack){
+          cacheSet("dash_stocks",pack);
+          renderTicker(pack,false);
+          doneOne();
+          return;
+        }
+        if(triesLeft>0){setTimeout(function(){attempt(triesLeft-1);},4000);return;}
+        loadStocksFile();
+      });
+    }
+    attempt(1);
   });
 }
 

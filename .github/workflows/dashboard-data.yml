@@ -5,12 +5,16 @@ on:
     # Every 15 minutes, 11:00–23:59 UTC and 00:00–05:59 UTC, all week.
     # Covers the US cash session in both EST and EDT, and evening
     # Mavericks and Cowboys games on the San Angelo clock.
+    # GitHub often skips these slots, so each run that does start keeps
+    # refreshing every 15 minutes for up to ~5.5 hours, and hands off to
+    # a fresh run before the 6-hour job limit.
     - cron: "*/15 11-23 * * *"
     - cron: "*/15 0-5 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: dashboard-data
@@ -19,21 +23,50 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch quotes, scores, and headlines
-        run: python3 scripts/fetch_dashboard_data.py
-
-      - name: Commit data if it changed
+      - name: Refresh every 15 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -u
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dashboard/stocks.json dashboard/sports.json dashboard/headlines.json
-          if git diff --cached --quiet; then
-            echo "No dashboard data change."
-            exit 0
-          fi
-          git commit -m "Update TV dashboard data"
-          git push
+          START=$(date +%s)
+          RUN_FOR=$((330 * 60))   # keep looping this long
+          EVERY=$((15 * 60))
+          while :; do
+            LOOP_START=$(date +%s)
+            # Take whatever is on main now (other pushes, earlier data commits).
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/fetch_dashboard_data.py || echo "fetch script failed"
+            git add dashboard/stocks.json dashboard/sports.json dashboard/headlines.json
+            if git diff --cached --quiet; then
+              echo "No dashboard data change."
+            else
+              git commit -q -m "Update TV dashboard data"
+              for try in 1 2 3; do
+                if git push -q origin HEAD:main; then break; fi
+                echo "push failed, retry $try"
+                git pull -q --rebase origin main || true
+                sleep 10
+              done
+            fi
+            NOW=$(date +%s)
+            HOUR=$((10#$(TZ=UTC date +%H)))
+            # Stay inside the 11:00–05:59 UTC window.
+            if [ $HOUR -ge 6 ] && [ $HOUR -lt 11 ]; then
+              echo "Outside refresh window; stopping."
+              exit 0
+            fi
+            if [ $((NOW - START + EVERY)) -gt $RUN_FOR ]; then
+              echo "Handing off to a fresh run."
+              gh workflow run dashboard-data.yml --ref main -R "$GITHUB_REPOSITORY" || echo "handoff failed"
+              exit 0
+            fi
+            SLEEP=$((EVERY - (NOW - LOOP_START)))
+            [ $SLEEP -gt 0 ] && sleep $SLEEP
+          done
