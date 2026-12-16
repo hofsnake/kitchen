@@ -81,6 +81,21 @@ html,body{margin:0;height:100%;overflow:hidden;background:#05060a;color:#f3f0e8;
 .dash{font-size:4vh;color:#9aa3b5;padding:0 1vw;line-height:1}
 .gstatus{margin-top:.55vh;font-size:2vh;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#d5dbe6}
 .gstatus.live{color:#ffbf3c}
+/* compact game cards: both fit in about one old card's space */
+#sports{-webkit-flex:.6 1 0;flex:.6 1 0;-webkit-justify-content:flex-start;justify-content:flex-start}
+#sports .game{-webkit-flex:0 0 auto;flex:0 0 auto;padding:.7vh .8vw;border-radius:1.2vh}
+#sports .game+.game{margin-top:.8vh}
+#sports .glabel{font-size:1.4vh}
+#sports .gleague{font-size:1.2vh}
+#sports .gopp{font-size:2.4vh;margin-top:.2vh}
+#sports .gmeta{font-size:1.6vh;margin-top:.15vh}
+#sports .gwhen{font-size:3.4vh;margin-top:.2vh}
+#sports .gwhen span{font-size:1.5vh}
+#sports .gscore{margin-top:.2vh}
+#sports .pts{font-size:3.4vh}
+#sports .abbr{font-size:1.2vh}
+#sports .dash{font-size:2.4vh;padding:0 .5vw}
+#sports .gstatus{font-size:1.4vh;margin-top:.2vh}
 .gstatus.live:before{content:"";display:inline-block;width:.7vh;height:.7vh;border-radius:50%;background:#ffbf3c;margin-right:.45vw;vertical-align:middle;
   -webkit-animation:pulse 1.4s ease-in-out infinite;animation:pulse 1.4s ease-in-out infinite}
 #photos{position:relative;padding:0;background:#1a120e;background-image:-webkit-linear-gradient(top,#24344f,#c4553a 58%,#1a120e);background-image:linear-gradient(#24344f,#c4553a 58%,#1a120e)}
