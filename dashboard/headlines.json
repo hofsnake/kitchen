@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-15T22:13:48-06:00",
+  "fetchedAt": "2026-12-15T22:28:47-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
+      "source": "AP News"
+    },
+    {
+      "title": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say",
+      "source": "CBS News"
+    },
     {
       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "source": "NPR"
     },
     {
-      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
-      "source": "AP News"
+      "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+      "source": "The Guardian"
     },
     {
-      "title": "Pentagon policy bill goes down in flames",
+      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
       "source": "Politico"
-    },
-    {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
-      "source": "Reuters"
-    },
-    {
-      "title": "Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting",
-      "source": "ABC7 Bay Area"
     }
   ]
 }
