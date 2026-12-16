@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-16T15:50:40-06:00",
+  "fetchedAt": "2026-12-16T16:05:42-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "source": "BBC"
-    },
     {
       "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
       "source": "Axios"
     },
     {
-      "title": "DHS to end temporary protected status for Sudan after 29 years",
-      "source": "Fox News"
+      "title": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
+      "source": "Politico"
+    },
+    {
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "source": "BBC"
     },
     {
       "title": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
       "source": "The Christian Science Monitor"
     },
     {
-      "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
-      "source": "Reuters"
+      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+      "source": "NBC News"
     }
   ]
 }
