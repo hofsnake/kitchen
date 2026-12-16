@@ -882,20 +882,35 @@ function loadStocks(){
 }
 
 
-// Cactus Hotel rooftop cam (KLST/KSAN public Nest stream, same feed Traffic Eyes uses). Live video, restarted every 15 minutes.
-var CAM_URL="https://stream-ue1-charlie.dropcam.com/nexus_aac/5c955078ae01458b8b68b06ca3e49a3a/playlist.m3u8?public=uUFOMNMAHo";
-var camHls=null;
+// Cactus Hotel rooftop cams (public Nest streams, same feeds Traffic Eyes uses). All four share one server,
+// so on a drop we fail over to the next view; hls.js stays a few segments behind live so it skips half-written segments.
+var CAMS=[
+ {cap:"Downtown San Angelo, looking north",url:"https://stream-ue1-charlie.dropcam.com/nexus_aac/5c955078ae01458b8b68b06ca3e49a3a/playlist.m3u8?public=uUFOMNMAHo"},
+ {cap:"Downtown San Angelo, looking east",url:"https://stream-ue1-charlie.dropcam.com/nexus_aac/a82ccc387de84b468f6668a56bb2d53b/playlist.m3u8?public=fsFj8yezDv"},
+ {cap:"Downtown San Angelo, looking south",url:"https://stream-ue1-charlie.dropcam.com/nexus_aac/0988184a584c4d5cab2164ca2c6fe9dc/playlist.m3u8?public=wRuwISTfUl"},
+ {cap:"Downtown San Angelo, looking west",url:"https://stream-ue1-charlie.dropcam.com/nexus_aac/5d513508022b45078ee89967ed6ccd35/playlist.m3u8?public=K2QLzt7Tdc"}
+];
+var camIdx=0,camHls=null,camRetry=null;
+function camFail(){
+  if(camRetry)return;
+  camRetry=setTimeout(function(){camRetry=null;camIdx=(camIdx+1)%CAMS.length;startCam();},5000);
+}
 function startCam(){
   var v=$("cactuscam");if(!v)return;
-  $("caption").textContent="Downtown San Angelo, looking north";
-  var url=CAM_URL+"&t="+Date.now();
+  var cam=CAMS[camIdx];
+  $("caption").textContent=cam.cap;
+  var url=cam.url+"&t="+Date.now();
   if(camHls){try{camHls.destroy();}catch(e){}camHls=null;}
   if(v.canPlayType("application/vnd.apple.mpegurl")){
     v.src=url;
   }else if(window.Hls&&Hls.isSupported()){
-    camHls=new Hls({liveSyncDurationCount:3});
+    camHls=new Hls({liveSyncDurationCount:4,liveMaxLatencyDurationCount:10,fragLoadingMaxRetry:6,fragLoadingRetryDelay:1000,manifestLoadingMaxRetry:4,levelLoadingMaxRetry:4});
     camHls.loadSource(url);camHls.attachMedia(v);
-    camHls.on(Hls.Events.ERROR,function(e,d){if(d&&d.fatal)setTimeout(startCam,30000);});
+    camHls.on(Hls.Events.ERROR,function(e,d){
+      if(!d||!d.fatal)return;
+      if(d.type===Hls.ErrorTypes.MEDIA_ERROR){try{camHls.recoverMediaError();return;}catch(x){}}
+      camFail();
+    });
   }else{$("caption").textContent="Live cam not supported on this screen";return;}
   var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
 }
@@ -931,8 +946,8 @@ setInterval(tick,1000);
 refreshAll();
 startCam();
 setInterval(startCam,15*60*1000);
-$("cactuscam").addEventListener("error",function(){setTimeout(startCam,30000);},false);
-$("cactuscam").addEventListener("stalled",function(){setTimeout(startCam,30000);},false);
+$("cactuscam").addEventListener("error",camFail,false);
+$("cactuscam").addEventListener("stalled",function(){var v=$("cactuscam");setTimeout(function(){if(v.paused||v.readyState<3)camFail();},8000);},false);
 setInterval(refreshAll,3*60*1000);
 setInterval(rotatePanels,10*60*1000);
 setTimeout(function(){location.reload();},60*60*1000);
