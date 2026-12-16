@@ -522,14 +522,14 @@ function fitScale(host,box,prop,maxS){
   host.style.setProperty(prop,String(Math.floor(lo*100)/100));
 }
 function fitBig(){
-  fitScale($("counts"),$("countrow"),"--cs",2.4);
-  fitScale($("news"),$("newsbody"),"--hs",2.4);
+  fitScale($("counts"),$("countrow"),"--cs",4);
+  fitScale($("news"),$("newsbody"),"--hs",3.5);
 }
 window.addEventListener("resize",function(){setTimeout(fitBig,200);},false);
 setInterval(function(){
   var n=$("news"),c=$("counts");
-  if(n&&(n.scrollHeight>n.clientHeight+1||overflows($("newsbody"))))fitScale(n,$("newsbody"),"--hs",2.4);
-  if(c&&(c.scrollHeight>c.clientHeight+1||overflows($("countrow"))))fitScale(c,$("countrow"),"--cs",2.4);
+  if(n&&(n.scrollHeight>n.clientHeight+1||overflows($("newsbody"))))fitScale(n,$("newsbody"),"--hs",3.5);
+  if(c&&(c.scrollHeight>c.clientHeight+1||overflows($("countrow"))))fitScale(c,$("countrow"),"--cs",4);
 },1500);
 function fitTv(){
   var box=$("tvlist"),scale=1,guard=0;
@@ -653,7 +653,7 @@ function renderCountdowns(items){
     h+='<div class="count"><div class="n">'+esc(num)+'</div><div class="u">'+esc(unit)+'</div><div class="l">'+esc(item.label||"")+'</div></div>';
   }
   row.innerHTML=h;
-  fitScale($("counts"),$("countrow"),"--cs",2.4);
+  fitScale($("counts"),$("countrow"),"--cs",4);
 }
 function loadCountdowns(){
   xhr(bust("countdowns.json"),function(err,j){
@@ -688,7 +688,7 @@ function showHeadline(){
     el.textContent=title;
     $("headsrc").textContent=item.source||"";
     renderDots(items.length,headI%items.length);
-    fitScale($("news"),$("newsbody"),"--hs",2.4);
+    fitScale($("news"),$("newsbody"),"--hs",3.5);
     headI++;
     body.style.opacity="1";
   },items.length?280:0);
