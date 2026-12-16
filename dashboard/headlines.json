@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-15T22:43:47-06:00",
+  "fetchedAt": "2026-12-15T22:58:47-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
+      "title": "G20 leaders diverge from Trump before he dines with Xi",
       "source": "Reuters"
     },
     {
@@ -11,16 +11,16 @@
       "source": "CBS News"
     },
     {
-      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-      "source": "NPR"
-    },
-    {
       "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
       "source": "The Guardian"
     },
     {
-      "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
-      "source": "NBC News"
+      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+      "source": "AP News"
+    },
+    {
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "source": "NPR"
     }
   ]
 }
