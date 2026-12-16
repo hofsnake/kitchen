@@ -96,6 +96,10 @@ html,body{margin:0;height:100%;overflow:hidden;background:#05060a;color:#f3f0e8;
 #sports .abbr{font-size:1.2vh}
 #sports .dash{font-size:2.4vh;padding:0 .5vw}
 #sports .gstatus{font-size:1.4vh;margin-top:.2vh}
+/* balanced layout: TV smaller, live cam gets the room */
+#tv{-webkit-flex:.9 1 0;flex:.9 1 0}
+#sports{-webkit-flex:.55 1 0;flex:.55 1 0}
+#photos{-webkit-flex:1.45 1 0;flex:1.45 1 0}
 .gstatus.live:before{content:"";display:inline-block;width:.7vh;height:.7vh;border-radius:50%;background:#ffbf3c;margin-right:.45vw;vertical-align:middle;
   -webkit-animation:pulse 1.4s ease-in-out infinite;animation:pulse 1.4s ease-in-out infinite}
 #photos{position:relative;padding:0;background:#1a120e;background-image:-webkit-linear-gradient(top,#24344f,#c4553a 58%,#1a120e);background-image:linear-gradient(#24344f,#c4553a 58%,#1a120e)}
