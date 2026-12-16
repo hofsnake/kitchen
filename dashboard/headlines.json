@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T16:20:40-06:00",
+  "fetchedAt": "2026-12-16T16:35:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNBC"
     },
     {
-      "title": "DHS to end temporary protected status for Sudan after 29 years",
-      "source": "Fox News"
+      "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+      "source": "The Guardian"
     },
     {
       "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "source": "BBC"
     },
     {
-      "title": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister",
-      "source": "San Francisco Chronicle"
+      "title": "DHS to end temporary protected status for Sudan after 29 years",
+      "source": "Fox News"
     },
     {
-      "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips",
-      "source": "PBS"
+      "title": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister",
+      "source": "San Francisco Chronicle"
     }
   ]
 }
