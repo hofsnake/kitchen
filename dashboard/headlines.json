@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:20:40-06:00",
+  "fetchedAt": "2026-12-16T14:35:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Politico"
     },
     {
-      "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
-      "source": "Reuters"
+      "title": "US immigration agent charged over death of Alex Pretti still being sought",
+      "source": "BBC"
+    },
+    {
+      "title": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
+      "source": "The Christian Science Monitor"
     },
     {
       "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
       "source": "Al Jazeera"
-    },
-    {
-      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-      "source": "NPR"
     }
   ]
 }
