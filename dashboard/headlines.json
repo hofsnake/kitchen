@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-15T21:58:47-06:00",
+  "fetchedAt": "2026-12-15T22:13:48-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
-      "source": "Reuters"
-    },
     {
       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "source": "NPR"
     },
     {
-      "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
-      "source": "Reuters"
-    },
-    {
-      "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
-      "source": "NBC News"
+      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+      "source": "AP News"
     },
     {
       "title": "Pentagon policy bill goes down in flames",
       "source": "Politico"
+    },
+    {
+      "title": "World leaders chart own course, expose rifts with Trump at G20",
+      "source": "Reuters"
+    },
+    {
+      "title": "Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting",
+      "source": "ABC7 Bay Area"
     }
   ]
 }
