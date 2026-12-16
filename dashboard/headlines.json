@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T19:28:47-06:00",
+  "fetchedAt": "2026-12-15T19:43:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
-      "source": "NPR"
-    },
-    {
       "title": "Dashcam shows moments before Border Protection agent fatally shot SF educator",
       "source": "SFGATE"
     },
     {
       "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
       "source": "AP News"
+    },
+    {
+      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+      "source": "Politico"
     }
   ]
 }
