@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-15T20:58:47-06:00",
+  "fetchedAt": "2026-12-15T21:13:47-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+      "source": "AP News"
+    },
     {
       "title": "World leaders chart own course, expose rifts with Trump at G20",
       "source": "Reuters"
@@ -17,10 +21,6 @@
     {
       "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
       "source": "NBC News"
-    },
-    {
-      "title": "GOP senators chafe at potential restrictions on Lutnick testimony",
-      "source": "Politico"
     }
   ]
 }
