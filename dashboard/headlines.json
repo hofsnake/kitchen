@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-15T20:13:47-06:00",
+  "fetchedAt": "2026-12-15T20:28:47-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "World leaders chart own course, expose rifts with Trump at G20",
       "source": "Reuters"
-    },
-    {
-      "title": "Full video reveals Olivia Kim Quinn followed, threatened to kill federal officer before fatal shooting",
-      "source": "San Francisco Chronicle"
     },
     {
       "title": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
@@ -19,7 +15,11 @@
       "source": "Axios"
     },
     {
-      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+      "source": "AP News"
+    },
+    {
+      "title": "GOP senators chafe at potential restrictions on Lutnick testimony",
       "source": "Politico"
     }
   ]
