@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-15T22:28:47-06:00",
+  "fetchedAt": "2026-12-15T22:43:47-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
-      "source": "AP News"
+      "title": "World leaders chart own course, expose rifts with Trump at G20",
+      "source": "Reuters"
     },
     {
       "title": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say",
@@ -19,8 +19,8 @@
       "source": "The Guardian"
     },
     {
-      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
-      "source": "Politico"
+      "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+      "source": "NBC News"
     }
   ]
 }
