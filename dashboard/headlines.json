@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T19:13:47-06:00",
+  "fetchedAt": "2026-12-15T19:28:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "Dashcam shows moments before Border Protection agent fatally shot SF educator",
-      "source": "SFGATE"
-    },
-    {
-      "title": "Ty Cobb predicts Lutnick will resign or be fired after testimony",
-      "source": "The Hill"
-    },
-    {
       "title": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
       "source": "NBC News"
     },
     {
-      "title": "4-month-old baby dies after being attacked by pet raccoon at home daycare in Florida, officials say",
-      "source": "ABC7 Los Angeles"
+      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "source": "NPR"
+    },
+    {
+      "title": "Dashcam shows moments before Border Protection agent fatally shot SF educator",
+      "source": "SFGATE"
+    },
+    {
+      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+      "source": "AP News"
     }
   ]
 }
