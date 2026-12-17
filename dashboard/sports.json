@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T21:20:52-06:00",
+  "fetchedAt": "2026-12-17T00:05:52-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-17T00:30:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-18T00:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
-        "opponent": "Nets",
-        "opponentName": "Brooklyn Nets",
-        "opponentAbbr": "BKN",
+        "opponent": "76ers",
+        "opponentName": "Philadelphia 76ers",
+        "opponentAbbr": "PHI",
         "usAbbr": "DAL",
-        "scoreUs": "124",
-        "scoreThem": "118"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {
