@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T18:35:40-06:00",
+  "fetchedAt": "2026-12-16T18:50:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Fox News"
     },
     {
-      "title": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister",
-      "source": "San Francisco Chronicle"
+      "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9",
+      "source": "New York Post"
     },
     {
-      "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips",
-      "source": "PBS"
+      "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+      "source": "The Guardian"
     }
   ]
 }
