@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:05:53-06:00",
+  "fetchedAt": "2026-12-16T22:20:53-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "BBC"
     },
     {
-      "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-      "source": "CNN"
+      "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB",
+      "source": "New York Post"
+    },
+    {
+      "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in \"impermissible gifts\"",
+      "source": "CBS News"
     },
     {
       "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
       "source": "The Guardian"
     },
     {
-      "title": "‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls",
-      "source": "Politico"
-    },
-    {
       "title": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-      "source": "AP News"
+      "source": "CNN"
     }
   ]
 }
