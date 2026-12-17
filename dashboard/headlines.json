@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-17T17:10:22-06:00",
+  "fetchedAt": "2026-12-17T17:25:23-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-      "source": "Reuters"
-    },
     {
       "title": "Jacky Liang case: 15-year-old girl charged released on supervision",
       "source": "ABC7 New York"
@@ -19,8 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-      "source": "PBS"
+      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+      "source": "NBC News"
+    },
+    {
+      "title": "'Significant' Christmas week storm to hit huge swath of US",
+      "source": "USA Today"
     }
   ]
 }
