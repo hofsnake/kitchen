@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-17T17:40:23-06:00",
+  "fetchedAt": "2026-12-17T17:55:22-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "source": "BBC"
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "source": "NPR"
+    },
+    {
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "source": "Reuters"
     },
     {
       "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
@@ -15,12 +19,8 @@
       "source": "WCVB"
     },
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "source": "NPR"
-    },
-    {
-      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-      "source": "PBS"
+      "title": "Karen Read settles lawsuit with Town of Canton. Here are the details of the agreement.",
+      "source": "CBS News"
     }
   ]
 }
