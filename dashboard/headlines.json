@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-16T18:20:40-06:00",
+  "fetchedAt": "2026-12-16T18:35:40-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "source": "CNBC"
+    },
     {
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "source": "BBC"
@@ -15,12 +19,8 @@
       "source": "San Francisco Chronicle"
     },
     {
-      "title": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
-      "source": "NBC News"
-    },
-    {
-      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-      "source": "NBC News"
+      "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips",
+      "source": "PBS"
     }
   ]
 }
