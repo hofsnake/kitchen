@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T10:55:06-06:00",
+  "fetchedAt": "2026-12-17T11:10:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,8 @@
       "source": "NPR"
     },
     {
-      "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second term agenda",
-      "source": "NBC News"
+      "title": "US Commerce Secretary Howard Lutnick testifying about Nvidia chip exports to China - follow live",
+      "source": "BBC"
     },
     {
       "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
@@ -19,8 +19,8 @@
       "source": "AP News"
     },
     {
-      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-      "source": "The Guardian"
+      "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
+      "source": "The Hill"
     }
   ]
 }
