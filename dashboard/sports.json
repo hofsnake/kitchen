@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T20:35:53-06:00",
+  "fetchedAt": "2026-12-16T20:50:53-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "7:19 - 4th",
+        "statusText": "3:14 - 4th",
         "start": "2026-12-17T00:30:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,8 +17,8 @@
         "opponentName": "Brooklyn Nets",
         "opponentAbbr": "BKN",
         "usAbbr": "DAL",
-        "scoreUs": "102",
-        "scoreThem": "95"
+        "scoreUs": "110",
+        "scoreThem": "100"
       }
     },
     {
