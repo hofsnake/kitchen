@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T10:09:34-06:00",
+  "fetchedAt": "2026-12-17T10:24:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
-      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-      "source": "The Guardian"
-    },
-    {
       "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
       "source": "Al Jazeera"
     },
     {
-      "title": "US population sees sharp decline in growth, Census Bureau data estimates",
-      "source": "BBC"
+      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
+      "source": "The Hill"
     }
   ]
 }
