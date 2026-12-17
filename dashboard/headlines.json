@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-17T14:40:06-06:00",
+  "fetchedAt": "2026-12-17T14:55:06-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
       "source": "NPR"
     },
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "source": "NPR"
+      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "source": "AP News"
     },
     {
       "title": "Jacky Liang case: Judge weighs release of 15-year-old girl",
@@ -19,8 +19,8 @@
       "source": "WCVB"
     },
     {
-      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
-      "source": "Reuters"
+      "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+      "source": "The Guardian"
     }
   ]
 }
