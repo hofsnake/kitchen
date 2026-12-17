@@ -1,14 +1,18 @@
 {
-  "fetchedAt": "2026-12-17T11:40:05-06:00",
+  "fetchedAt": "2026-12-17T11:55:07-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US Commerce Secretary Howard Lutnick testifying about Nvidia chip exports to China - follow live",
-      "source": "BBC"
+      "title": "Lutnick hearing live updates: Commerce Secretary faces Senate grilling over Nvidia chip scandal",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
       "source": "NPR"
+    },
+    {
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "source": "Al Jazeera"
     },
     {
       "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
@@ -17,10 +21,6 @@
     {
       "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
       "source": "NPR"
-    },
-    {
-      "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
-      "source": "The Hill"
     }
   ]
 }
