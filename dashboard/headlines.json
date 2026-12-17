@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T14:10:06-06:00",
+  "fetchedAt": "2026-12-17T14:25:06-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-      "source": "CNBC"
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "source": "NPR"
     },
     {
-      "title": "Missing New Hampshire fraudster Andrew Mahn no longer in US after his plane vanishes, police believe",
-      "source": "New York Post"
-    },
-    {
-      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
-      "source": "Reuters"
+      "title": "Pilot of missing plane hacked company while working for Massport",
+      "source": "WCVB"
     },
     {
       "title": "Jacky Liang case: Judge weighs release of 15-year-old girl",
       "source": "ABC7 New York"
     },
     {
-      "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
       "source": "PBS"
+    },
+    {
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "source": "NPR"
     }
   ]
 }
