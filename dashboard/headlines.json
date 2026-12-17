@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T08:09:34-06:00",
+  "fetchedAt": "2026-12-17T08:24:34-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "source": "BBC"
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "source": "NPR"
     },
     {
       "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
       "source": "The Guardian"
     },
     {
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "source": "NPR"
-    },
-    {
-      "title": "Murder charge for an immigration agent? A baffling legal battle begins",
-      "source": "USA Today"
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "source": "Al Jazeera"
     },
     {
       "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
       "source": "AP News"
+    },
+    {
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "source": "BBC"
     }
   ]
 }
