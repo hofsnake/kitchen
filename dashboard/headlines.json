@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-17T06:09:34-06:00",
+  "fetchedAt": "2026-12-17T06:24:34-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda",
       "source": "NBC News"
+    },
+    {
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "source": "NPR"
     },
     {
       "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
@@ -15,12 +19,8 @@
       "source": "The Hill"
     },
     {
-      "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
-      "source": "CNN"
-    },
-    {
-      "title": "Dashcam shows one side of Olivia Kim Quinn shooting. What happened off camera?",
-      "source": "Mission Local"
+      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+      "source": "The Guardian"
     }
   ]
 }
