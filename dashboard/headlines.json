@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T08:39:33-06:00",
+  "fetchedAt": "2026-12-17T09:09:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,7 +7,11 @@
       "source": "NPR"
     },
     {
-      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+      "title": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
       "source": "The Guardian"
     },
     {
@@ -17,10 +21,6 @@
     {
       "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
       "source": "AP News"
-    },
-    {
-      "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
-      "source": "Reuters"
     }
   ]
 }
