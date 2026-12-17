@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:35:52-06:00",
+  "fetchedAt": "2026-12-16T22:50:52-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "New York Post"
     },
     {
-      "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in \"impermissible gifts\"",
-      "source": "CBS News"
-    },
-    {
-      "title": "Mamdani administration takes law-and-order tack in partnership with Trump justice officials",
-      "source": "Politico"
+      "title": "Federal charges filed in 2 violent NYC subway cases, including Midtown hammer attack",
+      "source": "ABC7 New York"
     },
     {
       "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
       "source": "The Guardian"
+    },
+    {
+      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge",
+      "source": "AP News"
     }
   ]
 }
