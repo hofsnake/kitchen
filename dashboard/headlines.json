@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T15:55:23-06:00",
+  "fetchedAt": "2026-12-17T16:10:23-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "source": "NPR"
+      "title": "NYC becomes first American city to regulate Amazon delivery operations",
+      "source": "Politico"
     },
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "source": "NPR"
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "source": "Reuters"
     },
     {
       "title": "Jacky Liang case: Judge weighs release of 15-year-old girl",
       "source": "ABC7 New York"
     },
     {
-      "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-      "source": "The Guardian"
-    },
-    {
       "title": "Pilot of missing plane hacked company while working for Massport",
       "source": "WCVB"
+    },
+    {
+      "title": "Karen Read settles lawsuit with Town of Canton. Here are the details of the agreement.",
+      "source": "CBS News"
     }
   ]
 }
