@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-17T16:10:23-06:00",
+  "fetchedAt": "2026-12-17T16:55:23-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "NYC becomes first American city to regulate Amazon delivery operations",
-      "source": "Politico"
-    },
     {
       "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
       "source": "Reuters"
@@ -19,8 +15,12 @@
       "source": "WCVB"
     },
     {
-      "title": "Karen Read settles lawsuit with Town of Canton. Here are the details of the agreement.",
-      "source": "CBS News"
+      "title": "Arkansas chief justice faces bipartisan calls to resign over bar exam scandal",
+      "source": "Arkansas Advocate"
+    },
+    {
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "source": "NPR"
     }
   ]
 }
