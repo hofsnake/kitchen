@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T09:09:34-06:00",
+  "fetchedAt": "2026-12-17T09:24:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
-      "title": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal",
-      "source": "Yahoo Finance"
-    },
-    {
       "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
       "source": "The Guardian"
+    },
+    {
+      "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030",
+      "source": "AP News"
     },
     {
       "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
       "source": "Al Jazeera"
     },
     {
-      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-      "source": "AP News"
+      "title": "Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office - as it happened",
+      "source": "Reuters"
     }
   ]
 }
