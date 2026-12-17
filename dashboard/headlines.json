@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T00:05:52-06:00",
+  "fetchedAt": "2026-12-17T05:09:34-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Federal charges filed in 2 violent NYC subway cases, including Midtown hammer attack",
-      "source": "ABC7 New York"
+      "title": "Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda",
+      "source": "NBC News"
     },
     {
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
@@ -15,12 +15,12 @@
       "source": "CNN"
     },
     {
-      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge",
-      "source": "AP News"
+      "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "source": "Al Jazeera"
     },
     {
-      "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
-      "source": "The Hill"
+      "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+      "source": "AP News"
     }
   ]
 }
