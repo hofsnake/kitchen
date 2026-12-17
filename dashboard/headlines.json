@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T19:05:40-06:00",
+  "fetchedAt": "2026-12-16T19:20:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "San Francisco Chronicle"
     },
     {
-      "title": "DHS to end temporary protected status for Sudan after 29 years",
-      "source": "Fox News"
-    },
-    {
-      "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9",
-      "source": "New York Post"
-    },
-    {
       "title": "Michelle Obama recalls getting vibrator suggestions from daughters Malia and Sasha: 'They don't feel ashamed'",
       "source": "Page Six"
+    },
+    {
+      "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+      "source": "Axios"
+    },
+    {
+      "title": "‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls",
+      "source": "Politico"
     }
   ]
 }
