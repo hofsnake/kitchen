@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:25:23-06:00",
+  "fetchedAt": "2026-12-17T19:40:23-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "BBC"
     },
     {
-      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+      "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
       "source": "NBC News"
     },
     {
-      "title": "15-year-old girl charged in Jacky Liang's killing will be released from custody",
-      "source": "CBS News"
-    },
-    {
-      "title": "House ethics panel refers Rep. Andy Ogles for possible prosecution",
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
       "source": "AP News"
     },
     {
-      "title": "US sees more departures than arrivals amid immigration crackdown",
-      "source": "DW.com"
+      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "source": "PBS"
+    },
+    {
+      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+      "source": "NBC News"
     }
   ]
 }
