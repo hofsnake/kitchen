@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T15:48:05-06:00",
+  "fetchedAt": "2026-12-18T16:03:04-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
-      "source": "ABC7 New York"
-    },
     {
       "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
       "source": "CNN"
@@ -15,12 +11,16 @@
       "source": "AP News"
     },
     {
-      "title": "Report: Pilot who vanished from New Hampshire airport is now in Russia",
-      "source": "Boston 25 News"
+      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+      "source": "NBC News"
     },
     {
-      "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-      "source": "CBS News"
+      "title": "'Significant' Christmas week storm to hit huge swath of US",
+      "source": "USA Today"
+    },
+    {
+      "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
+      "source": "WMUR"
     }
   ]
 }
