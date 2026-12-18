@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T14:02:45-06:00",
+  "fetchedAt": "2026-12-18T14:32:45-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
-      "source": "ABC7 New York"
+      "title": "Live updates: Prosecutor asks judge to sentence Luigi Mangione to life in prison",
+      "source": "CNN"
     },
     {
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "source": "NPR"
     },
     {
-      "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
+      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
       "source": "AP News"
     },
     {
-      "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-      "source": "CBS News"
+      "title": "Court of appeals overturns Richard Allen conviction in Delphi murders",
+      "source": "WLFI"
     },
     {
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "source": "NPR"
+      "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+      "source": "NBC News"
     }
   ]
 }
