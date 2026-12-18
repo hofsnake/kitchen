@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T20:10:23-06:00",
+  "fetchedAt": "2026-12-17T20:25:23-06:00",
   "asOf": "2026-12-16T18:00:00-06:00",
   "source": "CNBC",
   "market": "pre",
@@ -34,9 +34,9 @@
     },
     {
       "symbol": "DIA",
-      "price": 489.09,
-      "change": 9.66,
-      "changePct": 2.02,
+      "price": 490.23,
+      "change": 10.8,
+      "changePct": 2.25,
       "ok": true
     }
   ]
