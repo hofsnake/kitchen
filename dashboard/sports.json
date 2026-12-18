@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T23:40:35-06:00",
+  "fetchedAt": "2026-12-18T00:10:35-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-18T00:00:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-20T01:00:00Z",
         "timeTbd": false,
-        "homeAway": "away",
-        "opponent": "76ers",
-        "opponentName": "Philadelphia 76ers",
-        "opponentAbbr": "PHI",
+        "homeAway": "home",
+        "opponent": "Bulls",
+        "opponentName": "Chicago Bulls",
+        "opponentAbbr": "CHI",
         "usAbbr": "DAL",
-        "scoreUs": "108",
-        "scoreThem": "111"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {
