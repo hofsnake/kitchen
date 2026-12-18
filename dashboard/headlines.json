@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:47:45-06:00",
+  "fetchedAt": "2026-12-18T15:02:46-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
-      "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
+      "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
       "source": "AP News"
     },
     {
-      "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-      "source": "CBS News"
-    },
-    {
-      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
-      "source": "AP News"
+      "title": "Where did everyone go? Why Florida’s population growth has slowed",
+      "source": "Tampa Bay Times"
     }
   ]
 }
