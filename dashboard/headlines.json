@@ -1,14 +1,18 @@
 {
-  "fetchedAt": "2026-12-17T18:25:23-06:00",
+  "fetchedAt": "2026-12-17T18:40:23-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-      "source": "Reuters"
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "source": "NPR"
     },
     {
-      "title": "15-year-old girl charged in Jacky Liang's killing will be released from custody",
-      "source": "CBS News"
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "source": "BBC"
+    },
+    {
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+      "source": "AP News"
     },
     {
       "title": "More people leaving US than arriving in reversal of historical immigration trend",
@@ -17,10 +21,6 @@
     {
       "title": "Pilot of missing plane hacked company while working for Massport",
       "source": "WCVB"
-    },
-    {
-      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
-      "source": "NBC News"
     }
   ]
 }

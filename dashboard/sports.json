@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T18:25:23-06:00",
+  "fetchedAt": "2026-12-17T18:40:23-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "4:59 - 1st",
+        "statusText": "10:41 - 2nd",
         "start": "2026-12-18T00:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,8 +17,8 @@
         "opponentName": "Philadelphia 76ers",
         "opponentAbbr": "PHI",
         "usAbbr": "DAL",
-        "scoreUs": "16",
-        "scoreThem": "21"
+        "scoreUs": "29",
+        "scoreThem": "27"
       }
     },
     {
