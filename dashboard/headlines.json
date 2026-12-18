@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T15:17:45-06:00",
+  "fetchedAt": "2026-12-18T15:32:45-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
-      "source": "ABC7 New York"
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+      "source": "Reuters"
     },
     {
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "source": "NPR"
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+      "source": "AP News"
+    },
+    {
+      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+      "source": "NBC News"
+    },
+    {
+      "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
+      "source": "WMUR"
     },
     {
       "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
       "source": "The Guardian"
-    },
-    {
-      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
-      "source": "AP News"
-    },
-    {
-      "title": "Exclusive: Chief Justice Baker says justices targeted her and son amid bar exam scandal",
-      "source": "KATV"
     }
   ]
 }
