@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-18T17:33:04-06:00",
+  "fetchedAt": "2026-12-18T17:48:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-      "source": "NBC News"
+      "title": "Luigi Mangione sentencing live updates: Judge sentences Mangione to 35 years in prison",
+      "source": "ABC7 New York"
+    },
+    {
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it",
+      "source": "AP News"
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -17,10 +21,6 @@
     {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
       "source": "WMUR"
-    },
-    {
-      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
-      "source": "AP News"
     }
   ]
 }
