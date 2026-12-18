@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T18:55:23-06:00",
+  "fetchedAt": "2026-12-17T19:10:23-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "source": "NPR"
-    },
-    {
-      "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China",
-      "source": "PBS"
-    },
-    {
-      "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
-      "source": "NBC News"
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "source": "BBC"
     },
     {
       "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
       "source": "NBC News"
     },
     {
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+      "source": "AP News"
+    },
+    {
       "title": "Pilot of missing plane hacked company while working for Massport",
       "source": "WCVB"
+    },
+    {
+      "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+      "source": "NBC News"
     }
   ]
 }
