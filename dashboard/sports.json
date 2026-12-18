@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T20:25:23-06:00",
+  "fetchedAt": "2026-12-17T20:40:23-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "in",
-        "statusText": "2.8 - 4th",
+        "state": "post",
+        "statusText": "Final",
         "start": "2026-12-18T00:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -18,7 +18,7 @@
         "opponentAbbr": "PHI",
         "usAbbr": "DAL",
         "scoreUs": "108",
-        "scoreThem": "110"
+        "scoreThem": "111"
       }
     },
     {

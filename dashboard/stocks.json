@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T20:25:23-06:00",
+  "fetchedAt": "2026-12-17T20:40:22-06:00",
   "asOf": "2026-12-16T18:00:00-06:00",
   "source": "CNBC",
   "market": "pre",
@@ -20,9 +20,9 @@
     },
     {
       "symbol": "SPY",
-      "price": 716.8,
-      "change": 20.65,
-      "changePct": 2.97,
+      "price": 719.14,
+      "change": 22.99,
+      "changePct": 3.3,
       "ok": true
     },
     {
