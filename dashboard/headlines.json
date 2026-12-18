@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T20:55:23-06:00",
+  "fetchedAt": "2026-12-17T20:55:35-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
       "source": "CBS News"
-    },
-    {
-      "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
-      "source": "NBC News"
     },
     {
       "title": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
@@ -21,6 +17,10 @@
     {
       "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
       "source": "PBS"
+    },
+    {
+      "title": "Richard Glossip sentenced to time served and probation in 1997 Oklahoma motel killing",
+      "source": "CBS News"
     }
   ]
 }
