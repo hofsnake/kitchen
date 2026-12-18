@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T23:40:34-06:00",
+  "fetchedAt": "2026-12-18T04:03:40-06:00",
   "asOf": "2026-12-16T18:00:00-06:00",
   "source": "CNBC",
   "market": "pre",
@@ -20,9 +20,9 @@
     },
     {
       "symbol": "SPY",
-      "price": 719.14,
-      "change": 22.99,
-      "changePct": 3.3,
+      "price": 716.8,
+      "change": 20.65,
+      "changePct": 2.97,
       "ok": true
     },
     {
@@ -34,9 +34,9 @@
     },
     {
       "symbol": "DIA",
-      "price": 490.23,
-      "change": 10.8,
-      "changePct": 2.25,
+      "price": 489.09,
+      "change": 9.66,
+      "changePct": 2.02,
       "ok": true
     }
   ]

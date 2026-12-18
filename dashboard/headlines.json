@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T00:10:45-06:00",
+  "fetchedAt": "2026-12-18T04:03:41-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "A day of Republican defiance exposes the limits of Trump's power",
+      "source": "Reuters"
+    },
     {
       "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
       "source": "CBS News"
     },
     {
-      "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
-      "source": "AP News"
+      "title": "California Regulators Approve Nation’s First Engineered-Stone Ban Amid Silicosis Deaths",
+      "source": "KQED"
     },
     {
       "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
       "source": "Fox News"
     },
     {
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "source": "BBC"
-    },
-    {
-      "title": "Arkansas Supreme Court suspends Chief Justice Baker effective immediately",
-      "source": "KATV"
+      "title": "Trump’s immigration crackdown is already reshaping America’s demography",
+      "source": "Politico"
     }
   ]
 }
