@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T10:47:45-06:00",
+  "fetchedAt": "2026-12-18T11:02:46-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "source": "NPR"
+    },
+    {
       "title": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
       "source": "ABC7 New York"
     },
     {
-      "title": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef",
-      "source": "CNN"
+      "title": "Mourners gather for funeral of Liang ‘Jacky’ Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform",
+      "source": "NBC News"
     },
     {
       "title": "Reading First was called flawed, upending literacy education. Turns out, it works",
       "source": "NPR"
-    },
-    {
-      "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
-      "source": "NBC News"
     }
   ]
 }
