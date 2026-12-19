@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T23:18:21-06:00",
+  "fetchedAt": "2026-12-18T23:33:21-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentencing live updates: Judge sentences Mangione to more than 35 years in prison",
-      "source": "ABC7 New York"
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "source": "Reuters"
+    },
+    {
+      "title": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
+      "source": "New York Post"
     },
     {
       "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "source": "NPR"
     },
     {
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "source": "NPR"
+      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
+      "source": "CNN"
     },
     {
-      "title": "Trump threatens to pull US troops from South Korea, vows to meet Kim Jong Un: ‘We should be paid’",
-      "source": "New York Post"
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "source": "CNBC"
+      "title": "Judge orders Trump administration to reinstate grants in blue states",
+      "source": "NBC News"
     }
   ]
 }
