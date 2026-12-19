@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T20:33:04-06:00",
+  "fetchedAt": "2026-12-18T20:48:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNN"
     },
     {
+      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+      "source": "NBC News"
+    },
+    {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
       "source": "WMUR"
     },
     {
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
-      "source": "NPR"
+      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
+      "source": "CNN"
     },
     {
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "source": "NPR"
-    },
-    {
-      "title": "AG sues to stop Trump's last-minute construction project makeover in DC",
-      "source": "USA Today"
+      "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+      "source": "Fox News"
     }
   ]
 }
