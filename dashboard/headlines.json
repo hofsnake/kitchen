@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-19T03:38:56-06:00",
+  "fetchedAt": "2026-12-19T09:38:25-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "source": "Reuters"
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "source": "Euronews"
     },
     {
-      "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
+      "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+      "source": "NBC News"
+    },
+    {
+      "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
+      "source": "CBS News"
+    },
+    {
+      "title": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
       "source": "Fox News"
     },
     {
-      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
-      "source": "CNN"
-    },
-    {
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "source": "AP News"
+      "title": "Lawmakers leaving Congress are breaking down in tears. What's going on?",
+      "source": "USA Today"
     }
   ]
 }
