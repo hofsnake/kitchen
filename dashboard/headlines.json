@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:33:21-06:00",
+  "fetchedAt": "2026-12-18T21:48:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "ABC7 New York"
     },
     {
-      "title": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
-      "source": "New York Post"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "source": "BBC"
     },
     {
-      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
-      "source": "CNN"
-    },
-    {
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
       "source": "NPR"
     },
     {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
       "source": "WMUR"
+    },
+    {
+      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
+      "source": "CNN"
     }
   ]
 }
