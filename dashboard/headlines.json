@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-19T12:08:25-06:00",
+  "fetchedAt": "2026-12-19T12:23:25-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+      "source": "PBS"
+    },
     {
       "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
       "source": "Axios"
@@ -13,10 +17,6 @@
     {
       "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
       "source": "Euronews"
-    },
-    {
-      "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
-      "source": "Fox News"
     },
     {
       "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
