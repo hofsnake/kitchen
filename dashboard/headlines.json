@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T21:18:21-06:00",
+  "fetchedAt": "2026-12-18T21:33:21-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentenced to just over 35 years in prison",
+      "title": "Luigi Mangione sentencing live updates: Judge sentences Mangione to 35 years in prison",
+      "source": "ABC7 New York"
+    },
+    {
+      "title": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
+      "source": "New York Post"
+    },
+    {
+      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
       "source": "CNN"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "source": "BBC"
-    },
-    {
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "source": "NPR"
     },
     {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
       "source": "WMUR"
-    },
-    {
-      "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
-      "source": "CNN"
     }
   ]
 }
