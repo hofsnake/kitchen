@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T22:48:21-06:00",
+  "fetchedAt": "2026-12-18T23:03:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
-      "source": "WMUR"
-    },
-    {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "source": "BBC"
+    },
+    {
+      "title": "Trump threatens to pull US troops from South Korea, vows to meet Kim Jong Un: ‘We should be paid’",
+      "source": "New York Post"
     }
   ]
 }
