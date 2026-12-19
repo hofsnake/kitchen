@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T12:38:25-06:00",
+  "fetchedAt": "2026-12-19T12:53:25-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Axios"
     },
     {
-      "title": "As in-laws take their property, these widows have no time to mourn",
-      "source": "NPR"
-    },
-    {
-      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-      "source": "NPR"
+      "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
+      "source": "Fox News"
     },
     {
       "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
       "source": "CBS News"
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "source": "Euronews"
     }
   ]
 }
