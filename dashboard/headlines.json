@@ -1,9 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T17:08:42-06:00",
+  "fetchedAt": "2026-12-19T17:23:42-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
+      "title": "Vice President JD Vance booed while speaking at AmericaFest in Phoenix",
+      "source": "azcentral.com and The Arizona Republic"
+    },
+    {
+      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
       "source": "AP News"
     },
     {
@@ -15,12 +19,8 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-      "source": "PBS"
-    },
-    {
-      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "source": "AP News"
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "source": "Euronews.com"
     }
   ]
 }
