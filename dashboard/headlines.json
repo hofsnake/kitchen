@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T13:08:25-06:00",
+  "fetchedAt": "2026-12-19T13:23:25-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-      "source": "Euronews"
-    },
     {
       "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
       "source": "Axios"
@@ -15,8 +11,12 @@
       "source": "Fox News"
     },
     {
-      "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
-      "source": "CBS News"
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "source": "Euronews"
+    },
+    {
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "source": "NPR"
     },
     {
       "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
