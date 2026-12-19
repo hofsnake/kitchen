@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T23:03:21-06:00",
+  "fetchedAt": "2026-12-18T23:18:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "source": "BBC"
-    },
-    {
       "title": "Trump threatens to pull US troops from South Korea, vows to meet Kim Jong Un: ‘We should be paid’",
       "source": "New York Post"
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "source": "CNBC"
     }
   ]
 }
