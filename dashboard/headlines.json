@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-19T14:53:43-06:00",
+  "fetchedAt": "2026-12-19T15:08:43-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-      "source": "NPR"
+      "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+      "source": "AP News"
     },
     {
       "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
       "source": "Fox News"
-    },
-    {
-      "title": "As in-laws take their property, these widows have no time to mourn",
-      "source": "NPR"
     },
     {
       "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
@@ -21,6 +17,10 @@
     {
       "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
       "source": "Euronews.com"
+    },
+    {
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "source": "Al Jazeera"
     }
   ]
 }
