@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-19T14:08:25-06:00",
+  "fetchedAt": "2026-12-19T14:23:25-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
       "source": "Axios"
-    },
-    {
-      "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
-      "source": "Fox News"
     },
     {
       "title": "The organization Charlie Kirk founded looks to a post-Trump future",
@@ -19,8 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-      "source": "Euronews"
+      "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
+      "source": "Fox News"
+    },
+    {
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "source": "Al Jazeera"
     }
   ]
 }
