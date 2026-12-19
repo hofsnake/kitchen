@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:03:21-06:00",
+  "fetchedAt": "2026-12-18T21:18:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,12 @@
       "source": "CNN"
     },
     {
-      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-      "source": "NBC News"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "source": "BBC"
+    },
+    {
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "source": "NPR"
     },
     {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
@@ -17,10 +21,6 @@
     {
       "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal",
       "source": "CNN"
-    },
-    {
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
-      "source": "NPR"
     }
   ]
 }
