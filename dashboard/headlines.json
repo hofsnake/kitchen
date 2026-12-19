@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:38:43-06:00",
+  "fetchedAt": "2026-12-19T16:53:42-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
       "source": "PBS"
     },
     {
-      "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
-      "source": "Fox News"
-    },
-    {
-      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "source": "AP News"
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "source": "Euronews.com"
     }
   ]
 }
