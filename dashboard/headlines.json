@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-18T18:48:03-06:00",
+  "fetchedAt": "2026-12-18T19:03:03-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Luigi Mangione sentencing live updates: Judge sentences Mangione to 35 years in prison",
-      "source": "ABC7 New York"
+      "title": "Luigi Mangione sentenced to just over 35 years in prison",
+      "source": "CNN"
     },
     {
       "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
       "source": "WMUR"
-    },
-    {
-      "title": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-      "source": "NBC News"
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -21,6 +17,10 @@
     {
       "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
       "source": "NPR"
+    },
+    {
+      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+      "source": "AP News"
     }
   ]
 }
