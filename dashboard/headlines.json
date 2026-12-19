@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T10:38:25-06:00",
+  "fetchedAt": "2026-12-19T10:53:25-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,19 +7,19 @@
       "source": "Euronews"
     },
     {
-      "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
-      "source": "Axios"
-    },
-    {
       "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
       "source": "CBS News"
     },
     {
-      "title": "El Niño's grip on winter weather is tightening, forecasters say",
-      "source": "USA Today"
+      "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+      "source": "NBC News"
     },
     {
-      "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+      "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+      "source": "Axios"
+    },
+    {
+      "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
       "source": "NBC News"
     }
   ]
