@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-19T21:38:56-06:00",
+  "fetchedAt": "2026-12-19T22:08:56-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "source": "The Guardian"
+    },
     {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "source": "Reuters"
@@ -17,10 +21,6 @@
     {
       "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "source": "Al Jazeera"
-    },
-    {
-      "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist",
-      "source": "CBS News"
     }
   ]
 }
