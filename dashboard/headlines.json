@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:09:14-06:00",
+  "fetchedAt": "2026-12-20T15:24:32-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "source": "CNBC"
-    },
-    {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "source": "Reuters"
     },
     {
-      "title": "Winter storms could hit much of the US ahead of Christmas",
-      "source": "USA Today"
+      "title": "A storm sweeping the country could disrupt Christmas travel",
+      "source": "CNN"
     },
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
       "source": "NPR"
+    },
+    {
+      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+      "source": "CNBC"
     }
   ]
 }
