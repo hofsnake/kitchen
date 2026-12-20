@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:09:14-06:00",
+  "fetchedAt": "2026-12-20T10:24:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,12 @@
       "source": "Reuters"
     },
     {
-      "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
-      "source": "The Hill"
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "source": "NPR"
     },
     {
       "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
@@ -17,10 +21,6 @@
     {
       "title": "4 million Americans have no vote in Congress. Who represents them?",
       "source": "NPR"
-    },
-    {
-      "title": "Senate kills Pentagon bill as Dems' rebuff last-minute push",
-      "source": "Politico"
     }
   ]
 }
