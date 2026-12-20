@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:09:32-06:00",
+  "fetchedAt": "2026-12-20T17:24:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -28,7 +28,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "8:32 - 3rd",
+        "statusText": "5:27 - 3rd",
         "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -37,7 +37,7 @@
         "opponentAbbr": "LAR",
         "usAbbr": "DAL",
         "scoreUs": "13",
-        "scoreThem": "10"
+        "scoreThem": "16"
       }
     }
   ]

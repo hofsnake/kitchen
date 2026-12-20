@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:09:32-06:00",
+  "fetchedAt": "2026-12-20T17:24:32-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,8 @@
       "source": "NBC News"
     },
     {
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "source": "Reuters"
+      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "source": "AP News"
     },
     {
       "title": "A storm sweeping the country could disrupt Christmas travel",
@@ -19,8 +19,8 @@
       "source": "NPR"
     },
     {
-      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-      "source": "CNBC"
+      "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+      "source": "NBC News"
     }
   ]
 }
