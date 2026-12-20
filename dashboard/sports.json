@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T16:24:32-06:00",
+  "fetchedAt": "2026-12-20T16:39:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -28,7 +28,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "4:00 - 2nd",
+        "statusText": "0:26 - 2nd",
         "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
