@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T10:54:14-06:00",
+  "fetchedAt": "2026-12-20T11:09:14-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "source": "Reuters"
-    },
-    {
-      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "source": "Al Jazeera"
     },
     {
       "title": "Senate burns the midnight oil in last gasp of 119th Congress",
@@ -19,8 +15,12 @@
       "source": "The Guardian"
     },
     {
-      "title": "Is Cuba miscalculating the threat from the U.S.? Inside Havana’s response",
-      "source": "Miami Herald"
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Senate kills Pentagon bill as Dems' rebuff last-minute push",
+      "source": "Politico"
     }
   ]
 }
