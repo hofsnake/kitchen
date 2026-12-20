@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T17:53:42-06:00",
+  "fetchedAt": "2026-12-19T18:23:43-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
-      "title": "Serbia seeks international help to investigate blasts at an explosives factory",
-      "source": "AP News"
-    },
-    {
       "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "source": "Al Jazeera"
     },
     {
       "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
       "source": "NBC News"
+    },
+    {
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "source": "NPR"
     }
   ]
 }
