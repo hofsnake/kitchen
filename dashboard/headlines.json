@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T18:38:42-06:00",
+  "fetchedAt": "2026-12-19T18:53:43-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "source": "PBS"
-    },
-    {
       "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
       "source": "CBS News"
     },
     {
       "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+      "source": "NBC News"
     }
   ]
 }
