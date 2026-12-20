@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-20T15:24:32-06:00",
+  "fetchedAt": "2026-12-20T15:39:33-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
       "source": "NBC News"
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "source": "CNBC"
     },
     {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
@@ -17,10 +21,6 @@
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
       "source": "NPR"
-    },
-    {
-      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-      "source": "CNBC"
     }
   ]
 }

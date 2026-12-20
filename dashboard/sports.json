@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:54:13-06:00",
+  "fetchedAt": "2026-12-20T15:39:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -27,8 +27,8 @@
       "league": "NFL",
       "ok": true,
       "game": {
-        "state": "pre",
-        "statusText": "Scheduled",
+        "state": "in",
+        "statusText": "7:51 - 1st",
         "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -36,8 +36,8 @@
         "opponentName": "Los Angeles Rams",
         "opponentAbbr": "LAR",
         "usAbbr": "DAL",
-        "scoreUs": null,
-        "scoreThem": null
+        "scoreUs": "0",
+        "scoreThem": "0"
       }
     }
   ]
