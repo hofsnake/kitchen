@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:09:14-06:00",
+  "fetchedAt": "2026-12-20T14:24:13-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "source": "NPR"
-    },
-    {
-      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "source": "Reuters"
     },
     {
-      "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "source": "NPR"
+    },
+    {
+      "title": "Winter storms could hit much of the US ahead of Christmas",
       "source": "USA Today"
+    },
+    {
+      "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+      "source": "NBC News"
     }
   ]
 }
