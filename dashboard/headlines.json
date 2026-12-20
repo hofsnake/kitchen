@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T13:09:14-06:00",
+  "fetchedAt": "2026-12-20T13:24:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-      "source": "The Guardian"
+      "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+      "source": "NBC News"
     },
     {
       "title": "Senate burns the midnight oil in last gasp of 119th Congress",
       "source": "NPR"
     },
     {
-      "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist",
-      "source": "CBS News"
+      "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+      "source": "The Hill"
     }
   ]
 }
