@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:24:13-06:00",
+  "fetchedAt": "2026-12-20T14:39:13-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "Winter storms could hit much of the US ahead of Christmas",
-      "source": "USA Today"
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "source": "Al Jazeera"
     },
     {
-      "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
-      "source": "NBC News"
+      "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+      "source": "USA Today"
     }
   ]
 }
