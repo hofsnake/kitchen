@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-20T12:09:14-06:00",
+  "fetchedAt": "2026-12-20T12:24:14-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "source": "Reuters"
+    },
+    {
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "source": "The Guardian"
     },
     {
       "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
@@ -17,10 +21,6 @@
     {
       "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist",
       "source": "CBS News"
-    },
-    {
-      "title": "Senate kills Pentagon bill as Dems' rebuff last-minute push",
-      "source": "Politico"
     }
   ]
 }
