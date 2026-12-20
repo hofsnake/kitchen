@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T19:53:42-06:00",
+  "fetchedAt": "2026-12-19T20:08:42-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "6:10 - 2nd",
+        "statusText": "Halftime",
         "start": "2026-12-20T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -17,8 +17,8 @@
         "opponentName": "Chicago Bulls",
         "opponentAbbr": "CHI",
         "usAbbr": "DAL",
-        "scoreUs": "47",
-        "scoreThem": "35"
+        "scoreUs": "60",
+        "scoreThem": "45"
       }
     },
     {
