@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T21:09:51-06:00",
+  "fetchedAt": "2026-12-20T21:24:52-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
       "source": "NBC News"
-    },
-    {
-      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "source": "AP News"
     },
     {
       "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
@@ -21,6 +17,10 @@
     {
       "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
       "source": "The Guardian"
+    },
+    {
+      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "source": "AP News"
     }
   ]
 }
