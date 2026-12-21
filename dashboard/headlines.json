@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T20:54:51-06:00",
+  "fetchedAt": "2026-12-20T21:09:51-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NBC News"
     },
     {
-      "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-      "source": "The Guardian"
-    },
-    {
       "title": "Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts",
       "source": "FOX Weather"
+    },
+    {
+      "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+      "source": "The Guardian"
     }
   ]
 }
