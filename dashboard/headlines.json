@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T22:54:51-06:00",
+  "fetchedAt": "2026-12-20T23:09:51-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "source": "AP News"
-    },
     {
       "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
       "source": "CBS News"
@@ -15,12 +11,16 @@
       "source": "Al Jazeera"
     },
     {
+      "title": "Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts",
+      "source": "FOX Weather"
+    },
+    {
       "title": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
       "source": "NBC News"
     },
     {
-      "title": "Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts",
-      "source": "FOX Weather"
+      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "source": "AP News"
     }
   ]
 }
