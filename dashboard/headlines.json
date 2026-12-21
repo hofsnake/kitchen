@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T09:13:30-06:00",
+  "fetchedAt": "2026-12-21T09:28:31-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Klobuchar picks Morrison for her Senate seat",
+      "source": "The Hill"
+    },
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC"
     },
     {
-      "title": "Hochul endorses Ocasio-Cortez in New York Senate race",
-      "source": "NBC News"
+      "title": "Snow, ice trigger hundreds of cancellations for Seattle-Tacoma International Airport",
+      "source": "KOMO"
     },
     {
       "title": "Local New York governments sue Trump over Lake Ontario name change",
       "source": "Al Jazeera"
     },
     {
-      "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
-      "source": "The Hill"
-    },
-    {
-      "title": "The 2028 talent wars are underway",
-      "source": "Politico"
+      "title": "Trump’s Club Charged His Son’s Kids-Cancer Charity $232,000 Last Year",
+      "source": "Forbes"
     }
   ]
 }
