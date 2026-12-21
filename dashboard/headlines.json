@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T08:58:31-06:00",
+  "fetchedAt": "2026-12-21T09:13:30-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC"
-    },
-    {
-      "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport",
-      "source": "KOMO"
     },
     {
       "title": "Hochul endorses Ocasio-Cortez in New York Senate race",
@@ -21,6 +17,10 @@
     {
       "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
       "source": "The Hill"
+    },
+    {
+      "title": "The 2028 talent wars are underway",
+      "source": "Politico"
     }
   ]
 }
