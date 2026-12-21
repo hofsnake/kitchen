@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T18:09:32-06:00",
+  "fetchedAt": "2026-12-20T18:24:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -27,8 +27,8 @@
       "league": "NFL",
       "ok": true,
       "game": {
-        "state": "in",
-        "statusText": "3:57 - 4th",
+        "state": "post",
+        "statusText": "Final",
         "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
