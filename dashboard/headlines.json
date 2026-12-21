@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:58:48-06:00",
+  "fetchedAt": "2026-12-21T13:13:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "source": "AP News"
-    },
-    {
       "title": "Philip Young jailed for life after drugging and raping ex-wife Joanne Young",
       "source": "The Guardian"
+    },
+    {
+      "title": "Hochul endorses Ocasio-Cortez in New York Senate race",
+      "source": "NBC News"
     },
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "source": "The Guardian"
     },
     {
-      "title": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
-      "source": "Reuters"
+      "title": "US Senate bans sexual relationships between senators and staffers",
+      "source": "The Guardian"
     }
   ]
 }
