@@ -1,18 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T17:29:22-06:00",
+  "fetchedAt": "2026-12-21T17:44:21-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-      "source": "Reuters"
-    },
-    {
       "title": "JD Vance Gets Brutally Mogged",
       "source": "The Bulwark"
-    },
-    {
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "source": "PBS"
     },
     {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
@@ -21,6 +13,14 @@
     {
       "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
       "source": "NBC News"
+    },
+    {
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+      "source": "BBC"
     }
   ]
 }
