@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T21:24:51-06:00",
+  "fetchedAt": "2026-12-21T00:09:51-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -27,17 +27,17 @@
       "league": "NFL",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-20T21:25:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-28T01:20:00Z",
         "timeTbd": false,
-        "homeAway": "away",
-        "opponent": "Rams",
-        "opponentName": "Los Angeles Rams",
-        "opponentAbbr": "LAR",
+        "homeAway": "home",
+        "opponent": "Jaguars",
+        "opponentName": "Jacksonville Jaguars",
+        "opponentAbbr": "JAX",
         "usAbbr": "DAL",
-        "scoreUs": "23",
-        "scoreThem": "30"
+        "scoreUs": null,
+        "scoreThem": null
       }
     }
   ]

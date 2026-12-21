@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T23:54:51-06:00",
+  "fetchedAt": "2026-12-21T00:09:51-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "source": "AP News"
-    },
     {
       "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
       "source": "CBS News"
@@ -13,6 +9,10 @@
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC"
+    },
+    {
+      "title": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu",
+      "source": "DW.com"
     },
     {
       "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
