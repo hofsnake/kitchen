@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T07:28:30-06:00",
+  "fetchedAt": "2026-12-21T07:43:30-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "source": "BBC"
-    },
     {
       "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport",
       "source": "KOMO"
@@ -15,12 +11,16 @@
       "source": "The Hill"
     },
     {
-      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-      "source": "NPR"
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "source": "BBC"
     },
     {
-      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "source": "Al Jazeera"
+      "title": "Trump’s Club Charged His Son’s Kids-Cancer Charity $232,000 Last Year",
+      "source": "Forbes"
+    },
+    {
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "source": "NPR"
     }
   ]
 }
