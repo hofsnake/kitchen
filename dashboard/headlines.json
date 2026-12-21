@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T23:39:51-06:00",
+  "fetchedAt": "2026-12-20T23:54:51-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Israel’s prime minister condemns anti-government protest that turned violent",
       "source": "AP News"
-    },
-    {
-      "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
-      "source": "Al Jazeera"
     },
     {
       "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
@@ -19,8 +15,12 @@
       "source": "BBC"
     },
     {
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
+      "source": "NBC News"
     }
   ]
 }
