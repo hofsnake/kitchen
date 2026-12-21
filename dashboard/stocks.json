@@ -1,42 +1,42 @@
 {
-  "fetchedAt": "2026-12-21T14:43:47-06:00",
-  "asOf": "2026-12-21T14:43:47-06:00",
+  "fetchedAt": "2026-12-21T14:58:46-06:00",
+  "asOf": "2026-12-21T14:58:46-06:00",
   "source": "CNBC",
   "market": "open",
   "quotes": [
     {
       "symbol": "SPCX",
-      "price": 151.77,
-      "change": -2.23,
-      "changePct": -1.45,
+      "price": 151.73,
+      "change": -2.28,
+      "changePct": -1.48,
       "ok": true
     },
     {
       "symbol": "ANT",
-      "price": 145.4,
-      "change": -9.67,
-      "changePct": -6.24,
+      "price": 148.34,
+      "change": -6.73,
+      "changePct": -4.34,
       "ok": true
     },
     {
       "symbol": "SPY",
-      "price": 731.26,
-      "change": 3.87,
-      "changePct": 0.53,
+      "price": 731.83,
+      "change": 4.44,
+      "changePct": 0.61,
       "ok": true
     },
     {
       "symbol": "QQQ",
-      "price": 676.36,
-      "change": -0.36,
-      "changePct": -0.05,
+      "price": 678.4,
+      "change": 1.68,
+      "changePct": 0.25,
       "ok": true
     },
     {
       "symbol": "DIA",
-      "price": 497.4,
-      "change": 2.06,
-      "changePct": 0.42,
+      "price": 497.37,
+      "change": 2.03,
+      "changePct": 0.41,
       "ok": true
     }
   ]
