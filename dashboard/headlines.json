@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T16:14:21-06:00",
+  "fetchedAt": "2026-12-21T16:29:22-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "JD Vance Gets Brutally Mogged",
+      "source": "The Bulwark"
+    },
     {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
       "source": "NPR"
@@ -11,16 +15,12 @@
       "source": "NBC News"
     },
     {
-      "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
-      "source": "CBS News"
-    },
-    {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "source": "The Guardian"
     },
     {
-      "title": "Trump sued over 'Lake America' name change by upstate NY governments",
-      "source": "USA Today"
+      "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+      "source": "AP News"
     }
   ]
 }
