@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-20T19:54:33-06:00",
+  "fetchedAt": "2026-12-20T20:09:33-06:00",
   "asOf": "2026-12-17T18:00:00-06:00",
   "source": "CNBC",
-  "market": "open",
+  "market": "pre",
   "quotes": [
     {
       "symbol": "SPCX",
@@ -27,9 +27,9 @@
     },
     {
       "symbol": "QQQ",
-      "price": 677.9,
-      "change": 10.51,
-      "changePct": 1.57,
+      "price": 676.72,
+      "change": 9.33,
+      "changePct": 1.4,
       "ok": true
     },
     {
