@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:13:47-06:00",
+  "fetchedAt": "2026-12-21T12:43:48-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,15 +11,15 @@
       "source": "NBC News"
     },
     {
-      "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-      "source": "The Guardian"
-    },
-    {
       "title": "Local New York governments sue Trump over Lake Ontario name change",
       "source": "Al Jazeera"
     },
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "The Guardian"
+    },
+    {
+      "title": "US Senate bans sexual relationships between senators and staffers",
       "source": "The Guardian"
     }
   ]
