@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:13:47-06:00",
+  "fetchedAt": "2026-12-21T15:28:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "AP News"
     },
     {
-      "title": "Trump sued over 'Lake America' name change by upstate NY governments",
-      "source": "USA Today"
-    },
-    {
       "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
       "source": "CBS News"
     },
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "source": "The Guardian"
+    },
+    {
+      "title": "Buffalo supermarket shooter convicted of federal hate crimes and could get death sentence",
+      "source": "CBS News"
     }
   ]
 }
