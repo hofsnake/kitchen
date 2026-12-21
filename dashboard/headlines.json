@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T15:44:22-06:00",
+  "fetchedAt": "2026-12-21T15:59:21-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
       "source": "NBC News"
-    },
-    {
-      "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
-      "source": "CBS News"
     },
     {
       "title": "Trump sued over 'Lake America' name change by upstate NY governments",
@@ -17,6 +13,10 @@
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "source": "The Guardian"
+    },
+    {
+      "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
+      "source": "CBS News"
     },
     {
       "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
