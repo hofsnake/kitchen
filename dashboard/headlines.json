@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T06:28:30-06:00",
+  "fetchedAt": "2026-12-21T06:43:30-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "source": "BBC"
-    },
     {
       "title": "Israel's PM Gadi Eisenkot condemns violent anti-government protests",
       "source": "Euronews.com"
     },
     {
-      "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
-      "source": "Reuters"
-    },
-    {
-      "title": "Lawmakers still dubious about Lutnick's testimony",
-      "source": "Politico"
+      "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport",
+      "source": "KOMO"
     },
     {
       "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
       "source": "The Hill"
+    },
+    {
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "source": "NPR"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "source": "BBC"
     }
   ]
 }
