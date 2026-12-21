@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-21T11:28:47-06:00",
+  "fetchedAt": "2026-12-21T11:43:47-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-      "source": "NBC News"
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "source": "BBC"
+    },
+    {
+      "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+      "source": "The Guardian"
     },
     {
       "title": "Hochul endorses AOC and Frankie Valli dies: Morning Rundown",
@@ -15,12 +19,8 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
-      "source": "Reuters"
-    },
-    {
-      "title": "Passengers stuck on SEA tarmac for up to 9 hours amid snowstorm, ground stop",
-      "source": "KIRO 7 News Seattle"
+      "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+      "source": "AP News"
     }
   ]
 }
