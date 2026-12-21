@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-21T06:43:30-06:00",
+  "fetchedAt": "2026-12-21T06:58:30-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Israel's PM Gadi Eisenkot condemns violent anti-government protests",
-      "source": "Euronews.com"
-    },
-    {
-      "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport",
-      "source": "KOMO"
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "source": "BBC"
     },
     {
       "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
@@ -19,8 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "source": "BBC"
+      "title": "Israel's PM Gadi Eisenkot condemns violent anti-government protests",
+      "source": "Euronews.com"
+    },
+    {
+      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "source": "Al Jazeera"
     }
   ]
 }
