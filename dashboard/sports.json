@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:54:32-06:00",
+  "fetchedAt": "2026-12-20T18:09:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -28,7 +28,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "7:49 - 4th",
+        "statusText": "3:57 - 4th",
         "start": "2026-12-20T21:25:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -36,8 +36,8 @@
         "opponentName": "Los Angeles Rams",
         "opponentAbbr": "LAR",
         "usAbbr": "DAL",
-        "scoreUs": "20",
-        "scoreThem": "23"
+        "scoreUs": "23",
+        "scoreThem": "30"
       }
     }
   ]
