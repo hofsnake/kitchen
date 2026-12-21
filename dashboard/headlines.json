@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T15:59:21-06:00",
+  "fetchedAt": "2026-12-21T16:14:21-06:00",
   "source": "Google News",
   "items": [
     {
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "source": "NPR"
+    },
+    {
       "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
       "source": "NBC News"
-    },
-    {
-      "title": "Trump sued over 'Lake America' name change by upstate NY governments",
-      "source": "USA Today"
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "source": "The Guardian"
     },
     {
       "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
       "source": "CBS News"
     },
     {
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-      "source": "AP News"
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump sued over 'Lake America' name change by upstate NY governments",
+      "source": "USA Today"
     }
   ]
 }
