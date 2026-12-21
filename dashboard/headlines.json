@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T20:24:34-06:00",
+  "fetchedAt": "2026-12-20T20:24:51-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NBC News"
     },
     {
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "source": "NPR"
-    },
-    {
       "title": "Annual defense bill fails for first time in over six decades",
       "source": "CNBC"
+    },
+    {
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "source": "NPR"
     }
   ]
 }
