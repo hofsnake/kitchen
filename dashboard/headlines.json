@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T00:10:07-06:00",
+  "fetchedAt": "2026-12-21T05:13:30-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "source": "AP News"
-    },
-    {
-      "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
-      "source": "CBS News"
+      "title": "Israel's PM Gadi Eisenkot condemns violent anti-government protests",
+      "source": "Euronews.com"
     },
     {
       "title": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC"
     },
     {
-      "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
-      "source": "Al Jazeera"
+      "title": "Lawmakers still dubious about Lutnick's testimony",
+      "source": "Politico"
     },
     {
-      "title": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
-      "source": "NBC News"
+      "title": "Snow, ice trigger 500+ flight cancelations for Seattle-Tacoma International Airport",
+      "source": "KOMO"
+    },
+    {
+      "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+      "source": "The Hill"
     }
   ]
 }
