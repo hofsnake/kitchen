@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T17:30:51-06:00",
+  "fetchedAt": "2026-12-22T17:45:51-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "source": "AP News"
-    },
-    {
       "title": "California faces more destructive king tides, peaking over holiday weekend",
       "source": "The Guardian"
     },
     {
-      "title": "Forget impeachment. Dem’s bill would instantly boot 3 conservative Supreme Court justices",
-      "source": "SILive.com"
+      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "source": "AP News"
     },
     {
-      "title": "Winter storm to dump swath of 6-10+ inches of snow: How much for the Twin Cities?",
-      "source": "Bring Me The News"
+      "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+      "source": "Axios"
+    },
+    {
+      "title": "Trump to sign first farm bill since 2018",
+      "source": "CBS News"
     }
   ]
 }
