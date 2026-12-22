@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T18:29:21-06:00",
+  "fetchedAt": "2026-12-21T18:44:22-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "The Bulwark"
     },
     {
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "source": "PBS"
+    },
+    {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
       "source": "NPR"
     },
     {
       "title": "Trump boosts child investment accounts as parental sign-ups lag",
       "source": "NBC News"
-    },
-    {
-      "title": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans",
-      "source": "FOX Weather"
     }
   ]
 }
