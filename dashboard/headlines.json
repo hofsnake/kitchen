@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-22T15:30:20-06:00",
+  "fetchedAt": "2026-12-22T15:45:20-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation",
-      "source": "CBS News"
+      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
+      "source": "NBC News"
     },
     {
-      "title": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
-      "source": "CBS News"
-    },
-    {
-      "title": "Forget impeachment. Dem’s bill would instantly boot 3 conservative Supreme Court justices",
-      "source": "SILive.com"
+      "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+      "source": "Axios"
     },
     {
       "title": "California faces more destructive king tides, peaking over holiday weekend",
       "source": "The Guardian"
     },
     {
-      "title": "Trump to size up Eisenkot and his staying power at their first meeting",
-      "source": "Axios"
+      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
+      "source": "CBS News"
+    },
+    {
+      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
+      "source": "AP News"
     }
   ]
 }
