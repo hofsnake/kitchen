@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T11:15:07-06:00",
+  "fetchedAt": "2026-12-22T11:30:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,19 +7,19 @@
       "source": "NPR"
     },
     {
-      "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
-      "source": "NBC News"
-    },
-    {
       "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
       "source": "AP News"
     },
     {
-      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "source": "NPR"
+      "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "source": "NBC News"
     },
     {
-      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
       "source": "NPR"
     }
   ]
