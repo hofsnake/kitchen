@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T17:44:21-06:00",
+  "fetchedAt": "2026-12-21T18:14:22-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
+      "source": "Forbes"
+    },
     {
       "title": "JD Vance Gets Brutally Mogged",
       "source": "The Bulwark"
@@ -17,10 +21,6 @@
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "source": "The Guardian"
-    },
-    {
-      "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
-      "source": "BBC"
     }
   ]
 }
