@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T16:30:21-06:00",
+  "fetchedAt": "2026-12-22T16:45:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
-      "source": "CBS News"
-    },
-    {
       "title": "Trump to size up Eisenkot and his staying power at their first meeting",
       "source": "Axios"
+    },
+    {
+      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
+      "source": "CBS News"
     },
     {
       "title": "California faces more destructive king tides, peaking over holiday weekend",
       "source": "The Guardian"
     },
     {
-      "title": "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas",
-      "source": "New York Post"
+      "title": "Forget impeachment. Dem’s bill would instantly boot 3 conservative Supreme Court justices",
+      "source": "SILive.com"
     }
   ]
 }
