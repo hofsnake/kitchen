@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T22:44:40-06:00",
+  "fetchedAt": "2026-12-21T22:59:40-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Trump Administration Sells Red Cross Headquarters To Trump’s Library Foundation",
+      "source": "Yahoo"
+    },
     {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
       "source": "NPR"
@@ -15,12 +19,8 @@
       "source": "FOX Weather"
     },
     {
-      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
-      "source": "AP News"
-    },
-    {
-      "title": "I Watched What Happened to J.D. Vance This Weekend All Too Closely. Everyone Has It Wrong.",
-      "source": "Slate"
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "source": "The Guardian"
     }
   ]
 }
