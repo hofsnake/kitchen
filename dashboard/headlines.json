@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T22:29:41-06:00",
+  "fetchedAt": "2026-12-21T22:44:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
-      "title": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans",
-      "source": "FOX Weather"
-    },
-    {
       "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
       "source": "The Guardian"
+    },
+    {
+      "title": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans",
+      "source": "FOX Weather"
     },
     {
       "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
       "source": "AP News"
     },
     {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-      "source": "Reuters"
+      "title": "I Watched What Happened to J.D. Vance This Weekend All Too Closely. Everyone Has It Wrong.",
+      "source": "Slate"
     }
   ]
 }
