@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T09:30:05-06:00",
+  "fetchedAt": "2026-12-22T09:45:06-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,15 +11,15 @@
       "source": "AP News"
     },
     {
+      "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "source": "NBC News"
+    },
+    {
       "title": "Republicans bid farewell to their majorities in Congress — possibly for a very long time",
       "source": "Politico"
     },
     {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "source": "NPR"
-    },
-    {
-      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
       "source": "NPR"
     }
   ]
