@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T17:15:52-06:00",
+  "fetchedAt": "2026-12-22T17:30:51-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "AP News"
     },
     {
-      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
-      "source": "CBS News"
-    },
-    {
       "title": "California faces more destructive king tides, peaking over holiday weekend",
       "source": "The Guardian"
     },
     {
       "title": "Forget impeachment. Dem’s bill would instantly boot 3 conservative Supreme Court justices",
       "source": "SILive.com"
+    },
+    {
+      "title": "Winter storm to dump swath of 6-10+ inches of snow: How much for the Twin Cities?",
+      "source": "Bring Me The News"
     }
   ]
 }
