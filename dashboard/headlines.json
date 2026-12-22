@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:30:05-06:00",
+  "fetchedAt": "2026-12-22T07:45:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Politico"
     },
     {
-      "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+      "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
       "source": "AP News"
+    },
+    {
+      "title": "'Moderate' senator's pick to replace her in the Senate sets off wave of conservative backlash: 'Dr. Death'",
+      "source": "Fox News"
     },
     {
       "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
       "source": "NPR"
-    },
-    {
-      "title": "Eisenkot to tell Trump Iranian regime can’t be toppled from the air — PM’s office",
-      "source": "The Times of Israel"
     }
   ]
 }
