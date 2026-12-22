@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:45:20-06:00",
+  "fetchedAt": "2026-12-22T13:00:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNBC"
     },
     {
-      "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "source": "AP News"
-    },
-    {
       "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
       "source": "NBC News"
     },
     {
-      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "source": "NPR"
+      "title": "Senate Armed Services to interrogate Hegseth on Iran war in January",
+      "source": "Politico"
     },
     {
-      "title": "Boebert launches Cameo account after House resignation",
-      "source": "The Hill"
+      "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "source": "AP News"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "source": "NPR"
     }
   ]
 }
