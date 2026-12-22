@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:00:06-06:00",
+  "fetchedAt": "2026-12-22T07:15:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "AP News"
     },
     {
-      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-      "source": "The Guardian"
-    },
-    {
       "title": "Eisenkot to tell Trump Iranian regime can’t be toppled from the air — PM’s office",
       "source": "The Times of Israel"
+    },
+    {
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "source": "NPR"
     }
   ]
 }
