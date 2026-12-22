@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-22T14:45:21-06:00",
+  "fetchedAt": "2026-12-22T15:00:21-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
       "source": "NBC News"
-    },
-    {
-      "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
-      "source": "CBS News"
     },
     {
       "title": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
@@ -21,6 +17,10 @@
     {
       "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
       "source": "AP News"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "source": "NPR"
     }
   ]
 }
