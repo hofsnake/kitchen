@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:30:21-06:00",
+  "fetchedAt": "2026-12-22T14:00:21-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "CNN"
     },
     {
-      "title": "California official sounds alarm on ‘wacko’ human composting burial method as Newson-signed law takes effect",
-      "source": "Fox News"
-    },
-    {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
       "source": "NPR"
+    },
+    {
+      "title": "California official sounds alarm on ‘wacko’ human composting burial method as Newson-signed law takes effect",
+      "source": "Fox News"
     }
   ]
 }
