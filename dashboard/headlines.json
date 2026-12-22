@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T21:14:40-06:00",
+  "fetchedAt": "2026-12-21T21:29:41-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
-      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-      "source": "NBC News"
+      "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
+      "source": "Politico"
     },
     {
       "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
       "source": "The Guardian"
     },
     {
-      "title": "Red Cross surprised by Trump administration plans to sell its historic headquarters building",
-      "source": "Politico"
-    },
-    {
       "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
       "source": "Fox News"
+    },
+    {
+      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "source": "NBC News"
     }
   ]
 }
