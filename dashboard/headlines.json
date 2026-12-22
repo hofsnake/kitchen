@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-22T14:15:20-06:00",
+  "fetchedAt": "2026-12-22T14:30:20-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-      "source": "NBC News"
+      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "source": "AP News"
     },
     {
       "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
       "source": "CBS News"
     },
     {
+      "title": "US military conducting training near Cuba, Southern Command says",
+      "source": "CNN"
+    },
+    {
       "title": "California faces more destructive king tides, peaking over holiday weekend",
       "source": "The Guardian"
     },
     {
-      "title": "Winter storm snarls Christmas travel from Seattle to Salt Lake City",
-      "source": "AccuWeather"
-    },
-    {
-      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "source": "NPR"
+      "title": "Aboard Wing of Zion, en route to meet Trump, Eisenkot proves an approachable, candid PM",
+      "source": "The Times of Israel"
     }
   ]
 }
