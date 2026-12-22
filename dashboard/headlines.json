@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-22T11:00:05-06:00",
+  "fetchedAt": "2026-12-22T11:15:07-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
       "source": "NPR"
+    },
+    {
+      "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "source": "NBC News"
     },
     {
       "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
@@ -15,12 +19,8 @@
       "source": "NPR"
     },
     {
-      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Republicans bid farewell to their majorities in Congress — possibly for a very long time",
-      "source": "Politico"
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "source": "NPR"
     }
   ]
 }
