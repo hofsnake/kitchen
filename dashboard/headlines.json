@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-21T22:59:40-06:00",
+  "fetchedAt": "2026-12-21T23:14:41-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Trump Administration Sells Red Cross Headquarters To Trump’s Library Foundation",
-      "source": "Yahoo"
-    },
     {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
       "source": "NPR"
     },
     {
-      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-      "source": "The Guardian"
+      "title": "Lauren Boebert launches Cameo account after resigning early from Congress",
+      "source": "Politico"
     },
     {
       "title": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans",
@@ -20,6 +16,10 @@
     },
     {
       "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "source": "The Guardian"
+    },
+    {
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "source": "The Guardian"
     }
   ]
