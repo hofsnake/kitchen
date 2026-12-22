@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T18:59:33-06:00",
-  "source": "NPR",
+  "fetchedAt": "2026-12-21T20:59:22-06:00",
+  "source": "Google News",
   "items": [
     {
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "source": "NPR"
-    },
-    {
-      "title": "2026: The images that stayed with us",
-      "source": "NPR"
+      "title": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
+      "source": "Forbes"
     },
     {
       "title": "The lawsuits are starting. When could we see more Epstein files?",
       "source": "NPR"
     },
     {
-      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-      "source": "NPR"
+      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+      "source": "NBC News"
     },
     {
-      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-      "source": "NPR"
+      "title": "JD Vance Gets Brutally Mogged",
+      "source": "The Bulwark"
+    },
+    {
+      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "source": "Reuters"
     }
   ]
 }
