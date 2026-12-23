@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-22T21:30:51-06:00",
+  "fetchedAt": "2026-12-22T21:45:52-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "source": "Reuters"
+      "title": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+      "source": "BBC"
     },
     {
       "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation",
       "source": "CBS News"
     },
     {
-      "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "source": "AP News"
-    },
-    {
-      "title": "California faces more destructive king tides, peaking over holiday weekend",
-      "source": "The Guardian"
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "source": "Reuters"
     },
     {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
       "source": "NPR"
+    },
+    {
+      "title": "California faces more destructive king tides, peaking over holiday weekend",
+      "source": "The Guardian"
     }
   ]
 }
