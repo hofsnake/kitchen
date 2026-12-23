@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-23T14:05:58-06:00",
+  "fetchedAt": "2026-12-23T14:50:57-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "source": "NPR"
+      "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
+      "source": "The Guardian"
     },
     {
       "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
       "source": "CNBC"
-    },
-    {
-      "title": "US says all Somali refugees must leave by February 15 or face deportation",
-      "source": "Al Jazeera"
     },
     {
       "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
@@ -21,6 +17,10 @@
     {
       "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
       "source": "The Hill"
+    },
+    {
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "source": "NPR"
     }
   ]
 }
