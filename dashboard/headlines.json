@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T08:05:29-06:00",
+  "fetchedAt": "2026-12-23T08:20:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Forbes"
     },
     {
-      "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
-      "source": "Axios"
-    },
-    {
       "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
       "source": "NPR"
+    },
+    {
+      "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+      "source": "Axios"
     },
     {
       "title": "US says all Somali refugees must leave by February 15 or face deportation",
       "source": "Al Jazeera"
     },
     {
-      "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
-      "source": "AP News"
+      "title": "Iowa DOT close parts of I-35, I-80 ahead of winter storm",
+      "source": "KCCI"
     }
   ]
 }
