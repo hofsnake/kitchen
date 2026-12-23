@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T15:35:58-06:00",
+  "fetchedAt": "2026-12-23T16:05:57-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
-      "source": "The Guardian"
-    },
-    {
       "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
       "source": "Fox News"
+    },
+    {
+      "title": "Tracking the snowstorm: How much more snow will fall in Minnesota?",
+      "source": "Bring Me The News"
     }
   ]
 }
