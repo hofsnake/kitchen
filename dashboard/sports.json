@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:46:08-06:00",
+  "fetchedAt": "2026-12-22T23:01:08-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "Halftime",
+        "statusText": "11:28 - 3rd",
         "start": "2026-12-23T03:30:00Z",
         "timeTbd": false,
         "homeAway": "away",
