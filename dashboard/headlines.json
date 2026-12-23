@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-23T06:20:29-06:00",
+  "fetchedAt": "2026-12-23T06:35:29-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "source": "PBS"
+    },
     {
       "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
       "source": "Reuters"
@@ -17,10 +21,6 @@
     {
       "title": "US says all Somali refugees must leave by February 15 or face deportation",
       "source": "Al Jazeera"
-    },
-    {
-      "title": "Iowa DOT close parts of I-35, I-80 ahead of winter storm",
-      "source": "KCCI"
     }
   ]
 }
