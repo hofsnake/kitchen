@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-22T22:00:52-06:00",
+  "fetchedAt": "2026-12-22T22:15:52-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation",
-      "source": "CBS News"
-    },
-    {
       "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
       "source": "Reuters"
+    },
+    {
+      "title": "Trump says government signed deal to sell Red Cross headquarters to his library foundation",
+      "source": "CBS News"
     },
     {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
