@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T08:50:29-06:00",
+  "fetchedAt": "2026-12-23T09:05:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Forbes"
     },
     {
+      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+      "source": "NBC News"
+    },
+    {
+      "title": "Lauren Boebert goes out with a bang and goes back to Colorado",
+      "source": "USA Today"
+    },
+    {
+      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+      "source": "Reuters"
+    },
+    {
       "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
       "source": "Axios"
-    },
-    {
-      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-      "source": "NPR"
-    },
-    {
-      "title": "Raskin zones in on lobbyists and lawyers close to Trump’s inner circle",
-      "source": "Politico"
-    },
-    {
-      "title": "Women are becoming grandmothers later. What that means for families",
-      "source": "NPR"
     }
   ]
 }
