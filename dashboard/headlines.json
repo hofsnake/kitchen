@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T17:06:14-06:00",
+  "fetchedAt": "2026-12-23T17:21:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
-      "source": "The Guardian"
+      "title": "New Jersey declares state of emergency ahead of holiday storm",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "SpaceX says it throttled Ukraine’s drone forces",
-      "source": "Politico"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "source": "The Guardian"
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "source": "CNBC"
     },
     {
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "source": "Reuters"
+      "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+      "source": "Al Jazeera"
     },
     {
-      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-      "source": "Fox News"
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "source": "Reuters"
     }
   ]
 }
