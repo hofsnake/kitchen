@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T13:50:58-06:00",
-  "source": "NPR",
+  "fetchedAt": "2026-12-23T14:05:58-06:00",
+  "source": "Google News",
   "items": [
     {
       "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
       "source": "NPR"
     },
     {
-      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-      "source": "NPR"
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "source": "CNBC"
     },
     {
-      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "source": "NPR"
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "source": "Al Jazeera"
     },
     {
-      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-      "source": "NPR"
+      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+      "source": "Fox News"
     },
     {
-      "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-      "source": "NPR"
+      "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
+      "source": "The Hill"
     }
   ]
 }
