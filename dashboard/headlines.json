@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:05:29-06:00",
+  "fetchedAt": "2026-12-23T06:20:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "DA says human remains found in car believed to be missing Haverhill toddler",
-      "source": "WCVB"
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "source": "NPR"
     },
     {
-      "title": "Iowa DOT close parts of I-35, I-80 ahead of winter storm",
-      "source": "KCCI"
+      "title": "DA says human remains found in car believed to be missing Haverhill toddler",
+      "source": "WCVB"
     },
     {
       "title": "US says all Somali refugees must leave by February 15 or face deportation",
       "source": "Al Jazeera"
     },
     {
-      "title": "Over Or Under? Setting The Snow Line For Twin Cities Suburbs",
-      "source": "Patch"
+      "title": "Iowa DOT close parts of I-35, I-80 ahead of winter storm",
+      "source": "KCCI"
     }
   ]
 }
