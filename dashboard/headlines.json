@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:31:08-06:00",
+  "fetchedAt": "2026-12-22T22:46:09-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "California faces more destructive king tides, peaking over holiday weekend",
-      "source": "The Guardian"
-    },
-    {
       "title": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
       "source": "AP News"
+    },
+    {
+      "title": "Winter storm warnings Tuesday night through Thursday morning",
+      "source": "MPR News"
     }
   ]
 }

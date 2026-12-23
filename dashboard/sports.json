@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:31:07-06:00",
+  "fetchedAt": "2026-12-22T22:46:08-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "5:42 - 2nd",
+        "statusText": "Halftime",
         "start": "2026-12-23T03:30:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,8 +17,8 @@
         "opponentName": "Golden State Warriors",
         "opponentAbbr": "GS",
         "usAbbr": "DAL",
-        "scoreUs": "47",
-        "scoreThem": "39"
+        "scoreUs": "66",
+        "scoreThem": "58"
       }
     },
     {
