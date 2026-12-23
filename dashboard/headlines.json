@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T10:20:29-06:00",
+  "fetchedAt": "2026-12-23T10:35:29-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
-      "source": "NBC News"
-    },
     {
       "title": "Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale",
       "source": "Forbes"
     },
     {
-      "title": "Lauren Boebert goes out with a bang and goes back to Colorado",
-      "source": "USA Today"
+      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+      "source": "NBC News"
     },
     {
-      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire",
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+      "source": "AP News"
+    },
+    {
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "source": "NPR"
+    },
+    {
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
       "source": "Reuters"
-    },
-    {
-      "title": "DA says human remains found in car believed to be missing Haverhill toddler",
-      "source": "WCVB"
     }
   ]
 }
