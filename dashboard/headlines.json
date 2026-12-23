@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:36:14-06:00",
+  "fetchedAt": "2026-12-23T16:51:15-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,19 +7,19 @@
       "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "source": "Reuters"
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "source": "The Guardian"
     },
     {
       "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
       "source": "Fox News"
     },
     {
-      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "title": "Iowa winter storm live updates: Blizzard warnings, interstates closed",
+      "source": "The Des Moines Register"
+    },
+    {
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
       "source": "Al Jazeera"
     }
   ]
