@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:01:08-06:00",
+  "fetchedAt": "2026-12-23T05:50:29-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "in",
-        "statusText": "14.6 - 4th",
-        "start": "2026-12-23T03:30:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-24T03:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
-        "opponent": "Warriors",
-        "opponentName": "Golden State Warriors",
-        "opponentAbbr": "GS",
+        "opponent": "Kings",
+        "opponentName": "Sacramento Kings",
+        "opponentAbbr": "SAC",
         "usAbbr": "DAL",
-        "scoreUs": "128",
-        "scoreThem": "118"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {

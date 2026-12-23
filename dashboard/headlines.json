@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T00:01:08-06:00",
+  "fetchedAt": "2026-12-23T05:50:29-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
-      "source": "PBS"
+      "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+      "source": "Axios"
     },
     {
-      "title": "Trump downplays immediate Cuba operation",
-      "source": "Politico"
+      "title": "DA says human remains found in car believed to be missing Haverhill toddler",
+      "source": "WCVB"
     },
     {
-      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "source": "NPR"
-    },
-    {
-      "title": "Iowa DOT to close parts of I-35, I-80 ahead of winter storm",
+      "title": "Iowa DOT close parts of I-35, I-80 ahead of winter storm",
       "source": "KCCI"
     },
     {
-      "title": "Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail",
-      "source": "Politico"
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Over Or Under? Setting The Snow Line For Twin Cities Suburbs",
+      "source": "Patch"
     }
   ]
 }
