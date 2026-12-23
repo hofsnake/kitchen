@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T10:35:29-06:00",
+  "fetchedAt": "2026-12-23T10:50:29-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Legal Groups Demand Eric Trump’s Messages Over Controversial Red Cross Headquarters Sale",
-      "source": "Forbes"
-    },
-    {
       "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
       "source": "NBC News"
+    },
+    {
+      "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
+      "source": "The Hill"
     },
     {
       "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
       "source": "AP News"
     },
     {
-      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-      "source": "NPR"
+      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+      "source": "Fox News"
     },
     {
-      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-      "source": "Reuters"
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "source": "NPR"
     }
   ]
 }
