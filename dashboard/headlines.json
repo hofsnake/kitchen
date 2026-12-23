@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T15:05:57-06:00",
+  "fetchedAt": "2026-12-23T15:20:58-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
-      "source": "The Guardian"
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "source": "AP News"
     },
     {
-      "title": "SpaceX says it throttled Ukraine’s drone forces",
-      "source": "Politico"
-    },
-    {
-      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-      "source": "Fox News"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "source": "Reuters"
     },
     {
       "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
       "source": "The Hill"
     },
     {
-      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-      "source": "NPR"
+      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+      "source": "Fox News"
     }
   ]
 }

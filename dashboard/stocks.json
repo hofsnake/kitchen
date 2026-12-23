@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T15:05:56-06:00",
-  "asOf": "2026-12-23T15:00:00-06:00",
+  "fetchedAt": "2026-12-23T15:20:57-06:00",
+  "asOf": "2026-12-23T15:15:00-06:00",
   "source": "CNBC",
   "market": "post",
   "quotes": [
@@ -13,9 +13,9 @@
     },
     {
       "symbol": "ANT",
-      "price": 152.89,
-      "change": 15.04,
-      "changePct": 10.91,
+      "price": 152.91,
+      "change": 15.06,
+      "changePct": 10.92,
       "ok": true
     },
     {
