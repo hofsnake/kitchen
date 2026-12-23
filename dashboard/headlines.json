@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:21:14-06:00",
+  "fetchedAt": "2026-12-23T16:36:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,12 +7,8 @@
       "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "SpaceX says it throttled Ukraine’s drone forces",
-      "source": "Politico"
-    },
-    {
-      "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
-      "source": "The Hill"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "source": "Reuters"
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -21,6 +17,10 @@
     {
       "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
       "source": "Fox News"
+    },
+    {
+      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "source": "Al Jazeera"
     }
   ]
 }
