@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-24T16:27:27-06:00",
+  "fetchedAt": "2026-12-24T16:42:27-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-      "source": "AP News"
+      "title": "NYC-area airports experiencing massive delays due to Christmas Eve storm bringing flood threat, wind to East Coast",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
-      "source": "The Hill"
-    },
-    {
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-      "source": "AFP.com"
+      "title": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+      "source": "NBC News"
     },
     {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
@@ -21,6 +17,10 @@
     {
       "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Oregon store receives threats after police fatally shoot Utah woman in parking lot",
+      "source": "KUTV"
     }
   ]
 }
