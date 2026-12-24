@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T11:12:18-06:00",
+  "fetchedAt": "2026-12-24T11:27:15-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
+      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+      "source": "CBS News"
+    },
+    {
       "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
       "source": "The Hill"
     },
     {
-      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-      "source": "NBC News"
-    },
-    {
-      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      "source": "The Hill"
+      "title": "Trump’s Christmas Truce Boast Contradicted by His Own Words",
+      "source": "The Daily Beast"
     }
   ]
 }
