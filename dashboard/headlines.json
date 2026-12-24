@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:12:13-06:00",
+  "fetchedAt": "2026-12-24T12:27:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,12 +7,12 @@
       "source": "AP News"
     },
     {
-      "title": "US, China agree to extend trade truce for six months despite chip tensions",
-      "source": "Reuters"
-    },
-    {
       "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
       "source": "The Hill"
+    },
+    {
+      "title": "US, China agree to extend trade truce for six months despite chip tensions",
+      "source": "Reuters"
     },
     {
       "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
