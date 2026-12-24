@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T09:27:01-06:00",
+  "fetchedAt": "2026-12-24T09:42:01-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      "source": "The Hill"
-    },
-    {
       "title": "Federal Judge Dismisses Lawsuit Over Florida’s Donation Of Land For Trump Presidential Library",
       "source": "Forbes"
+    },
+    {
+      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+      "source": "The Hill"
     }
   ]
 }
