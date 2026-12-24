@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T18:36:15-06:00",
+  "fetchedAt": "2026-12-23T18:51:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "source": "The Guardian"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "source": "Reuters"
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "source": "CNBC"
     },
     {
-      "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-      "source": "NPR"
+      "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+      "source": "Axios"
     }
   ]
 }
