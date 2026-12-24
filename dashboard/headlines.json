@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T18:51:14-06:00",
+  "fetchedAt": "2026-12-23T19:06:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump signs sweeping farm bill at Mar-a-Lago",
-      "source": "CBS News"
+      "title": "Trump signs farm bill, food stamp fraud executive order",
+      "source": "The Hill"
     },
     {
       "title": "New Jersey declares state of emergency ahead of holiday storm",
       "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "source": "Reuters"
-    },
-    {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "source": "CNBC"
     },
     {
-      "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-      "source": "Axios"
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "source": "The Guardian"
+    },
+    {
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "source": "Reuters"
     }
   ]
 }
