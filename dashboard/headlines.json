@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T06:12:01-06:00",
+  "fetchedAt": "2026-12-24T06:27:00-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
-      "source": "Fox News"
+      "title": "How much snow fell during the Wednesday, Dec. 23 winter storm in Minnesota?",
+      "source": "Bring Me The News"
     },
     {
-      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-      "source": "Politico"
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "source": "PBS"
     }
   ]
 }
