@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:42:27-06:00",
+  "fetchedAt": "2026-12-24T17:27:28-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
+      "title": "Downed trees shut down roads across Mass. during Christmas Eve storm",
+      "source": "WCVB"
+    },
+    {
+      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
+      "source": "5 EYEWITNESS NEWS"
+    },
+    {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "source": "Reuters"
-    },
-    {
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Oregon store receives threats after police fatally shoot Utah woman in parking lot",
-      "source": "KUTV"
     }
   ]
 }
