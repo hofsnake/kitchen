@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T11:27:15-06:00",
+  "fetchedAt": "2026-12-24T12:12:13-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
-      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-      "source": "CBS News"
-    },
-    {
       "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
       "source": "The Hill"
     },
     {
-      "title": "Trump’s Christmas Truce Boast Contradicted by His Own Words",
-      "source": "The Daily Beast"
+      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+      "source": "CBS News"
+    },
+    {
+      "title": "How much snow? Storm reports from Minnesota and neighboring states",
+      "source": "MPR News"
     }
   ]
 }
