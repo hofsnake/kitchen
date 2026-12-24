@@ -1,18 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T21:36:15-06:00",
+  "fetchedAt": "2026-12-23T21:36:32-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump signs sweeping farm bill at Mar-a-Lago",
-      "source": "CBS News"
-    },
-    {
       "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
       "source": "AP News"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "source": "The Guardian"
     },
     {
       "title": "Three dead, three injured in Texas warehouse collapse",
@@ -21,6 +13,14 @@
     {
       "title": "US, China to extend trade truce for six months despite chip tensions",
       "source": "Reuters"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+      "source": "The Hill"
     }
   ]
 }
