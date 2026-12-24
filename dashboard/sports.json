@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T23:06:33-06:00",
+  "fetchedAt": "2026-12-23T23:21:33-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "0.0 - 3rd",
+        "statusText": "6:25 - 4th",
         "start": "2026-12-24T03:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,8 +17,8 @@
         "opponentName": "Sacramento Kings",
         "opponentAbbr": "SAC",
         "usAbbr": "DAL",
-        "scoreUs": "90",
-        "scoreThem": "89"
+        "scoreUs": "100",
+        "scoreThem": "96"
       }
     },
     {

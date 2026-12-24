@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T23:06:33-06:00",
+  "fetchedAt": "2026-12-23T23:21:33-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
-      "source": "Reuters"
-    },
-    {
       "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast.",
       "source": "CBS News"
+    },
+    {
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "source": "Reuters"
     },
     {
       "title": "Three dead, three injured in Texas warehouse collapse",
       "source": "NBC News"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "source": "The Guardian"
-    },
-    {
       "title": "Is Trump planning to invade Cuba? What we know",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+      "source": "NPR"
     }
   ]
 }
