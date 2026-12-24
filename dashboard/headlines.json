@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:27:01-06:00",
+  "fetchedAt": "2026-12-24T07:42:01-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-      "source": "NBC News"
-    },
-    {
       "title": "Federal Judge Dismisses Lawsuit Over Florida’s Donation Of Land For Trump Presidential Library",
       "source": "Forbes"
+    },
+    {
+      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+      "source": "NBC News"
     }
   ]
 }
