@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T23:51:32-06:00",
+  "fetchedAt": "2026-12-24T00:06:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2026-12-24T03:00:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2026-12-27T01:00:00Z",
         "timeTbd": false,
-        "homeAway": "away",
-        "opponent": "Kings",
-        "opponentName": "Sacramento Kings",
-        "opponentAbbr": "SAC",
+        "homeAway": "home",
+        "opponent": "Suns",
+        "opponentName": "Phoenix Suns",
+        "opponentAbbr": "PHX",
         "usAbbr": "DAL",
-        "scoreUs": "117",
-        "scoreThem": "111"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {
