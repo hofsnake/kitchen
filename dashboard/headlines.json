@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-23T18:21:14-06:00",
+  "fetchedAt": "2026-12-23T18:36:15-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Trump signs sweeping farm bill at Mar-a-Lago",
+      "source": "CBS News"
+    },
     {
       "title": "New Jersey declares state of emergency ahead of holiday storm",
       "source": "ABC News - Breaking News, Latest News and Videos"
@@ -17,10 +21,6 @@
     {
       "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
       "source": "NPR"
-    },
-    {
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "source": "Reuters"
     }
   ]
 }
