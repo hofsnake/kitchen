@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-24T14:27:14-06:00",
+  "fetchedAt": "2026-12-24T14:42:15-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-      "source": "AP News"
-    },
     {
       "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
       "source": "The Hill"
     },
     {
-      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      "source": "The Hill"
+      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+      "source": "AP News"
     },
     {
       "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
@@ -21,6 +17,10 @@
     {
       "title": "How much snow? Storm reports from Minnesota and neighboring states",
       "source": "MPR News"
+    },
+    {
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "source": "Al Jazeera"
     }
   ]
 }
