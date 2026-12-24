@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-24T05:57:01-06:00",
+  "fetchedAt": "2026-12-24T06:12:01-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast.",
-      "source": "CBS News"
-    },
-    {
       "title": "US, China agree to extend trade truce for six months despite chip tensions",
       "source": "Reuters"
+    },
+    {
+      "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast.",
+      "source": "CBS News"
     },
     {
       "title": "Pentagon deliberates Cuba military options as signs of action multiply",
       "source": "The Hill"
     },
     {
-      "title": "How much snow fell during the Wednesday, Dec. 23 winter storm in Minnesota?",
-      "source": "Bring Me The News"
+      "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+      "source": "Fox News"
     },
     {
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "source": "PBS"
+      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+      "source": "Politico"
     }
   ]
 }
