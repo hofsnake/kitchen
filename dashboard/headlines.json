@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T21:36:32-06:00",
+  "fetchedAt": "2026-12-23T21:51:31-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Reuters"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "source": "The Guardian"
-    },
-    {
       "title": "Pentagon deliberates Cuba military options as signs of action multiply",
       "source": "The Hill"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "source": "The Guardian"
     }
   ]
 }
