@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:27:14-06:00",
+  "fetchedAt": "2026-12-24T12:42:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "AP News"
     },
     {
-      "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
-      "source": "The Hill"
-    },
-    {
       "title": "US, China agree to extend trade truce for six months despite chip tensions",
       "source": "Reuters"
     },
     {
-      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-      "source": "CBS News"
+      "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
+      "source": "The Hill"
     },
     {
-      "title": "How much snow? Storm reports from Minnesota and neighboring states",
-      "source": "MPR News"
+      "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+      "source": "Fox News"
+    },
+    {
+      "title": "Oregon store receives threats after police fatally shoot Utah woman in parking lot",
+      "source": "KUTV"
     }
   ]
 }
