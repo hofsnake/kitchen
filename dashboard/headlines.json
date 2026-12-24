@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-23T19:51:15-06:00",
+  "fetchedAt": "2026-12-23T20:06:15-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Trump signs farm bill, food stamp fraud executive order",
       "source": "The Hill"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "source": "BBC"
     },
     {
       "title": "New Jersey declares state of emergency ahead of holiday storm",
@@ -17,10 +21,6 @@
     {
       "title": "Three dead, three injured in Texas warehouse collapse",
       "source": "NBC News"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "source": "BBC"
     }
   ]
 }
