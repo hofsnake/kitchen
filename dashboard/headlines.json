@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T21:51:31-06:00",
+  "fetchedAt": "2026-12-23T22:06:32-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "AP News"
     },
     {
-      "title": "Three dead, three injured in Texas warehouse collapse",
-      "source": "NBC News"
-    },
-    {
       "title": "US, China to extend trade truce for six months despite chip tensions",
       "source": "Reuters"
+    },
+    {
+      "title": "Three dead, three injured in Texas warehouse collapse",
+      "source": "NBC News"
     },
     {
       "title": "Pentagon deliberates Cuba military options as signs of action multiply",
       "source": "The Hill"
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "source": "The Guardian"
+      "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+      "source": "Fox News"
     }
   ]
 }
