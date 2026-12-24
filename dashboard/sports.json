@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T23:36:33-06:00",
+  "fetchedAt": "2026-12-23T23:51:32-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "in",
-        "statusText": "19.8 - 4th",
+        "state": "post",
+        "statusText": "Final",
         "start": "2026-12-24T03:00:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,7 +17,7 @@
         "opponentName": "Sacramento Kings",
         "opponentAbbr": "SAC",
         "usAbbr": "DAL",
-        "scoreUs": "116",
+        "scoreUs": "117",
         "scoreThem": "111"
       }
     },
