@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-24T10:27:00-06:00",
+  "fetchedAt": "2026-12-24T10:42:00-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+      "source": "NBC News"
+    },
     {
       "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
       "source": "AP News"
@@ -13,10 +17,6 @@
     {
       "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
       "source": "The Hill"
-    },
-    {
-      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-      "source": "NBC News"
     },
     {
       "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
