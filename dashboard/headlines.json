@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T13:42:13-06:00",
+  "fetchedAt": "2026-12-24T13:57:13-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "The Hill"
     },
     {
+      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+      "source": "The Hill"
+    },
+    {
       "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
       "source": "Fox News"
     },
     {
       "title": "How much snow? Storm reports from Minnesota and neighboring states",
       "source": "MPR News"
-    },
-    {
-      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-      "source": "CBS News"
     }
   ]
 }
