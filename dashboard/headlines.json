@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-23T20:36:16-06:00",
+  "fetchedAt": "2026-12-23T20:51:15-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump signs farm bill, food stamp fraud executive order",
-      "source": "The Hill"
+      "title": "Trump signs sweeping farm bill at Mar-a-Lago",
+      "source": "CBS News"
     },
     {
-      "title": "New Jersey declares state of emergency ahead of holiday storm",
-      "source": "ABC News - Breaking News, Latest News and Videos"
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "source": "AP News"
     },
     {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "source": "CNBC"
+      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Is Trump planning to invade Cuba? What we know",
       "source": "Al Jazeera"
     },
     {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "source": "BBC"
+      "title": "Three dead, three injured in Texas warehouse collapse",
+      "source": "NBC News"
     }
   ]
 }
