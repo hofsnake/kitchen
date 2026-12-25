@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-24T23:27:57-06:00",
+  "fetchedAt": "2026-12-24T23:42:58-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-      "source": "AP News"
+      "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
+      "source": "CNN"
     },
     {
       "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
       "source": "CBS News"
     },
     {
-      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
-      "source": "Fox News"
-    },
-    {
-      "title": "ICE must disclose location of detainees subject to final removal, judge rules",
-      "source": "The Guardian"
+      "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+      "source": "AP News"
     },
     {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "source": "Reuters"
+    },
+    {
+      "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+      "source": "The Guardian"
     }
   ]
 }
