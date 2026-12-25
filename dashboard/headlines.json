@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T07:27:34-06:00",
+  "fetchedAt": "2026-12-25T07:42:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
-      "source": "Gothamist"
-    },
-    {
-      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "source": "AP News"
-    },
-    {
       "title": "Finland says object it shot down was a Russian cruise missile",
       "source": "Reuters"
     },
     {
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "source": "Yahoo News UK"
+      "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
+      "source": "Gothamist"
+    },
+    {
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
+    },
+    {
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "source": "AP News"
     }
   ]
 }
