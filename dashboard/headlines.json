@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T09:27:34-06:00",
+  "fetchedAt": "2026-12-25T09:42:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
       "source": "The Hill"
     },
     {
       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
       "source": "AP News"
-    },
-    {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
     }
   ]
 }
