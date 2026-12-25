@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T11:57:49-06:00",
+  "fetchedAt": "2026-12-25T12:12:49-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+      "source": "NBC News"
+    },
+    {
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "source": "AP News"
-    },
-    {
-      "title": "EU and NATO rally behind Finland after it shot down Russian missile",
-      "source": "POLITICO.eu"
-    },
-    {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
     }
   ]
 }
