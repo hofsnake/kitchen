@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T13:57:49-06:00",
+  "fetchedAt": "2026-12-25T14:27:49-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
+      "title": "President Trump focuses on crime, midterm losses in Christmas message",
+      "source": "USA Today"
+    },
+    {
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
+    },
+    {
       "title": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
       "source": "House Oversight Democrats (.gov)"
-    },
-    {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "source": "AP News"
-    },
-    {
-      "title": "Rain and flooding risk continue this Christmas",
-      "source": "WMTW"
     }
   ]
 }
