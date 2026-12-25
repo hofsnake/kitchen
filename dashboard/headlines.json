@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-25T12:27:49-06:00",
+  "fetchedAt": "2026-12-25T12:42:49-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "source": "Reuters"
+    },
     {
       "title": "Potent US Christmas storm knocks out power and disrupts travel",
       "source": "The Guardian"
     },
     {
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "source": "AP News"
-    },
-    {
-      "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "source": "Reuters"
-    },
-    {
-      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-      "source": "NBC News"
     },
     {
       "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
