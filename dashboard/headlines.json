@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-25T00:12:59-06:00",
+  "fetchedAt": "2026-12-25T00:13:13-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
       "source": "AP News"
-    },
-    {
-      "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
-      "source": "CNN"
     },
     {
       "title": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
@@ -21,6 +17,10 @@
     {
       "title": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’",
       "source": "The Independent"
+    },
+    {
+      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
+      "source": "CBS News"
     }
   ]
 }
