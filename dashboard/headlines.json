@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T16:12:49-06:00",
+  "fetchedAt": "2026-12-25T16:13:06-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Potent US Christmas storm knocks out power and disrupts travel",
-      "source": "The Guardian"
-    },
     {
       "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
       "source": "Reuters"
     },
     {
-      "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
-      "source": "NBC News"
+      "title": "Potent US Christmas storm knocks out power and disrupts travel",
+      "source": "The Guardian"
     },
     {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "source": "The Hill"
     },
     {
       "title": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
       "source": "House Oversight Democrats (.gov)"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "source": "AP News"
     }
   ]
 }
