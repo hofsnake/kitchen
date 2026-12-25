@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T17:28:06-06:00",
+  "fetchedAt": "2026-12-25T17:43:06-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+      "source": "CBS News"
+    },
     {
       "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
       "source": "Reuters"
     },
     {
-      "title": "More than 400 flights canceled and thousands without power as storms stretch into Christmas Day",
+      "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
       "source": "NBC News"
     },
     {
-      "title": "Trump shares Christmas message on crime, midterm losses",
-      "source": "The Hill"
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "source": "NPR"
     },
     {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
-    },
-    {
-      "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
-      "source": "CBS News"
+      "title": "Christmas morning earthquake rattles California as swarm of tremors continues",
+      "source": "New York Post"
     }
   ]
 }
