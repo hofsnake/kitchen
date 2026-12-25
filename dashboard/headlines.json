@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T06:12:34-06:00",
+  "fetchedAt": "2026-12-25T06:27:34-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "source": "Reuters"
-    },
-    {
       "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
       "source": "Gothamist"
+    },
+    {
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "source": "PBS"
     },
     {
       "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
       "source": "The Hill"
     },
     {
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
       "source": "Al Jazeera"
     },
     {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "source": "Al Jazeera"
+      "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
+      "source": "The Hill"
     }
   ]
 }
