@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:27:58-06:00",
+  "fetchedAt": "2026-12-24T22:42:57-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "AP News"
     },
     {
-      "title": "Cuba on edge as rumors of potential US military action rattle island",
-      "source": "Reuters"
+      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
+      "source": "CBS News"
     },
     {
       "title": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’",
       "source": "The Independent"
     },
     {
-      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-      "source": "PBS"
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "source": "Reuters"
     },
     {
-      "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
-      "source": "The Hill"
+      "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
+      "source": "Fox News"
     }
   ]
 }
