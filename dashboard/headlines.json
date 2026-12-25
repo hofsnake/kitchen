@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T13:12:49-06:00",
+  "fetchedAt": "2026-12-25T13:27:48-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "340 flights canceled and thousands without power as storms stretch into Christmas Day",
-      "source": "NBC News"
+      "title": "Potent US Christmas storm knocks out power and disrupts travel",
+      "source": "The Guardian"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
       "source": "Reuters"
-    },
-    {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "President Trump focuses on crime, midterm losses in Christmas message",
-      "source": "USA Today"
     },
     {
       "title": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
       "source": "House Oversight Democrats (.gov)"
+    },
+    {
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "source": "AP News"
     }
   ]
 }
