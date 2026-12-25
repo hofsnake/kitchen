@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T15:42:49-06:00",
+  "fetchedAt": "2026-12-25T15:57:49-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
-    },
-    {
       "title": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
       "source": "House Oversight Democrats (.gov)"
+    },
+    {
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
     }
   ]
 }
