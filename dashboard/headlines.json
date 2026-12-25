@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-24T18:57:27-06:00",
+  "fetchedAt": "2026-12-24T19:27:28-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
-      "source": "NBC News"
+      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+      "source": "AP News"
     },
     {
-      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
-      "source": "5 EYEWITNESS NEWS"
+      "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
+      "source": "The Hill"
+    },
+    {
+      "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+      "source": "PBS"
     },
     {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "source": "Reuters"
     },
     {
-      "title": "400+ nativity scenes bring wonder and whimsy to one church",
-      "source": "NPR"
-    },
-    {
-      "title": "GOP aides say leaders will team up with Democrats to block Trump’s ‘corrupt’ Red Cross HQ sale",
-      "source": "The Independent"
+      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
+      "source": "5 EYEWITNESS NEWS"
     }
   ]
 }
