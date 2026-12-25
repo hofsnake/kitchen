@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-25T08:12:34-06:00",
+  "fetchedAt": "2026-12-25T08:27:34-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "source": "CNN"
     },
     {
       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
@@ -13,10 +17,6 @@
     {
       "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
       "source": "Gothamist"
-    },
-    {
-      "title": "Finland says object it shot down was a Russian cruise missile",
-      "source": "Reuters"
     },
     {
       "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
