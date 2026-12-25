@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T09:57:34-06:00",
+  "fetchedAt": "2026-12-25T10:12:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Reuters"
     },
     {
-      "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
-      "source": "The Hill"
-    },
-    {
       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
       "source": "AP News"
+    },
+    {
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "source": "CNN"
     }
   ]
 }
