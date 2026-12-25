@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T07:42:34-06:00",
+  "fetchedAt": "2026-12-25T07:57:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Gothamist"
     },
     {
-      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
-      "source": "DW.com"
-    },
-    {
       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
       "source": "AP News"
+    },
+    {
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
     }
   ]
 }
