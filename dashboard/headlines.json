@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T05:57:34-06:00",
+  "fetchedAt": "2026-12-25T06:12:34-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "source": "Reuters"
+    },
     {
       "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
       "source": "Gothamist"
@@ -11,16 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "source": "Reuters"
-    },
-    {
       "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
       "source": "Al Jazeera"
     },
     {
-      "title": "Savannah Guthrie posts heartbreaking look at first Christmas without mom Nancy nearly 11 months after she vanished",
-      "source": "Page Six"
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "source": "Al Jazeera"
     }
   ]
 }
