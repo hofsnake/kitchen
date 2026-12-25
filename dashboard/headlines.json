@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T10:12:34-06:00",
+  "fetchedAt": "2026-12-25T10:27:33-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "BBC"
     },
     {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "source": "NPR"
-    },
-    {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "source": "Reuters"
+    },
+    {
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "source": "CNN"
     },
     {
       "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
       "source": "AP News"
     },
     {
-      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
-      "source": "CNN"
+      "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions",
+      "source": "DW.com"
     }
   ]
 }
