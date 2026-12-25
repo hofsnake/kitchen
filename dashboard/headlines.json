@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:27:28-06:00",
+  "fetchedAt": "2026-12-24T21:42:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "AP News"
     },
     {
-      "title": "ICE must disclose location of detainees subject to final removal, judge rules",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
-      "source": "CBS News"
+      "title": "Cuba on edge as rumors of potential US military action rattle island",
+      "source": "Reuters"
     },
     {
       "title": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’",
       "source": "The Independent"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "source": "Reuters"
+      "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+      "source": "NBC News"
     }
   ]
 }
