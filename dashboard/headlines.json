@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-24T17:42:28-06:00",
+  "fetchedAt": "2026-12-24T18:27:28-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Hundreds of flights cancelled, thousands delayed as Christmas Eve storm batters the East Coast",
-      "source": "ABC News - Breaking News, Latest News and Videos"
-    },
     {
       "title": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
       "source": "NBC News"
     },
     {
-      "title": "Downed trees shut down roads across Mass. during Christmas Eve storm",
-      "source": "WCVB"
+      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
+      "source": "5 EYEWITNESS NEWS"
     },
     {
       "title": "400+ nativity scenes bring wonder and whimsy to one church",
       "source": "NPR"
     },
     {
-      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
-      "source": "5 EYEWITNESS NEWS"
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "source": "Reuters"
+    },
+    {
+      "title": "GOP aides say leaders will team up with Democrats to block Trump’s ‘corrupt’ Red Cross HQ sale",
+      "source": "The Independent"
     }
   ]
 }
