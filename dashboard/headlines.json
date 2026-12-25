@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-24T21:12:28-06:00",
+  "fetchedAt": "2026-12-24T21:27:28-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide",
-      "source": "CNN"
+      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+      "source": "AP News"
     },
     {
       "title": "ICE must disclose location of detainees subject to final removal, judge rules",
@@ -15,12 +15,12 @@
       "source": "CBS News"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "source": "Reuters"
+      "title": "Trump brags about America on Santa Clause call to confused child: ‘Nobody plays games with us’",
+      "source": "The Independent"
     },
     {
-      "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get?",
-      "source": "5 EYEWITNESS NEWS"
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "source": "Reuters"
     }
   ]
 }
