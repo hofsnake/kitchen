@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T15:26:57-06:00",
+  "fetchedAt": "2026-12-26T15:41:57-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,12 +7,8 @@
       "source": "NBC News"
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "AP News"
-    },
-    {
-      "title": "Timing the nor'easter: When will heaviest rain hit Boston this week?",
-      "source": "NBC Boston"
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "source": "Reuters"
     },
     {
       "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
@@ -21,6 +17,10 @@
     {
       "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
       "source": "The Times of Israel"
+    },
+    {
+      "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+      "source": "AP News"
     }
   ]
 }
