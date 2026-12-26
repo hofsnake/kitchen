@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T19:43:06-06:00",
+  "fetchedAt": "2026-12-25T20:13:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "CBS News"
     },
     {
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
       "source": "NBC News"
     },
     {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "source": "NPR"
-    },
-    {
-      "title": "Ranking Member Robert Garcia Statement in Response to Department of Justice Not Turning Over Documents, Signaling Unwillingness to Comply with Epstein Files Transparency Act II",
-      "source": "House Oversight Democrats (.gov)"
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+      "source": "AP News"
     }
   ]
 }
