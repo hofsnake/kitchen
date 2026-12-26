@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-26T05:41:40-06:00",
+  "fetchedAt": "2026-12-26T05:56:40-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
-      "source": "Reuters"
+      "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+      "source": "NBC News"
     },
     {
       "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       "source": "NPR"
     },
     {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-      "source": "Politico"
-    },
-    {
       "title": "“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message",
       "source": "Yahoo Sports"
     },
     {
-      "title": "US warship spotted off Cuban coast as fears of a strike grow",
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "source": "Reuters"
     }
   ]
 }
