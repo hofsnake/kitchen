@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-26T08:41:39-06:00",
+  "fetchedAt": "2026-12-26T08:56:39-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-      "source": "Reuters"
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "source": "NBC News"
     },
     {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
@@ -19,8 +19,8 @@
       "source": "NPR"
     },
     {
-      "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
-      "source": "Fox News"
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "source": "Reuters"
     }
   ]
 }
