@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T20:28:06-06:00",
+  "fetchedAt": "2026-12-25T20:58:06-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-      "source": "Reuters"
+      "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+      "source": "CBS News"
     },
     {
-      "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
+      "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
       "source": "NBC News"
-    },
-    {
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "source": "Al Jazeera"
     },
     {
       "title": "Trump shares Christmas message on crime, midterm losses",
       "source": "The Hill"
     },
     {
-      "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
-      "source": "CBS News"
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+      "source": "AP News"
+    },
+    {
+      "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+      "source": "NBC News"
     }
   ]
 }
