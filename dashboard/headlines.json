@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-26T11:56:56-06:00",
+  "fetchedAt": "2026-12-26T12:11:56-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "AP News"
-    },
     {
       "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
       "source": "The Hill"
@@ -13,6 +9,10 @@
     {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
       "source": "NBC News"
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source": "AP News"
     },
     {
       "title": "Ahead of 2028, Vance navigates the VP trap",
