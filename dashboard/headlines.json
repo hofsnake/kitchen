@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-26T15:11:57-06:00",
+  "fetchedAt": "2026-12-26T15:26:57-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "source": "Al Jazeera"
+      "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+      "source": "NBC News"
     },
     {
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "source": "Reuters"
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source": "AP News"
+    },
+    {
+      "title": "Timing the nor'easter: When will heaviest rain hit Boston this week?",
+      "source": "NBC Boston"
+    },
+    {
+      "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+      "source": "Fox News"
     },
     {
       "title": "Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy",
       "source": "The Times of Israel"
-    },
-    {
-      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-      "source": "NBC News"
-    },
-    {
-      "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
-      "source": "Fox News"
     }
   ]
 }
