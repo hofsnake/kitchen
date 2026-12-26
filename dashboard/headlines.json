@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-26T07:26:40-06:00",
+  "fetchedAt": "2026-12-26T07:41:40-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "source": "NPR"
+      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "source": "Reuters"
     },
     {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
@@ -15,12 +15,12 @@
       "source": "NPR"
     },
     {
-      "title": "US warship spotted off Cuba as fears of military strike mount",
-      "source": "Reuters"
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "source": "Al Jazeera"
     },
     {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-      "source": "Politico"
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "source": "The Guardian"
     }
   ]
 }
