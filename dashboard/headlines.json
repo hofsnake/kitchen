@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-26T08:26:39-06:00",
+  "fetchedAt": "2026-12-26T08:41:39-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "source": "NPR"
+      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "source": "Reuters"
     },
     {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
       "source": "NBC News"
     },
     {
-      "title": "US warship spotted off Cuba as fears of military strike mount",
-      "source": "Reuters"
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "source": "Al Jazeera"
     },
     {
       "title": "Ahead of 2028, Vance navigates the VP trap",
       "source": "NPR"
     },
     {
-      "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
-      "source": "Axios"
+      "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+      "source": "Fox News"
     }
   ]
 }
