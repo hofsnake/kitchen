@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-25T21:13:06-06:00",
+  "fetchedAt": "2026-12-25T21:28:21-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
+      "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
       "source": "NBC News"
     },
     {
-      "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-      "source": "AP News"
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "source": "Al Jazeera"
     },
     {
       "title": "Trump shares Christmas message on crime, midterm losses",
@@ -19,8 +19,8 @@
       "source": "CBS News"
     },
     {
-      "title": "Troopers: West Virginia man arrested in Tennessee after multi-county chase in stolen semi",
-      "source": "WCHS"
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "source": "Reuters"
     }
   ]
 }
