@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-25T22:13:21-06:00",
+  "fetchedAt": "2026-12-25T22:28:22-06:00",
   "source": "Google News",
   "items": [
     {
+      "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+      "source": "CNN"
+    },
+    {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
       "source": "NBC News"
-    },
-    {
-      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-      "source": "Reuters"
-    },
-    {
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "source": "Al Jazeera"
     },
     {
       "title": "Trump shares Christmas message on crime, midterm losses",
@@ -21,6 +17,10 @@
     {
       "title": "Trinidad and Tobago recalls its diplomats from Cuba",
       "source": "CBS News"
+    },
+    {
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "source": "The Guardian"
     }
   ]
 }
