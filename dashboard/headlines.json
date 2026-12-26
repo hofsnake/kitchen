@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T16:12:14-06:00",
+  "fetchedAt": "2026-12-26T16:27:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
+      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+      "source": "NBC News"
+    },
+    {
       "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
       "source": "Fox News"
     },
     {
       "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
       "source": "The Hill"
-    },
-    {
-      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-      "source": "NBC News"
     }
   ]
 }
