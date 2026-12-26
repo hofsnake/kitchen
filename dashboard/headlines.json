@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T20:13:05-06:00",
+  "fetchedAt": "2026-12-25T20:28:06-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
-      "source": "CBS News"
+      "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
+      "source": "NBC News"
     },
     {
       "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
       "source": "Al Jazeera"
     },
     {
-      "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
-      "source": "NBC News"
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "source": "The Hill"
     },
     {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-      "source": "AP News"
+      "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
+      "source": "CBS News"
     }
   ]
 }
