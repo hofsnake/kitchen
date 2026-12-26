@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-26T11:11:57-06:00",
+  "fetchedAt": "2026-12-26T11:26:57-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "source": "Al Jazeera"
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "source": "The Hill"
     },
     {
       "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
@@ -19,8 +19,8 @@
       "source": "NPR"
     },
     {
-      "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
-      "source": "Axios"
+      "title": "Raman faces a big Hollywood test",
+      "source": "Politico"
     }
   ]
 }
