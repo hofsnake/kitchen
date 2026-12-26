@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T22:58:21-06:00",
+  "fetchedAt": "2026-12-25T23:13:23-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "source": "The Hill"
+    },
+    {
       "title": "Trinidad and Tobago recalls its diplomats from Cuba",
       "source": "CBS News"
     },
     {
       "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
       "source": "The Guardian"
-    },
-    {
-      "title": "Trump shares Christmas message on crime, midterm losses",
-      "source": "The Hill"
     }
   ]
 }
