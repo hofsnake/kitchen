@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-26T10:26:57-06:00",
+  "fetchedAt": "2026-12-26T10:41:57-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-      "source": "NBC News"
-    },
-    {
       "title": "US warship spotted off Cuba as fears of military strike mount",
       "source": "Reuters"
+    },
+    {
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "source": "NBC News"
     },
     {
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day",
