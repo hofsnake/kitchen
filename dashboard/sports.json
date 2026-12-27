@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T20:12:14-06:00",
+  "fetchedAt": "2026-12-26T20:42:14-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -9,7 +9,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "Halftime",
+        "statusText": "5:12 - 3rd",
         "start": "2026-12-27T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -17,8 +17,8 @@
         "opponentName": "Phoenix Suns",
         "opponentAbbr": "PHX",
         "usAbbr": "DAL",
-        "scoreUs": "52",
-        "scoreThem": "55"
+        "scoreUs": "73",
+        "scoreThem": "75"
       }
     },
     {
