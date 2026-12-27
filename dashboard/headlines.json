@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T17:57:14-06:00",
+  "fetchedAt": "2026-12-26T18:12:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,8 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "4 dead, including 3 children, in St. Pete domestic violence stabbing",
-      "source": "Tampa Bay 28"
+      "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
       "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
@@ -19,8 +19,8 @@
       "source": "Reuters"
     },
     {
-      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
-      "source": "The Hill"
+      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "source": "Axios"
     }
   ]
 }
