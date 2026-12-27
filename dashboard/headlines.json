@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:40:37-06:00",
+  "fetchedAt": "2026-12-27T12:55:37-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,12 +7,12 @@
       "source": "CBS News"
     },
     {
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "source": "NPR"
-    },
-    {
       "title": "Super El Niño-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
       "source": "FOX Weather"
+    },
+    {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
     },
     {
       "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
