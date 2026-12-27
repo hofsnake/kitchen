@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-26T23:42:29-06:00",
-  "source": "Google News",
+  "fetchedAt": "2026-12-27T00:13:16-06:00",
+  "source": "NPR",
   "items": [
     {
-      "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-      "source": "CBS News"
-    },
-    {
-      "title": "Nor’easter could disrupt travel as millions head home after Christmas",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "source": "NPR"
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "AP News"
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "source": "NPR"
     },
     {
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "source": "Al Jazeera"
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "source": "NPR"
     },
     {
-      "title": "Three children, one woman stabbed to death in Florida",
-      "source": "Reuters"
+      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+      "source": "NPR"
+    },
+    {
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "source": "NPR"
     }
   ]
 }
