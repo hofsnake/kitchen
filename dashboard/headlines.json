@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:40:37-06:00",
+  "fetchedAt": "2026-12-27T15:55:37-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "source": "NPR"
-    },
-    {
       "title": "Potential nor'easter could cause another holiday travel headache",
       "source": "CBS News"
     },
     {
-      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-      "source": "AP News"
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
     },
     {
       "title": "Trump banning money transfers from US to Somalia as he blasts 'scammers' funding terror overseas",
       "source": "New York Post"
+    },
+    {
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "source": "AP News"
     }
   ]
 }
