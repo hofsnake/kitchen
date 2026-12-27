@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T16:25:53-06:00",
+  "fetchedAt": "2026-12-27T16:40:52-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
+    },
+    {
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "source": "AP News"
     },
     {
       "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
       "source": "NPR"
-    },
-    {
-      "title": "Suspect and relative arrested in connection with shooting death of Zumbrota teenager, police say",
-      "source": "CBS News"
     }
   ]
 }
