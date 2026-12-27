@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T04:56:13-06:00",
+  "fetchedAt": "2026-12-27T11:10:37-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US raises pressure on Cuba amid signs of possible military action",
-      "source": "The Hill"
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
+      "source": "NBC News"
     },
     {
       "title": "Nor’easter could disrupt travel as millions head home after Christmas",
       "source": "NPR"
     },
     {
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-      "source": "Reuters"
+      "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+      "source": "Fox News"
     },
     {
-      "title": "Hezbollah confirms its top military commander was assassinated by Israel",
-      "source": "Axios"
-    },
-    {
-      "title": "Three children, one woman stabbed to death in Florida",
-      "source": "Reuters"
+      "title": "Hunt for fugitive football coach stirs up mountain town mystery of pastor’s son who vanished after murder",
+      "source": "Fox News"
     }
   ]
 }
