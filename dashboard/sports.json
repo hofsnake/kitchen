@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T21:27:30-06:00",
+  "fetchedAt": "2026-12-26T21:42:30-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "in",
-        "statusText": "2:50 - 4th",
+        "state": "post",
+        "statusText": "Final",
         "start": "2026-12-27T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -17,8 +17,8 @@
         "opponentName": "Phoenix Suns",
         "opponentAbbr": "PHX",
         "usAbbr": "DAL",
-        "scoreUs": "106",
-        "scoreThem": "107"
+        "scoreUs": "117",
+        "scoreThem": "109"
       }
     },
     {
