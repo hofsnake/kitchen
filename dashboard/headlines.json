@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-27T11:25:37-06:00",
+  "fetchedAt": "2026-12-27T12:10:36-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "source": "Al Jazeera"
+      "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+      "source": "CBS News"
     },
     {
-      "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
-      "source": "NBC News"
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
     },
     {
       "title": "Super El Niño-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
@@ -19,8 +19,8 @@
       "source": "Fox News"
     },
     {
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-      "source": "NPR"
+      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "source": "AP News"
     }
   ]
 }
