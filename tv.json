@@ -2,66 +2,6 @@
   "weekly": [],
   "dated": [
     {
-      "date": "2026-12-19",
-      "time": "7pm",
-      "show": "Mavs vs Bulls",
-      "where": "Local TV"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "7pm",
-      "show": "90 Day: The Other Way",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "9pm",
-      "show": "Sister Wives",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-12-21",
-      "time": "7pm",
-      "show": "90 Day: Hunt for Love",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-12-21",
-      "time": "8pm",
-      "show": "90 Day: Florida",
-      "where": "TLC"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "7pm",
-      "show": "RHONY",
-      "where": "Bravo"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "9pm",
-      "show": "The Golden Life",
-      "where": "E!"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "9:30pm",
-      "show": "Mavs at Warriors",
-      "where": "NBC"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "7pm",
-      "show": "RHOSLC",
-      "where": "Bravo"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "9pm",
-      "show": "Mavs at Kings",
-      "where": "Local TV"
-    },
-    {
       "date": "2026-12-26",
       "time": "7pm",
       "show": "Mavs vs Phoenix",
@@ -120,6 +60,66 @@
       "time": "6:30pm",
       "show": "Mavs at Hawks",
       "where": "NBA TV"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "7pm",
+      "show": "90 Day: The Other Way",
+      "where": "TLC"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "9pm",
+      "show": "Sister Wives",
+      "where": "TLC"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "7pm",
+      "show": "90 Day: Hunt for Love",
+      "where": "TLC"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "7pm",
+      "show": "Mavs at Pelicans",
+      "where": "Local TV"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "8pm",
+      "show": "90 Day: Florida",
+      "where": "TLC"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "7pm",
+      "show": "RHONY",
+      "where": "Bravo"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "7pm",
+      "show": "RHOSLC",
+      "where": "Bravo"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "7pm",
+      "show": "Southern Charm",
+      "where": "Bravo"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "7pm",
+      "show": "Mavs vs Blazers",
+      "where": "Local TV"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "8:30pm",
+      "show": "Mavs vs Phoenix",
+      "where": "ESPN"
     }
   ],
   "watchlist": [
