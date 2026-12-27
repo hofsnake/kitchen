@@ -1,13 +1,9 @@
 {
-  "fetchedAt": "2026-12-27T15:10:37-06:00",
+  "fetchedAt": "2026-12-27T15:25:37-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-      "source": "CBS News"
-    },
-    {
-      "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
       "source": "NBC News"
     },
     {
@@ -15,12 +11,16 @@
       "source": "NPR"
     },
     {
-      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-      "source": "AP News"
+      "title": "Potential nor'easter could cause another holiday travel headache",
+      "source": "CBS News"
     },
     {
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-      "source": "NPR"
+      "title": "Trump banning money transfers from US to Somalia as he blasts 'scammers' funding terror overseas",
+      "source": "New York Post"
+    },
+    {
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "source": "The Guardian"
     }
   ]
 }
