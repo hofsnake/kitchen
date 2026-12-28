@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-27T22:26:09-06:00",
+  "fetchedAt": "2026-12-27T22:41:09-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "source": "The Guardian"
+    },
     {
       "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
       "source": "FOX Weather"
@@ -11,16 +15,12 @@
       "source": "KTLA"
     },
     {
-      "title": "Sikh Temple shooting in San Joaquin County leaves 3 hospitalized; 1 suspect arrested",
-      "source": "KCRA"
-    },
-    {
       "title": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
       "source": "CNN"
     },
     {
-      "title": "US asked Iran for direct talks, says senior Iranian official",
-      "source": "Reuters"
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
     }
   ]
 }
