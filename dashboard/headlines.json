@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T17:03:30-06:00",
+  "fetchedAt": "2026-12-28T17:18:30-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
-      "source": "Reuters"
-    },
     {
       "title": "1 killed, 5 others injured in ‘isolated’ attack at California Sikh temple, authorities say",
       "source": "NBC News"
@@ -13,6 +9,10 @@
     {
       "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
       "source": "CNN"
+    },
+    {
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "source": "Newsweek"
     },
     {
       "title": "What to know about how new US chip export curbs would impact China and the world",
