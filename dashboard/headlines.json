@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-28T09:48:14-06:00",
+  "fetchedAt": "2026-12-28T10:18:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says ‘there could be more’ U.S. strikes against Cuba",
-      "source": "NBC News"
-    },
-    {
-      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
-      "source": "AP News"
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "source": "NPR"
     },
     {
       "title": "Bomb cyclone nor’easter slams East Coast with strong wind, heavy rain and snow",
       "source": "CNN"
     },
     {
+      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+      "source": "AP News"
+    },
+    {
       "title": "Trump calls Taiwan part of China in social media post",
       "source": "Reuters"
     },
     {
-      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-      "source": "NPR"
+      "title": "Skies over Cuba empty after US strikes, airspace bans",
+      "source": "Reuters"
     }
   ]
 }
