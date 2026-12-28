@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T15:18:29-06:00",
+  "fetchedAt": "2026-12-28T15:33:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
+      "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+      "source": "Fox News"
+    },
+    {
       "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
       "source": "CNN"
     },
     {
-      "title": "American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
+      "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
       "source": "CBS News"
-    },
-    {
-      "title": "What to know about how new US chip export curbs would impact China and the world",
-      "source": "AP News"
     }
   ]
 }
