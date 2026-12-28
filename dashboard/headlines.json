@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T13:18:29-06:00",
+  "fetchedAt": "2026-12-28T13:48:30-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Axios"
     },
     {
-      "title": "Trump calls Taiwan part of China in social media post",
-      "source": "Reuters"
-    },
-    {
       "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
       "source": "CNN"
+    },
+    {
+      "title": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+      "source": "FOX Weather"
     }
   ]
 }
