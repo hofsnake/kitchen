@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T15:48:29-06:00",
+  "fetchedAt": "2026-12-28T16:03:29-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
       "source": "NPR"
+    },
+    {
+      "title": "Photos show Cuba's \"somewhat crude\" drone arsenal",
+      "source": "Axios"
     },
     {
       "title": "6 shot in targeted attack at California Sikh temple, authorities say",
@@ -15,12 +19,8 @@
       "source": "Fox News"
     },
     {
-      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
-      "source": "CNN"
-    },
-    {
-      "title": "Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’",
-      "source": "The Guardian"
+      "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
+      "source": "AP News"
     }
   ]
 }
