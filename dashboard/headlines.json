@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T08:48:13-06:00",
+  "fetchedAt": "2026-12-28T09:03:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
-      "source": "CBS News"
-    },
-    {
       "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
       "source": "AP News"
+    },
+    {
+      "title": "Bomb cyclone nor’easter slams East Coast with strong wind, heavy rain and snow",
+      "source": "CNN"
     },
     {
       "title": "Trump calls Taiwan part of China in social media post",
@@ -19,8 +19,8 @@
       "source": "AP News"
     },
     {
-      "title": "How much snow will NY get today? See latest totals by region",
-      "source": "Democrat and Chronicle"
+      "title": "What to know about how new US chip export curbs would impact China and the world",
+      "source": "AP News"
     }
   ]
 }
