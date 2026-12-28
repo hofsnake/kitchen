@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T20:25:54-06:00",
+  "fetchedAt": "2026-12-27T20:40:53-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
-      "source": "FOX Weather"
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "source": "NPR"
     },
     {
-      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
-      "source": "KTLA"
-    },
-    {
-      "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+      "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
       "source": "PBS"
+    },
+    {
+      "title": "All but two CARICOM leaders warn against U.S. military action on Cuba",
+      "source": "Miami Herald"
     },
     {
       "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
       "source": "Axios"
     },
     {
-      "title": "Gunshots at one of the biggest US malls prompts large police response",
-      "source": "The Guardian"
+      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+      "source": "KTLA"
     }
   ]
 }
