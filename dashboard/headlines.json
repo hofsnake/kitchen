@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:55:52-06:00",
+  "fetchedAt": "2026-12-27T21:10:52-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "PBS"
     },
     {
+      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+      "source": "KTLA"
+    },
+    {
       "title": "All but two CARICOM leaders warn against U.S. military action on Cuba",
       "source": "Miami Herald"
     },
     {
       "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
       "source": "Axios"
-    },
-    {
-      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
-      "source": "KTLA"
     }
   ]
 }

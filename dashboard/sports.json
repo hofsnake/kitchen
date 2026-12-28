@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:55:52-06:00",
+  "fetchedAt": "2026-12-27T21:10:52-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -28,7 +28,7 @@
       "ok": true,
       "game": {
         "state": "in",
-        "statusText": "0:23 - 2nd",
+        "statusText": "Halftime",
         "start": "2026-12-28T01:20:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -37,7 +37,7 @@
         "opponentAbbr": "JAX",
         "usAbbr": "DAL",
         "scoreUs": "17",
-        "scoreThem": "17"
+        "scoreThem": "20"
       }
     }
   ]
