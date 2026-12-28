@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-28T16:48:29-06:00",
+  "fetchedAt": "2026-12-28T17:03:30-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "source": "NPR"
+      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+      "source": "Reuters"
     },
     {
       "title": "1 killed, 5 others injured in ‘isolated’ attack at California Sikh temple, authorities say",
@@ -15,12 +15,12 @@
       "source": "CNN"
     },
     {
-      "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
-      "source": "PBS"
-    },
-    {
       "title": "What to know about how new US chip export curbs would impact China and the world",
       "source": "AP News"
+    },
+    {
+      "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+      "source": "PBS"
     }
   ]
 }
