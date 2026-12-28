@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-27T19:55:53-06:00",
+  "fetchedAt": "2026-12-27T20:10:53-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "source": "NPR"
+      "title": "Trump accuses Cuba of building missiles and drones ‘all over their country’",
+      "source": "Miami Herald"
     },
     {
       "title": "Potential nor'easter could cause another holiday travel headache",
@@ -15,12 +15,12 @@
       "source": "KTLA"
     },
     {
-      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-      "source": "Axios"
+      "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+      "source": "PBS"
     },
     {
-      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-      "source": "AP News"
+      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+      "source": "Axios"
     }
   ]
 }
