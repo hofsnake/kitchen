@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T15:03:29-06:00",
+  "fetchedAt": "2026-12-28T15:18:29-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC News"
     },
     {
+      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
+      "source": "CNN"
+    },
+    {
       "title": "American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
       "source": "CBS News"
     },
     {
-      "title": "Bomb cyclone nor’easter dumps 2 feet of snow, knocks out power for 600,000 customers",
-      "source": "CNN"
-    },
-    {
-      "title": "Rubio defends Cuba strikes",
-      "source": "Politico"
+      "title": "What to know about how new US chip export curbs would impact China and the world",
+      "source": "AP News"
     }
   ]
 }

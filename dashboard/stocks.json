@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T15:03:28-06:00",
-  "asOf": "2026-12-28T15:00:00-06:00",
+  "fetchedAt": "2026-12-28T15:18:28-06:00",
+  "asOf": "2026-12-28T15:15:00-06:00",
   "source": "CNBC",
   "market": "post",
   "quotes": [
@@ -20,9 +20,9 @@
     },
     {
       "symbol": "SPY",
-      "price": 738.64,
-      "change": -1.59,
-      "changePct": -0.21,
+      "price": 738.58,
+      "change": -1.65,
+      "changePct": -0.22,
       "ok": true
     },
     {
