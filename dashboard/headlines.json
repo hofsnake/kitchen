@@ -1,9 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T12:33:14-06:00",
+  "fetchedAt": "2026-12-28T12:48:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+      "title": "Live Updates: Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+      "source": "CBS News"
+    },
+    {
+      "title": "Trump calls Taiwan part of China in social media post",
       "source": "Reuters"
     },
     {
@@ -13,10 +17,6 @@
     {
       "title": "Photos show Cuba's \"somewhat crude\" drone arsenal",
       "source": "Axios"
-    },
-    {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "source": "Al Jazeera"
     },
     {
       "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
