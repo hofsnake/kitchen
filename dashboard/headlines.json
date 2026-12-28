@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:48:30-06:00",
+  "fetchedAt": "2026-12-28T13:03:30-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNBC"
     },
     {
-      "title": "Powerful nor’easter threatens 60 million with floods and high winds on East Coast",
+      "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
+      "source": "CNN"
+    },
+    {
+      "title": "6 shot in targeted attack at California Sikh temple, authorities say",
       "source": "NBC News"
-    },
-    {
-      "title": "Shooting at Northern California Sikh temple leaves 6 hospitalized",
-      "source": "AP News"
-    },
-    {
-      "title": "Trump calls Taiwan part of China in social media post",
-      "source": "Reuters"
     },
     {
       "title": "Photos show Cuba's \"somewhat crude\" drone arsenal",
       "source": "Axios"
+    },
+    {
+      "title": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+      "source": "FOX Weather"
     }
   ]
 }
