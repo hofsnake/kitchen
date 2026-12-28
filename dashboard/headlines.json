@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T08:18:14-06:00",
+  "fetchedAt": "2026-12-28T08:33:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US attacks Cuba with ‘precision strikes’",
-      "source": "CNN"
+      "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+      "source": "CBS News"
     },
     {
       "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
       "source": "AP News"
-    },
-    {
-      "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
-      "source": "CBS News"
     },
     {
       "title": "Trump calls Taiwan part of China in social media post",
@@ -21,6 +17,10 @@
     {
       "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
       "source": "USA Today"
+    },
+    {
+      "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+      "source": "AP News"
     }
   ]
 }
