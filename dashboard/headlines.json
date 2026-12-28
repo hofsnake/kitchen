@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-28T11:18:14-06:00",
+  "fetchedAt": "2026-12-28T11:33:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "source": "NPR"
+    },
+    {
+      "title": "Trump calls Taiwan part of China in social media post",
       "source": "Reuters"
     },
     {
       "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
       "source": "AP News"
-    },
-    {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "source": "Al Jazeera"
     },
     {
       "title": "Bomb cyclone nor’easter slams East Coast with strong wind, heavy rain and snow",
