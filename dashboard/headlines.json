@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-28T00:11:24-06:00",
+  "fetchedAt": "2026-12-28T07:33:14-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 suspect detained",
+      "title": "Cuba latest: US attacks Cuba with airstrikes on Havana shipyard",
+      "source": "CNN"
+    },
+    {
+      "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained",
       "source": "KCRA"
     },
     {
-      "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
-      "source": "PBS"
+      "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+      "source": "CBS News"
     },
     {
-      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
-      "source": "KTLA"
+      "title": "Trump calls Taiwan part of China in social media post",
+      "source": "Reuters"
     },
     {
-      "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-      "source": "AP News"
-    },
-    {
-      "title": "Gunfire at one of the biggest US malls sparks mass evacuation and major police response",
-      "source": "The Independent"
+      "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+      "source": "USA Today"
     }
   ]
 }
