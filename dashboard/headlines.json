@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T23:11:10-06:00",
+  "fetchedAt": "2026-12-27T23:26:09-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
-      "source": "FOX Weather"
+      "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
+      "source": "AP News"
+    },
+    {
+      "title": "Seven people transported to hospital after shooting at a Sikh temple in California, authorities say",
+      "source": "CNN"
     },
     {
       "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
       "source": "KTLA"
     },
     {
-      "title": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
-      "source": "CNN"
+      "title": "Nancy Guthrie’s daughter and son-in-law speak out for the first time since her abduction",
+      "source": "NBC News"
     },
     {
-      "title": "Sikh Temple shooting in San Joaquin County leaves 3 hospitalized; 1 suspect arrested",
-      "source": "KCRA"
-    },
-    {
-      "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-      "source": "AP News"
+      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+      "source": "Reuters"
     }
   ]
 }
