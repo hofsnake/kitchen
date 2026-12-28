@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T08:03:14-06:00",
+  "fetchedAt": "2026-12-28T08:18:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,8 @@
       "source": "CNN"
     },
     {
-      "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 detained",
-      "source": "KCRA"
+      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+      "source": "AP News"
     },
     {
       "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
@@ -19,8 +19,8 @@
       "source": "Reuters"
     },
     {
-      "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-      "source": "AP News"
+      "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+      "source": "USA Today"
     }
   ]
 }
