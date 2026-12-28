@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T11:48:13-06:00",
+  "fetchedAt": "2026-12-28T12:03:14-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNBC"
     },
     {
+      "title": "Shooting at Northern California Sikh temple leaves 6 hospitalized",
+      "source": "AP News"
+    },
+    {
+      "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
+      "source": "CNN"
+    },
+    {
       "title": "Trump calls Taiwan part of China in social media post",
       "source": "Reuters"
     },
     {
-      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
-      "source": "AP News"
-    },
-    {
-      "title": "Bomb cyclone nor’easter slams East Coast with strong wind, heavy rain and snow",
-      "source": "CNN"
-    },
-    {
-      "title": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
-      "source": "FOX Weather"
+      "title": "Trump says he won't sign chip export control bill, but will allow it to move forward",
+      "source": "CBS News"
     }
   ]
 }
