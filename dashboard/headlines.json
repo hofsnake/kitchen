@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T21:40:52-06:00",
+  "fetchedAt": "2026-12-27T21:41:09-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "source": "The Guardian"
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "source": "Reuters"
     },
     {
       "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
       "source": "PBS"
     },
     {
-      "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
-      "source": "KTLA"
-    },
-    {
       "title": "All but two CARICOM leaders warn against U.S. military action on Cuba",
       "source": "Miami Herald"
     },
     {
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "source": "NPR"
+      "title": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+      "source": "FOX Weather"
+    },
+    {
+      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+      "source": "Axios"
     }
   ]
 }
