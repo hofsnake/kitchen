@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T17:18:30-06:00",
+  "fetchedAt": "2026-12-28T17:33:30-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "CNN"
     },
     {
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "source": "NPR"
+    },
+    {
       "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
       "source": "Newsweek"
     },
     {
       "title": "What to know about how new US chip export curbs would impact China and the world",
       "source": "AP News"
-    },
-    {
-      "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
-      "source": "PBS"
     }
   ]
 }
