@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-27T20:10:53-06:00",
+  "fetchedAt": "2026-12-27T20:25:54-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump accuses Cuba of building missiles and drones ‘all over their country’",
-      "source": "Miami Herald"
-    },
-    {
-      "title": "Potential nor'easter could cause another holiday travel headache",
-      "source": "CBS News"
+      "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+      "source": "FOX Weather"
     },
     {
       "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
@@ -21,6 +17,10 @@
     {
       "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
       "source": "Axios"
+    },
+    {
+      "title": "Gunshots at one of the biggest US malls prompts large police response",
+      "source": "The Guardian"
     }
   ]
 }
