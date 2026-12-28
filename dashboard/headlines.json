@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-28T12:48:14-06:00",
+  "fetchedAt": "2026-12-28T12:48:30-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live Updates: Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-      "source": "CBS News"
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "source": "CNBC"
+    },
+    {
+      "title": "Powerful nor’easter threatens 60 million with floods and high winds on East Coast",
+      "source": "NBC News"
+    },
+    {
+      "title": "Shooting at Northern California Sikh temple leaves 6 hospitalized",
+      "source": "AP News"
     },
     {
       "title": "Trump calls Taiwan part of China in social media post",
       "source": "Reuters"
     },
     {
-      "title": "6 shot in targeted attack at California Sikh temple, authorities say",
-      "source": "NBC News"
-    },
-    {
       "title": "Photos show Cuba's \"somewhat crude\" drone arsenal",
       "source": "Axios"
-    },
-    {
-      "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
-      "source": "CNN"
     }
   ]
 }
