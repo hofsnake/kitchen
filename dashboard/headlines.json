@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T19:10:54-06:00",
+  "fetchedAt": "2026-12-27T19:25:54-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
-      "title": "Potential nor'easter could cause another holiday travel headache",
-      "source": "CBS News"
-    },
-    {
       "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
       "source": "KTLA"
+    },
+    {
+      "title": "Potential nor'easter could cause another holiday travel headache",
+      "source": "CBS News"
     },
     {
       "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
       "source": "Axios"
     },
     {
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "source": "The Guardian"
+      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "source": "AP News"
     }
   ]
 }

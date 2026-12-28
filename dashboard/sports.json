@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T17:10:53-06:00",
+  "fetchedAt": "2026-12-27T19:25:54-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -27,8 +27,8 @@
       "league": "NFL",
       "ok": true,
       "game": {
-        "state": "pre",
-        "statusText": "Scheduled",
+        "state": "in",
+        "statusText": "14:55 - 1st",
         "start": "2026-12-28T01:20:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -36,8 +36,8 @@
         "opponentName": "Jacksonville Jaguars",
         "opponentAbbr": "JAX",
         "usAbbr": "DAL",
-        "scoreUs": null,
-        "scoreThem": null
+        "scoreUs": "0",
+        "scoreThem": "0"
       }
     }
   ]
