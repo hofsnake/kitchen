@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T23:41:09-06:00",
+  "fetchedAt": "2026-12-27T23:56:09-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Seven people transported to hospital after shooting at a Sikh temple in California, authorities say",
-      "source": "CNN"
+      "title": "Sikh Temple shooting in San Joaquin County leaves at least 6 hospitalized; 1 suspect detained",
+      "source": "KCRA"
     },
     {
-      "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
-      "source": "AP News"
-    },
-    {
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "source": "Reuters"
+      "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+      "source": "PBS"
     },
     {
       "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
       "source": "KTLA"
     },
     {
-      "title": "Nancy Guthrie’s daughter and son-in-law speak out for the first time since her abduction",
-      "source": "NBC News"
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR"
+    },
+    {
+      "title": "Federal prosecutors issue over 80 subpoenas in Ilhan Omar probe: Report",
+      "source": "Fox News"
     }
   ]
 }
