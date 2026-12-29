@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T19:19:06-06:00",
+  "fetchedAt": "2026-12-28T19:34:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNN"
     },
     {
-      "title": "Northern California Sikh temple shooting leaves 1 dead, 5 injured",
+      "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
       "source": "CBS News"
-    },
-    {
-      "title": "Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA",
-      "source": "New York Daily News"
-    },
-    {
-      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-      "source": "NPR"
     },
     {
       "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
       "source": "Newsweek"
+    },
+    {
+      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "source": "AP News"
+    },
+    {
+      "title": "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
+      "source": "KCRA"
     }
   ]
 }
