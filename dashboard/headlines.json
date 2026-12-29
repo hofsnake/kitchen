@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T10:43:24-06:00",
+  "fetchedAt": "2026-12-29T10:58:24-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump's remarks raise concerns in Taiwan over US policy shift",
-      "source": "Reuters"
+      "title": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes",
+      "source": "CBS News"
     },
     {
       "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
       "source": "Politico"
     },
     {
-      "title": "Putin’s rare admission raises new questions over Russian missile incursion",
-      "source": "NBC News"
+      "title": "Trump's remarks raise concerns in Taiwan over US policy shift",
+      "source": "Reuters"
     },
     {
       "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
       "source": "The Guardian"
+    },
+    {
+      "title": "Several dead as powerful storm hits East Coast with rain and snow",
+      "source": "NPR"
     }
   ]
 }
