@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-29T13:28:40-06:00",
+  "fetchedAt": "2026-12-29T13:43:40-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action",
+      "source": "AP News"
+    },
     {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
       "source": "BBC"
@@ -11,16 +15,12 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+      "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
       "source": "Politico"
     },
     {
       "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
       "source": "The Guardian"
-    },
-    {
-      "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
-      "source": "NBC News"
     }
   ]
 }
