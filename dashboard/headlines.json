@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T17:13:41-06:00",
+  "fetchedAt": "2026-12-29T17:28:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "The Hill"
     },
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "source": "BBC"
-    },
-    {
       "title": "Shutdown Averted as Chicago City Council Votes to Approve 2027 Budget",
       "source": "WTTW News"
     },
     {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "source": "NPR"
+      "title": "Both pilots safe after two F-16s collide, catch fire at Tucson International Airport",
+      "source": "KVOA"
+    },
+    {
+      "title": "12 feet of snow? California braces for 'unrelenting' storms",
+      "source": "USA Today"
     }
   ]
 }
