@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T11:28:23-06:00",
+  "fetchedAt": "2026-12-29T11:43:24-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes",
-      "source": "CBS News"
-    },
-    {
-      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-      "source": "Politico"
+      "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack",
+      "source": "NPR"
     },
     {
       "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "NPR"
+      "title": "Trump’s ‘Very Popular’ Bombing Brag Blows Up in His Face",
+      "source": "The Daily Beast"
     },
     {
-      "title": "Inside the financial empire behind Cuba’s communist regime",
-      "source": "Fox News"
+      "title": "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast",
+      "source": "NBC News"
+    },
+    {
+      "title": "Putin’s rare admission raises new questions over Russian missile incursion",
+      "source": "NBC News"
     }
   ]
 }
