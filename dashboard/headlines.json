@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T19:34:05-06:00",
+  "fetchedAt": "2026-12-28T19:49:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CNN"
     },
     {
-      "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
-      "source": "CBS News"
-    },
-    {
       "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
       "source": "Newsweek"
     },
     {
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-      "source": "AP News"
-    },
-    {
       "title": "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
       "source": "KCRA"
+    },
+    {
+      "title": "Rare multiday blizzard warning issued for Tahoe",
+      "source": "San Francisco Chronicle"
+    },
+    {
+      "title": "Family of woman shot, killed by police during Christmas trip say they have ‘virtually no information about what happened’",
+      "source": "KTLA"
     }
   ]
 }
