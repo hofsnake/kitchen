@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T18:04:05-06:00",
+  "fetchedAt": "2026-12-28T18:19:07-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "Northern California Sikh temple shooting leaves 1 dead, 5 injured",
-      "source": "CBS News"
-    },
-    {
       "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
       "source": "NPR"
     },
     {
-      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
-      "source": "CNN"
+      "title": "Northern California Sikh temple shooting leaves 1 dead, 5 injured",
+      "source": "CBS News"
     },
     {
-      "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
-      "source": "AP News"
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
+      "source": "CNN"
     }
   ]
 }
