@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T00:04:32-06:00",
+  "fetchedAt": "2026-12-29T07:58:24-06:00",
   "source": "Google News",
   "items": [
     {
+      "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack",
+      "source": "NPR"
+    },
+    {
+      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+      "source": "Politico"
+    },
+    {
       "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "AP News"
+      "source": "NPR"
     },
     {
-      "title": "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
-      "source": "KCRA"
+      "title": "Vatican publishes photos of new papal puppy Max",
+      "source": "The Guardian"
     },
     {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "source": "BBC"
-    },
-    {
-      "title": "State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer",
-      "source": "Oregon Public Broadcasting - OPB"
-    },
-    {
-      "title": "Rare multiday blizzard warning issued for Tahoe",
-      "source": "San Francisco Chronicle"
+      "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
+      "source": "CNN"
     }
   ]
 }
