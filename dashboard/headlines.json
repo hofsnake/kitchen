@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-29T15:28:40-06:00",
+  "fetchedAt": "2026-12-29T15:43:40-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action",
-      "source": "AP News"
+      "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+      "source": "The Guardian"
     },
     {
       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
       "source": "BBC"
-    },
-    {
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "source": "Al Jazeera"
     },
     {
       "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
@@ -21,6 +17,10 @@
     {
       "title": "Town-by-town reports: Highest rain totals recorded in Mass. during nor’easter",
       "source": "Boston 25 News"
+    },
+    {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "source": "NPR"
     }
   ]
 }
