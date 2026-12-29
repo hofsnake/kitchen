@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T19:04:05-06:00",
+  "fetchedAt": "2026-12-28T19:19:06-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "New York Daily News"
     },
     {
-      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
-      "source": "Newsweek"
-    },
-    {
       "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
       "source": "NPR"
+    },
+    {
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "source": "Newsweek"
     }
   ]
 }
