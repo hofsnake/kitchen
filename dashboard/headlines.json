@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T16:43:40-06:00",
+  "fetchedAt": "2026-12-29T16:58:40-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "BBC"
     },
     {
-      "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "source": "Yahoo Finance"
-    },
-    {
       "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
       "source": "The Guardian"
+    },
+    {
+      "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+      "source": "PBS"
     }
   ]
 }
