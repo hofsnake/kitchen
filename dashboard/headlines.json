@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T11:13:23-06:00",
+  "fetchedAt": "2026-12-29T11:28:23-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CBS News"
     },
     {
-      "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "source": "Yahoo Finance"
-    },
-    {
       "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
       "source": "Politico"
     },
     {
-      "title": "Trump’s ‘Very Popular’ Bombing Brag Blows Up in His Face",
-      "source": "The Daily Beast"
+      "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+      "source": "Yahoo Finance"
     },
     {
       "title": "Several dead as powerful storm hits East Coast with rain and snow",
       "source": "NPR"
+    },
+    {
+      "title": "Inside the financial empire behind Cuba’s communist regime",
+      "source": "Fox News"
     }
   ]
 }
