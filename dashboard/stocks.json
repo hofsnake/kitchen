@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-28T19:49:05-06:00",
+  "fetchedAt": "2026-12-28T20:04:05-06:00",
   "asOf": "2026-12-27T18:00:00-06:00",
   "source": "CNBC",
-  "market": "open",
+  "market": "pre",
   "quotes": [
     {
       "symbol": "SPCX",
