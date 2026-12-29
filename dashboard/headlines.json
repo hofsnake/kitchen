@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T09:28:24-06:00",
+  "fetchedAt": "2026-12-29T09:43:23-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Reuters"
     },
     {
-      "title": "Bomb cyclone slams East Coast, leaving at least 3 dead and 500,000 without power",
-      "source": "Yahoo"
-    },
-    {
       "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
       "source": "Politico"
     },
     {
       "title": "California storm forecast: Here’s when the most dangerous hazards will hit, day by day",
       "source": "San Francisco Chronicle"
+    },
+    {
+      "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+      "source": "NBC News"
     }
   ]
 }
