@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T18:34:06-06:00",
+  "fetchedAt": "2026-12-28T18:49:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "CBS News"
     },
     {
-      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-      "source": "NPR"
-    },
-    {
       "title": "Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA",
       "source": "New York Daily News"
+    },
+    {
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "source": "Newsweek"
     }
   ]
 }
