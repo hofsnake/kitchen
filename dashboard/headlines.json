@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T13:13:24-06:00",
+  "fetchedAt": "2026-12-29T13:28:40-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes",
-      "source": "CBS News"
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "source": "BBC"
     },
     {
       "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
       "source": "Al Jazeera"
     },
     {
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump’s ‘Very Popular’ Bombing Brag Blows Up in His Face",
-      "source": "The Daily Beast"
+      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+      "source": "Politico"
     },
     {
       "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
       "source": "The Guardian"
+    },
+    {
+      "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+      "source": "NBC News"
     }
   ]
 }
