@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T20:49:06-06:00",
+  "fetchedAt": "2026-12-28T21:04:06-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Several dead as powerful storm hits East Coast with rain and snow",
       "source": "AP News"
+    },
+    {
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "source": "Newsweek"
     },
     {
       "title": "1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say",
@@ -17,10 +21,6 @@
     {
       "title": "Rare multiday blizzard warning issued for Tahoe",
       "source": "San Francisco Chronicle"
-    },
-    {
-      "title": "Family of woman shot, killed by police during Christmas trip say they have ‘virtually no information about what happened’",
-      "source": "KTLA"
     }
   ]
 }
