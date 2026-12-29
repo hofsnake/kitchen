@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-28T20:19:05-06:00",
+  "fetchedAt": "2026-12-28T20:34:06-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
-      "source": "CNN"
-    },
-    {
-      "title": "1 killed, 5 others injured in ‘isolated’ attack at California Sikh temple, authorities say",
-      "source": "NBC News"
-    },
-    {
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "title": "Powerful US storms bring heavy rain and snow to the East and West coasts",
       "source": "AP News"
     },
     {
-      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
-      "source": "Newsweek"
+      "title": "1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say",
+      "source": "NBC News"
+    },
+    {
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "source": "NPR"
     },
     {
       "title": "Rare multiday blizzard warning issued for Tahoe",
       "source": "San Francisco Chronicle"
+    },
+    {
+      "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
+      "source": "Newsweek"
     }
   ]
 }
