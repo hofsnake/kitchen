@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T08:43:24-06:00",
+  "fetchedAt": "2026-12-29T08:58:24-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NPR"
     },
     {
+      "title": "Kaitlan Collins Reveals Intelligence Insiders’ BS Verdict on Trump",
+      "source": "The Daily Beast"
+    },
+    {
       "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
       "source": "Politico"
     },
     {
-      "title": "Nor'easter dumps over a foot of snow, and that's just the beginning",
-      "source": "USA Today"
+      "title": "Bomb cyclone slams East Coast, leaving at least 3 dead and 500,000 without power",
+      "source": "Yahoo"
     },
     {
       "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
       "source": "CNN"
-    },
-    {
-      "title": "Trump's remarks raise concerns in Taiwan over US policy shift",
-      "source": "Reuters"
     }
   ]
 }
