@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T14:33:29-06:00",
+  "fetchedAt": "2026-12-30T14:48:26-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
-      "source": "The Daily Beast"
-    },
-    {
-      "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
-      "source": "WBUR"
-    },
-    {
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "source": "CNBC"
+      "title": "First Thing: UN security council members denounce US attack on Cuba",
+      "source": "The Guardian"
     },
     {
       "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
       "source": "CNN"
+    },
+    {
+      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
+      "source": "WBUR"
     }
   ]
 }
