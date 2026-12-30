@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T17:13:41-06:00",
+  "fetchedAt": "2026-12-29T19:13:53-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "pre",
-        "statusText": "Scheduled",
+        "state": "in",
+        "statusText": "11:11 - 1st",
         "start": "2026-12-30T01:00:00Z",
         "timeTbd": false,
         "homeAway": "home",
@@ -17,8 +17,8 @@
         "opponentName": "Miami Heat",
         "opponentAbbr": "MIA",
         "usAbbr": "DAL",
-        "scoreUs": null,
-        "scoreThem": null
+        "scoreUs": "0",
+        "scoreThem": "0"
       }
     },
     {
