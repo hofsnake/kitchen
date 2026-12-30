@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-30T14:03:25-06:00",
+  "fetchedAt": "2026-12-30T14:18:26-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-      "source": "NBC News"
-    },
-    {
       "title": "Five moments that defined the U.S.-Cuba relationship",
       "source": "NPR"
+    },
+    {
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+      "source": "NBC News"
     },
     {
       "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
@@ -19,8 +19,8 @@
       "source": "USA Today"
     },
     {
-      "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
-      "source": "CNN"
+      "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
+      "source": "WBUR"
     }
   ]
 }
