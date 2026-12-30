@@ -1,18 +1,10 @@
 {
-  "fetchedAt": "2026-12-29T19:28:53-06:00",
+  "fetchedAt": "2026-12-29T19:43:53-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: Trump defends Cuba attack before Latin American group",
-      "source": "AP News"
-    },
-    {
       "title": "House to vote next week on Cuba war powers resolution limiting Trump",
       "source": "The Hill"
-    },
-    {
-      "title": "'Mind numbing' snow in forecast. Here's where 12 feet could fall",
-      "source": "USA Today"
     },
     {
       "title": "City Council passes budget on last day before government shutdown",
@@ -21,6 +13,14 @@
     {
       "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
       "source": "Boston 25 News"
+    },
+    {
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+      "source": "AP News"
+    },
+    {
+      "title": "Oregon fatal police shooting update says Katie Timmerman wasn't armed",
+      "source": "USA Today"
     }
   ]
 }
