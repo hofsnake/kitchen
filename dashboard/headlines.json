@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-29T18:28:40-06:00",
+  "fetchedAt": "2026-12-29T18:43:53-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action",
-      "source": "AP News"
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+      "source": "Axios"
     },
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "source": "BBC"
+      "title": "'Mind numbing' snow in forecast. Here's where 12 feet could fall",
+      "source": "USA Today"
     },
     {
       "title": "House to vote next week on Cuba war powers resolution limiting Trump",
@@ -19,8 +19,8 @@
       "source": "WTTW News"
     },
     {
-      "title": "Town-by-town reports: Highest rain totals recorded in Mass. during nor’easter",
-      "source": "Boston 25 News"
+      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "source": "Al Jazeera"
     }
   ]
 }
