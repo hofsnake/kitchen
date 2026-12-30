@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T14:48:26-06:00",
+  "fetchedAt": "2026-12-30T15:18:25-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-      "source": "NBC News"
-    },
     {
       "title": "First Thing: UN security council members denounce US attack on Cuba",
       "source": "The Guardian"
@@ -21,6 +17,10 @@
     {
       "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
       "source": "WBUR"
+    },
+    {
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "source": "CNBC"
     }
   ]
 }
