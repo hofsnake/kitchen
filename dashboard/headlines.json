@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:03:41-06:00",
+  "fetchedAt": "2026-12-30T17:18:41-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "CNN"
     },
     {
-      "title": "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport",
-      "source": "NBC News"
-    },
-    {
       "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
       "source": "NewsNation"
     },
     {
-      "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
-      "source": "CNN"
+      "title": "Judge says jury won’t be sequestered in Lindsay Clancy’s re-trial",
+      "source": "WBUR"
+    },
+    {
+      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+      "source": "AP News"
     }
   ]
 }
