@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2026-12-30T15:18:25-06:00",
+  "fetchedAt": "2026-12-30T15:33:25-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "First Thing: UN security council members denounce US attack on Cuba",
-      "source": "The Guardian"
-    },
     {
       "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
       "source": "CNN"
     },
     {
-      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-      "source": "The Guardian"
+      "title": "Trump formally informs Congress of Cuba strikes",
+      "source": "The Hill"
     },
     {
       "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
@@ -21,6 +17,10 @@
     {
       "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
       "source": "CNBC"
+    },
+    {
+      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
+      "source": "CBS News"
     }
   ]
 }
