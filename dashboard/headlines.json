@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:33:41-06:00",
+  "fetchedAt": "2026-12-30T17:48:41-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "The Guardian"
     },
     {
-      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
-      "source": "CNN"
-    },
-    {
       "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
       "source": "NewsNation"
     },
     {
-      "title": "Judge says jury won’t be sequestered in Lindsay Clancy’s re-trial",
-      "source": "WBUR"
+      "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
+      "source": "CNN"
     },
     {
-      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
-      "source": "AP News"
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
+      "source": "CBS News"
     }
   ]
 }
