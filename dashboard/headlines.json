@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T07:18:08-06:00",
+  "fetchedAt": "2026-12-30T07:33:08-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
+      "title": "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
+      "source": "CNN"
+    },
+    {
       "title": "Trump defends Cuba attack before Latin American group",
       "source": "AP News"
     },
     {
-      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-      "source": "Reuters"
-    },
-    {
-      "title": "City Council passes budget on last day before government shutdown",
-      "source": "Chicago Sun-Times"
+      "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
+      "source": "NewsNation"
     }
   ]
 }
