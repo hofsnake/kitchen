@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T21:43:53-06:00",
+  "fetchedAt": "2026-12-29T21:58:53-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "Chicago Sun-Times"
     },
     {
-      "title": "Putin’s rare admission raises new questions over Russian missile incursion",
+      "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+      "source": "CBS News"
+    },
+    {
+      "title": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
       "source": "NBC News"
     },
     {
-      "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him",
+      "title": "US and Cuban diplomats spar at United Nations over airstrikes",
       "source": "AP News"
-    },
-    {
-      "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
-      "source": "CBS News"
     }
   ]
 }
