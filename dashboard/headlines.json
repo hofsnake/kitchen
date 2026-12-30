@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T18:43:53-06:00",
+  "fetchedAt": "2026-12-29T18:58:53-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Hill"
     },
     {
-      "title": "Shutdown Averted as Chicago City Council Votes to Approve 2027 Budget",
-      "source": "WTTW News"
-    },
-    {
       "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Shutdown Averted as Chicago City Council Votes to Approve 2027 Budget",
+      "source": "WTTW News"
     }
   ]
 }
