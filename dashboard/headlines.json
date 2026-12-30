@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T21:58:53-06:00",
+  "fetchedAt": "2026-12-29T22:13:53-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: Trump defends Cuba attack before Latin American group",
-      "source": "AP News"
+      "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
+      "source": "Reuters"
     },
     {
       "title": "City Council passes budget on last day before government shutdown",
       "source": "Chicago Sun-Times"
     },
     {
+      "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting",
+      "source": "ABC7 Los Angeles"
+    },
+    {
+      "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "source": "AP News"
+    },
+    {
       "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
       "source": "CBS News"
-    },
-    {
-      "title": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
-      "source": "NBC News"
-    },
-    {
-      "title": "US and Cuban diplomats spar at United Nations over airstrikes",
-      "source": "AP News"
     }
   ]
 }
