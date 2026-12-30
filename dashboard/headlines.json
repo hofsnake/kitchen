@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T14:18:26-06:00",
+  "fetchedAt": "2026-12-30T14:33:29-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Five moments that defined the U.S.-Cuba relationship",
-      "source": "NPR"
-    },
     {
       "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "source": "NBC News"
@@ -15,12 +11,16 @@
       "source": "The Daily Beast"
     },
     {
-      "title": "From Venezuela to Cuba, Trump promised change. Now, people wait",
-      "source": "USA Today"
-    },
-    {
       "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
       "source": "WBUR"
+    },
+    {
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "source": "CNBC"
+    },
+    {
+      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+      "source": "CNN"
     }
   ]
 }
