@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T11:18:08-06:00",
+  "fetchedAt": "2026-12-30T11:33:08-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "First Thing: UN security council members denounce US attack on Cuba",
-      "source": "The Guardian"
+      "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+      "source": "CBS News"
     },
     {
       "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "source": "NBC News"
     },
     {
-      "title": "From Venezuela to Cuba, Trump promised change. Now, people wait",
-      "source": "USA Today"
-    },
-    {
-      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-      "source": "Reuters"
+      "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
+      "source": "WBUR"
     },
     {
       "title": "Trump has few paths to victory in Cuba",
       "source": "Politico"
+    },
+    {
+      "title": "What comes next for Cuba, a judge says Trump may violate the Constitution with Truth Social deals",
+      "source": "AP News"
     }
   ]
 }
