@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-30T09:48:07-06:00",
+  "fetchedAt": "2026-12-30T10:03:08-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US strikes",
-      "source": "Politico"
+      "title": "First Thing: UN security council members denounce US attack on Cuba",
+      "source": "The Guardian"
     },
     {
       "title": "Bomb cyclone could hit California on New Year’s Day. Here’s what we know",
@@ -15,12 +15,12 @@
       "source": "Paul Krugman | Substack"
     },
     {
-      "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
-      "source": "NewsNation"
+      "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
+      "source": "Reuters"
     },
     {
-      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-      "source": "Reuters"
+      "title": "Trump has few paths to victory in Cuba",
+      "source": "Politico"
     }
   ]
 }
