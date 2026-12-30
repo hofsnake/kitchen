@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T16:48:26-06:00",
+  "fetchedAt": "2026-12-30T16:48:41-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "CNN"
     },
     {
-      "title": "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport",
-      "source": "NBC News"
-    },
-    {
       "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
       "source": "WBUR"
     },
     {
       "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
       "source": "AP News"
+    },
+    {
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "source": "The Guardian"
     }
   ]
 }
