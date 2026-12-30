@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T08:33:08-06:00",
+  "fetchedAt": "2026-12-30T08:48:07-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US strikes",
-      "source": "Politico"
+      "title": "US-Cuba strikes live: Havana threatens direct attack after Trump refuses to apologize",
+      "source": "The Independent"
     },
     {
-      "title": "Bomb cyclone could hit California on New Year’s Day. Here’s what we know",
-      "source": "San Francisco Chronicle"
+      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+      "source": "NPR"
+    },
+    {
+      "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
+      "source": "NewsNation"
     },
     {
       "title": "Life-threatening flooding likely Thursday - Friday",
       "source": "ABC7 Los Angeles"
     },
     {
-      "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
-      "source": "Fox News"
-    },
-    {
-      "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
-      "source": "NewsNation"
+      "title": "Trump holds Shield of the Americas meeting: What to know",
+      "source": "The Hill"
     }
   ]
 }
