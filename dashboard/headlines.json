@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:18:08-06:00",
+  "fetchedAt": "2026-12-30T06:33:08-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "AP News"
     },
     {
+      "title": "Trump defends Cuba attack before Latin American group",
+      "source": "AP News"
+    },
+    {
       "title": "City Council passes budget on last day before government shutdown",
       "source": "Chicago Sun-Times"
     },
     {
-      "title": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
-      "source": "Fox News"
-    },
-    {
-      "title": "Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear",
-      "source": "KATU"
+      "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
+      "source": "NewsNation"
     }
   ]
 }
