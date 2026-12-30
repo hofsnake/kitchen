@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-30T06:48:08-06:00",
+  "fetchedAt": "2026-12-30T07:03:08-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-      "source": "CBS News"
+      "title": "US-Cuba strikes latest: Trump says Washington ‘will never apologise’ as Rubio holds ‘good talks’ with Havana",
+      "source": "The Independent"
     },
     {
       "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
@@ -15,12 +15,12 @@
       "source": "AP News"
     },
     {
-      "title": "City Council passes budget on last day before government shutdown",
-      "source": "Chicago Sun-Times"
-    },
-    {
       "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
       "source": "Reuters"
+    },
+    {
+      "title": "City Council passes budget on last day before government shutdown",
+      "source": "Chicago Sun-Times"
     }
   ]
 }
