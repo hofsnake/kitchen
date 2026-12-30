@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T13:48:25-06:00",
+  "fetchedAt": "2026-12-30T14:03:25-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Five moments that defined the U.S.-Cuba relationship",
-      "source": "NPR"
-    },
     {
       "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "source": "NBC News"
     },
     {
-      "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
-      "source": "CNN"
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "source": "NPR"
     },
     {
       "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
       "source": "The Daily Beast"
     },
     {
-      "title": "Snap joins Meta in striking historic social media settlement over child safety",
-      "source": "Axios"
+      "title": "From Venezuela to Cuba, Trump promised change. Now, people wait",
+      "source": "USA Today"
+    },
+    {
+      "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
+      "source": "CNN"
     }
   ]
 }
