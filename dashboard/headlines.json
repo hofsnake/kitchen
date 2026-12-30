@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T16:18:25-06:00",
+  "fetchedAt": "2026-12-30T16:33:25-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "The Guardian"
     },
     {
-      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
-      "source": "AP News"
-    },
-    {
       "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
       "source": "CNN"
     },
     {
-      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
-      "source": "CBS News"
+      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+      "source": "AP News"
+    },
+    {
+      "title": "Suspicious Polymarket bets hit big just before the US strike on Cuba",
+      "source": "AP News"
     }
   ]
 }
