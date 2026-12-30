@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-29T19:43:53-06:00",
+  "fetchedAt": "2026-12-29T19:58:52-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+      "source": "Axios"
+    },
     {
       "title": "House to vote next week on Cuba war powers resolution limiting Trump",
       "source": "The Hill"
@@ -15,12 +19,8 @@
       "source": "Boston 25 News"
     },
     {
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-      "source": "AP News"
-    },
-    {
-      "title": "Oregon fatal police shooting update says Katie Timmerman wasn't armed",
-      "source": "USA Today"
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "source": "The Guardian"
     }
   ]
 }
