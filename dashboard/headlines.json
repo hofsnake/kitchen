@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T13:18:26-06:00",
+  "fetchedAt": "2026-12-30T13:33:25-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Five moments that defined the U.S.-Cuba relationship",
-      "source": "NPR"
+      "title": "Trump’s Own Officials Admit Enemy’s Weapons Program Is Booming",
+      "source": "The Daily Beast"
+    },
+    {
+      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+      "source": "Reuters"
     },
     {
       "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
       "source": "WBUR"
     },
     {
-      "title": "Trump and Putin discuss final steps of fragile holiday truce",
-      "source": "Axios"
-    },
-    {
-      "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-      "source": "PBS"
+      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+      "source": "CNN"
     }
   ]
 }
