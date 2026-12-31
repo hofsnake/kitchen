@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-30T18:18:41-06:00",
+  "fetchedAt": "2026-12-30T18:33:41-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Trump formally informs Congress of Cuba strikes",
       "source": "The Hill"
+    },
+    {
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+      "source": "NBC News"
     },
     {
       "title": "Woman shot by Oregon police reportedly asked if officer had a gun",
@@ -17,10 +21,6 @@
     {
       "title": "Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury",
       "source": "CNN"
-    },
-    {
-      "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
-      "source": "The Guardian"
     }
   ]
 }
