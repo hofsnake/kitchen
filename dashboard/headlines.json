@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T23:48:57-06:00",
+  "fetchedAt": "2026-12-31T06:51:03-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump sends formal war powers notification on Cuba to Congress",
+      "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+      "source": "Axios"
+    },
+    {
+      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
       "source": "NBC News"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "source": "Reuters"
+    },
+    {
+      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+      "source": "AP News"
     },
     {
       "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
       "source": "NPR"
-    },
-    {
-      "title": "What makes this week's storms in California so powerful and dangerous",
-      "source": "PBS"
-    },
-    {
-      "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-      "source": "PBS"
-    },
-    {
-      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-      "source": "The Guardian"
     }
   ]
 }
