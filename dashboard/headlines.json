@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T14:21:19-06:00",
+  "fetchedAt": "2026-12-31T14:36:19-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Reuters"
     },
     {
-      "title": "Trump’s wars could reshape US power for years",
-      "source": "Politico"
+      "title": "Louisiana man found dead in canal after alligator attack caught on security camera video",
+      "source": "CBS News"
     },
     {
-      "title": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
-      "source": "The Hill"
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+      "source": "AP News"
     }
   ]
 }
