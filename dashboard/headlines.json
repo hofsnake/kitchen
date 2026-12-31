@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T11:36:04-06:00",
+  "fetchedAt": "2026-12-31T11:51:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "source": "Reuters"
-    },
-    {
       "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
       "source": "NBC News"
-    },
-    {
-      "title": "US-Cuba strikes latest: Trump warns army ready to defend Guantanamo Bay if Havana attacks",
-      "source": "The Independent"
     },
     {
       "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing",
       "source": "CBS News"
     },
     {
-      "title": "Trump locks in 15-year ban on Chinese cars",
-      "source": "Axios"
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "source": "Reuters"
+    },
+    {
+      "title": "First nations welcome in 2027 as world celebrates a new year",
+      "source": "WESH"
+    },
+    {
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC"
     }
   ]
 }
