@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2026-12-31T12:51:19-06:00",
+  "fetchedAt": "2026-12-31T13:06:19-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
       "source": "NBC News"
-    },
-    {
-      "title": "First nations welcome in 2027 as world celebrates a new year",
-      "source": "WESH"
     },
     {
       "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
@@ -17,6 +13,10 @@
     {
       "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing",
       "source": "CBS News"
+    },
+    {
+      "title": "First nations welcome in 2027 as world celebrates a new year",
+      "source": "WESH"
     },
     {
       "title": "Louisiana man found dead in canal after alligator attack caught on security camera video",
