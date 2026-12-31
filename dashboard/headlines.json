@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T21:33:41-06:00",
+  "fetchedAt": "2026-12-30T21:48:41-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "source": "NPR"
-    },
-    {
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
       "source": "The Guardian"
+    },
+    {
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "source": "NPR"
     },
     {
       "title": "‘Questions that deserve answers’: New York lawmaker presses NYPD to revisit deaths of four men found outside Brooklyn clubs",
       "source": "NBC News"
     },
     {
-      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
       "source": "The Guardian"
     },
     {
-      "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-      "source": "PBS"
+      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+      "source": "AP News"
     }
   ]
 }
