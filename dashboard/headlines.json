@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T16:21:19-06:00",
+  "fetchedAt": "2026-12-31T16:36:20-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+      "source": "NBC News"
+    },
     {
       "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
       "source": "Reuters"
     },
     {
-      "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
-      "source": "NBC News"
+      "title": "Hundreds turn out to testify against Trump’s Washington DC park renovation",
+      "source": "The Guardian"
     },
     {
       "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
       "source": "PBS"
     },
     {
-      "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-      "source": "AP News"
-    },
-    {
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "source": "Reuters"
+      "title": "Trump names Lee Zeldin as new UN ambassador",
+      "source": "Axios"
     }
   ]
 }
