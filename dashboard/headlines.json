@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T20:48:41-06:00",
+  "fetchedAt": "2026-12-30T21:03:42-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "The Guardian"
     },
     {
-      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "source": "NPR"
-    },
-    {
       "title": "Trump convenes Iran meeting as he considers fresh strikes",
       "source": "Axios"
+    },
+    {
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "source": "NPR"
     },
     {
       "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "source": "NBC News"
     },
     {
-      "title": "Witness describes aftermath of deadly Burns police shooting of unarmed woman",
-      "source": "KPTV"
+      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+      "source": "CNN"
     }
   ]
 }
