@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T15:36:20-06:00",
+  "fetchedAt": "2026-12-31T15:51:19-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+      "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
       "source": "NBC News"
     },
     {
-      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+      "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
       "source": "PBS"
+    },
+    {
+      "title": "Fireworks light up Sydney and Auckland as the world welcomes 2027 with heightened security",
+      "source": "AP News"
     },
     {
       "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
       "source": "Reuters"
-    },
-    {
-      "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
-      "source": "CBS News"
     }
   ]
 }
