@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:33:56-06:00",
+  "fetchedAt": "2026-12-30T23:48:57-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "NBC News"
     },
     {
-      "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-      "source": "Axios"
-    },
-    {
       "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
       "source": "NPR"
     },
     {
-      "title": "New Year’s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding & Maybe Tornadoes",
-      "source": "Deadline"
+      "title": "What makes this week's storms in California so powerful and dangerous",
+      "source": "PBS"
     },
     {
       "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
       "source": "PBS"
+    },
+    {
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "source": "The Guardian"
     }
   ]
 }
