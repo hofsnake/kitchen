@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T22:03:41-06:00",
+  "fetchedAt": "2026-12-30T22:03:56-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NPR"
     },
     {
+      "title": "Judge lets Trump administration move forward with New Year's Eve vote on controversial golf course project",
+      "source": "CBS News"
+    },
+    {
       "title": "‘Questions that deserve answers’: New York lawmaker presses NYPD to revisit deaths of four men found outside Brooklyn clubs",
       "source": "NBC News"
     },
     {
       "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
       "source": "The Guardian"
-    },
-    {
-      "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-      "source": "PBS"
     }
   ]
 }
