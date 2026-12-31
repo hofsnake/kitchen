@@ -1,9 +1,13 @@
 {
-  "fetchedAt": "2026-12-30T17:48:41-06:00",
+  "fetchedAt": "2026-12-30T18:03:41-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "title": "Trump formally informs Congress of Cuba strikes",
+      "source": "The Hill"
+    },
+    {
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
       "source": "The Guardian"
     },
     {
@@ -15,12 +19,8 @@
       "source": "CNN"
     },
     {
-      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
-      "source": "CBS News"
+      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+      "source": "AP News"
     }
   ]
 }
