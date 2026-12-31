@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T19:18:41-06:00",
+  "fetchedAt": "2026-12-30T19:33:41-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump formally informs Congress of Cuba strikes",
-      "source": "The Hill"
+      "title": "Rose Parade postponed, but game remains on as scheduled",
+      "source": "ESPN"
+    },
+    {
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+      "source": "NBC News"
     },
     {
       "title": "Trump convenes Iran meeting as he considers fresh strikes",
       "source": "Axios"
     },
     {
-      "title": "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport",
-      "source": "NBC News"
-    },
-    {
       "title": "Witness describes aftermath of deadly Burns police shooting of unarmed woman",
       "source": "KPTV"
-    },
-    {
-      "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
-      "source": "The Guardian"
     }
   ]
 }
