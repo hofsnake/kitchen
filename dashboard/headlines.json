@@ -1,11 +1,7 @@
 {
-  "fetchedAt": "2026-12-31T17:06:18-06:00",
+  "fetchedAt": "2026-12-31T17:21:19-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
-      "source": "AP News"
-    },
     {
       "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
       "source": "Reuters"
@@ -17,6 +13,10 @@
     {
       "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
       "source": "NBC News"
+    },
+    {
+      "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+      "source": "AP News"
     },
     {
       "title": "Trump's Cuba strikes open new chapter with no clear endgame",
