@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T08:51:04-06:00",
+  "fetchedAt": "2026-12-31T09:06:04-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+      "source": "Axios"
+    },
     {
       "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
       "source": "Reuters"
@@ -9,10 +13,6 @@
     {
       "title": "What makes this week's storms in California so powerful and dangerous",
       "source": "PBS"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "source": "CNBC"
     },
     {
       "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
