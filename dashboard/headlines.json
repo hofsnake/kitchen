@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T09:51:04-06:00",
+  "fetchedAt": "2026-12-31T10:06:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-      "source": "The Guardian"
+      "title": "Trump reportedly considering new attacks on Iran, US media say",
+      "source": "Euronews.com"
+    },
+    {
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "source": "Reuters"
+    },
+    {
+      "title": "What makes this week's storms in California so powerful and dangerous",
+      "source": "PBS"
     },
     {
       "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing",
       "source": "CBS News"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "source": "Reuters"
-    },
-    {
-      "title": "Drivers urged to stay off roads during storm, but here are some spots to watch out for",
-      "source": "ABC7 Los Angeles"
-    },
-    {
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "source": "Reuters"
+      "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+      "source": "Fox News"
     }
   ]
 }
