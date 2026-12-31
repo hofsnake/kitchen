@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2026-12-30T22:03:56-06:00",
+  "fetchedAt": "2026-12-30T22:18:56-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
       "source": "The Guardian"
+    },
+    {
+      "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+      "source": "Axios"
     },
     {
       "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
@@ -15,12 +19,8 @@
       "source": "CBS News"
     },
     {
-      "title": "‘Questions that deserve answers’: New York lawmaker presses NYPD to revisit deaths of four men found outside Brooklyn clubs",
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
       "source": "NBC News"
-    },
-    {
-      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-      "source": "The Guardian"
     }
   ]
 }
