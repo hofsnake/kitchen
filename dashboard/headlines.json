@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T21:51:35-06:00",
+  "fetchedAt": "2026-12-31T22:06:36-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing",
-      "source": "CBS News"
-    },
-    {
       "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
       "source": "NBC News"
-    },
-    {
-      "title": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
-      "source": "ABC7 Los Angeles"
     },
     {
       "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
       "source": "PBS"
     },
     {
-      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-      "source": "Reuters"
+      "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
+      "source": "BBC"
+    },
+    {
+      "title": "Roberts seeks ‘respect’ for courts from Trump, Congress in annual message",
+      "source": "Politico"
+    },
+    {
+      "title": "Trump names Lee Zeldin as new UN ambassador",
+      "source": "Axios"
     }
   ]
 }
