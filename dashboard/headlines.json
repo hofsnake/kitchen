@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T17:23:00-06:00",
+  "fetchedAt": "2027-01-01T17:38:01-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "source": "Axios"
+    },
     {
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
       "source": "Reuters"
     },
     {
-      "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
-      "source": "The Independent"
+      "title": "New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains",
+      "source": "AP News"
     },
     {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "source": "AP News"
+      "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+      "source": "WRAL"
     },
     {
       "title": "Truck explosion in New York City injures eight people",
       "source": "BBC"
-    },
-    {
-      "title": "\"Making a Murderer\" subject Brendan Dassey gets life prison sentence commuted by Wisconsin governor",
-      "source": "CBS News"
     }
   ]
 }
