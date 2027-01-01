@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T20:51:36-06:00",
+  "fetchedAt": "2026-12-31T21:06:35-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "CBS News"
     },
     {
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "source": "NPR"
+    },
+    {
       "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
       "source": "NBC News"
     },
     {
+      "title": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
+      "source": "ABC7 Los Angeles"
+    },
+    {
       "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
       "source": "PBS"
-    },
-    {
-      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-      "source": "Reuters"
-    },
-    {
-      "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-      "source": "AP News"
     }
   ]
 }
