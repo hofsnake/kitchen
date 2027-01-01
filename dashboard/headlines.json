@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T13:07:59-06:00",
+  "fetchedAt": "2027-01-01T13:23:00-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "source": "Axios"
+    },
     {
       "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
       "source": "Al Jazeera"
@@ -11,16 +15,12 @@
       "source": "NBC Los Angeles"
     },
     {
-      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-      "source": "Axios"
+      "title": "East Village box truck explosion injures 7 on East 10th Street",
+      "source": "ABC7 New York"
     },
     {
       "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
       "source": "The Independent"
-    },
-    {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "source": "NPR"
     }
   ]
 }
