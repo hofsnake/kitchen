@@ -1,10 +1,14 @@
 {
-  "fetchedAt": "2027-01-01T10:37:48-06:00",
+  "fetchedAt": "2027-01-01T10:52:47-06:00",
   "source": "Google News",
   "items": [
     {
       "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Trump-aligned panel approves his D.C. golf course renovation plan at unusual New Year’s Eve meeting",
+      "source": "NBC News"
     },
     {
       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
@@ -17,10 +21,6 @@
     {
       "title": "The first day of the Democratic Congress will go like this",
       "source": "Politico"
-    },
-    {
-      "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
-      "source": "CBS News"
     }
   ]
 }
