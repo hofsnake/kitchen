@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T14:23:01-06:00",
+  "fetchedAt": "2027-01-01T14:53:01-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Rose Bowl moved to 4 p.m. ET Saturday because of torrential rain in Southern California",
-      "source": "Yahoo Sports"
-    },
-    {
       "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
       "source": "PBS"
-    },
-    {
-      "title": "Live updates: Evacuations underway in Santa Clarita neighborhood due to flooding",
-      "source": "NBC Los Angeles"
     },
     {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
       "source": "ABC7 New York"
     },
     {
+      "title": "How a Trump appointee is trying to keep power over DC projects",
+      "source": "The Hill"
+    },
+    {
       "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
       "source": "NPR"
+    },
+    {
+      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "source": "Al Jazeera"
     }
   ]
 }
