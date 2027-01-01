@@ -1,14 +1,10 @@
 {
-  "fetchedAt": "2027-01-01T15:53:01-06:00",
+  "fetchedAt": "2027-01-01T16:08:00-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "source": "AP News"
-    },
-    {
-      "title": "Live updates: Evacuations underway in Santa Clarita neighborhood due to flooding",
-      "source": "NBC Los Angeles"
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "source": "Reuters"
     },
     {
       "title": "Eight injured after truck explodes in New York City, fire official says",
@@ -19,8 +15,12 @@
       "source": "The Independent"
     },
     {
-      "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-      "source": "AP News"
+      "title": "Live updates: Parts of LA remain under flash flood threat",
+      "source": "NBC Los Angeles"
+    },
+    {
+      "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+      "source": "WRAL"
     }
   ]
 }
