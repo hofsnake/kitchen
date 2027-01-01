@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T16:23:00-06:00",
+  "fetchedAt": "2027-01-01T16:38:00-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "East Village box truck explosion injures 8 on East 10th Street",
-      "source": "ABC7 New York"
-    },
-    {
       "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
       "source": "The Independent"
     },
     {
-      "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
-      "source": "WRAL"
+      "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
+      "source": "BBC"
     },
     {
-      "title": "How a Trump appointee is trying to keep power over DC projects",
-      "source": "The Hill"
+      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+      "source": "USA Today"
+    },
+    {
+      "title": "Southern California rain totals top 18 inches in some areas. Look up your neighborhood",
+      "source": "KTLA"
     }
   ]
 }
