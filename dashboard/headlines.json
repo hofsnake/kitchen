@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:08:01-06:00",
+  "fetchedAt": "2027-01-01T15:23:00-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "NBC Los Angeles"
     },
     {
-      "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
-      "source": "The Independent"
-    },
-    {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
       "source": "ABC7 New York"
     },
     {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "source": "NPR"
+      "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
+      "source": "The Independent"
+    },
+    {
+      "title": "Southern California rain totals top 18 inches in some areas. Look up your neighborhood",
+      "source": "KTLA"
     }
   ]
 }
