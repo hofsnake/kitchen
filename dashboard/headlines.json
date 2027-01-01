@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T21:06:35-06:00",
+  "fetchedAt": "2026-12-31T21:21:34-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,11 +7,7 @@
       "source": "CBS News"
     },
     {
-      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-      "source": "NPR"
-    },
-    {
-      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+      "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
       "source": "NBC News"
     },
     {
@@ -21,6 +17,10 @@
     {
       "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
       "source": "PBS"
+    },
+    {
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+      "source": "Reuters"
     }
   ]
 }
