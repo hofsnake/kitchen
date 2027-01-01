@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:52:59-06:00",
+  "fetchedAt": "2027-01-01T13:07:59-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,8 +7,8 @@
       "source": "Al Jazeera"
     },
     {
-      "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
-      "source": "BBC"
+      "title": "Live updates: LA faces threat of tornados, flash flooding, thunderstorms",
+      "source": "NBC Los Angeles"
     },
     {
       "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
@@ -19,8 +19,8 @@
       "source": "The Independent"
     },
     {
-      "title": "NWS places Los Angeles in highest risk category, facing threat of 'life-threatening flash flooding': Mayor",
-      "source": "ABC News - Breaking News, Latest News and Videos"
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "source": "NPR"
     }
   ]
 }
