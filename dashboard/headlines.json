@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T16:53:01-06:00",
+  "fetchedAt": "2027-01-01T17:08:00-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "source": "Reuters"
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "source": "AP News"
     },
     {
       "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
       "source": "The Independent"
     },
     {
-      "title": "How a Trump appointee is trying to keep power over DC projects",
-      "source": "The Hill"
-    },
-    {
-      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-      "source": "USA Today"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
+      "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
       "source": "BBC"
+    },
+    {
+      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+      "source": "CBS News"
+    },
+    {
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "source": "Reuters"
     }
   ]
 }
