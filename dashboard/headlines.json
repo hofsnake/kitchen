@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T11:07:47-06:00",
+  "fetchedAt": "2027-01-01T11:22:47-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "source": "Axios"
+    },
     {
       "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
       "source": "Al Jazeera"
@@ -11,16 +15,12 @@
       "source": "Reuters"
     },
     {
-      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-      "source": "USA Today"
-    },
-    {
       "title": "The first day of the Democratic Congress will go like this",
       "source": "Politico"
     },
     {
-      "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
-      "source": "CBS News"
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "source": "Al Jazeera"
     }
   ]
 }
