@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2027-01-01T13:37:59-06:00",
+  "fetchedAt": "2027-01-01T13:53:00-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-      "source": "Axios"
+      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "source": "Al Jazeera"
     },
     {
-      "title": "Live updates: LA faces threat of tornados, flash flooding, thunderstorms",
-      "source": "NBC Los Angeles"
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "source": "Axios"
     },
     {
       "title": "East Village box truck explosion injures 7 on East 10th Street",
@@ -19,8 +19,8 @@
       "source": "The Independent"
     },
     {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "source": "NPR"
+      "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+      "source": "KCRA"
     }
   ]
 }
