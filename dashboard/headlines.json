@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T08:22:47-06:00",
+  "fetchedAt": "2027-01-01T08:37:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "title": "Trump Says Iran is ‘Misbehaving’ as US Denies New Year Strikes",
+      "source": "Newsweek"
+    },
+    {
+      "title": "World welcomes new year with spectacular firework displays - follow live",
       "source": "BBC"
+    },
+    {
+      "title": "The first day of the Democratic Congress will go like this",
+      "source": "Politico"
     },
     {
       "title": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
       "source": "ABC7 Los Angeles"
-    },
-    {
-      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-      "source": "USA Today"
-    },
-    {
-      "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-      "source": "AP News"
     }
   ]
 }
