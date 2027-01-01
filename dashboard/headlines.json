@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:21:34-06:00",
+  "fetchedAt": "2026-12-31T22:36:35-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,12 +7,12 @@
       "source": "CBS News"
     },
     {
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
-      "source": "Reuters"
-    },
-    {
       "title": "California Supreme Court rejects Governor Newsom’s request to commute all death penalty sentences in state",
       "source": "CNN"
+    },
+    {
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "source": "Reuters"
     },
     {
       "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
