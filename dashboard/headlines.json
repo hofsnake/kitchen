@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T11:22:47-06:00",
+  "fetchedAt": "2027-01-01T11:37:47-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-      "source": "Axios"
-    },
     {
       "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
       "source": "Al Jazeera"
     },
     {
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "source": "Reuters"
+      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+      "source": "Axios"
     },
     {
       "title": "The first day of the Democratic Congress will go like this",
       "source": "Politico"
     },
     {
-      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-      "source": "Al Jazeera"
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "source": "Axios"
+    },
+    {
+      "title": "Bryan Kohberger’s sister learned of his arrest during FBI interview: Audio",
+      "source": "NewsNation"
     }
   ]
 }
