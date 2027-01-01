@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T08:07:47-06:00",
+  "fetchedAt": "2027-01-01T08:22:47-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "BBC"
     },
     {
-      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
-      "source": "USA Today"
-    },
-    {
       "title": "Southern California storm: Man who lost home in Eaton Fire has RV demolished by tornado in Altadena",
       "source": "ABC7 Los Angeles"
     },
     {
-      "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
-      "source": "NBC News"
+      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+      "source": "USA Today"
+    },
+    {
+      "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+      "source": "AP News"
     }
   ]
 }
