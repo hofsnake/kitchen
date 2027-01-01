@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2027-01-01T12:07:47-06:00",
+  "fetchedAt": "2027-01-01T12:22:48-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: LA faces threat of tornados, flash flooding, thunderstorms",
-      "source": "NBC Los Angeles"
+      "title": "Trump Says Iran is ‘Misbehaving’ as US Denies New Year Strikes",
+      "source": "Newsweek"
     },
     {
-      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
-      "source": "Axios"
+      "title": "Three hospitalized after truck explodes in New York City, sources say",
+      "source": "NBC News"
     },
     {
       "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
@@ -19,8 +19,8 @@
       "source": "Politico"
     },
     {
-      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-      "source": "AP News"
+      "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+      "source": "KCRA"
     }
   ]
 }
