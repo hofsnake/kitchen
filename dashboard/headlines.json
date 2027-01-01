@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T17:51:35-06:00",
+  "fetchedAt": "2026-12-31T18:06:34-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+      "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve planning meeting",
       "source": "NBC News"
     },
     {
-      "title": "Hundreds turn out to testify against Trump’s Washington DC park renovation",
-      "source": "The Guardian"
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "source": "CNBC"
     },
     {
       "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
       "source": "Reuters"
     },
     {
-      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-      "source": "PBS"
-    },
-    {
       "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
       "source": "AP News"
+    },
+    {
+      "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+      "source": "Reuters"
     }
   ]
 }
