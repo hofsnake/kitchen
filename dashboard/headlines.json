@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T00:06:47-06:00",
+  "fetchedAt": "2027-01-01T07:37:47-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "From Australia to Kenya to South Korea, crowds ring in 2027 with fireworks and hopes for peace",
-      "source": "WBAL-TV"
-    },
     {
       "title": "US raises tariff on Canadian autos, intensifying trade war",
       "source": "Reuters"
     },
     {
-      "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
-      "source": "NBC News"
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "source": "BBC"
     },
     {
-      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-      "source": "PBS"
+      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+      "source": "Axios"
     },
     {
-      "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
-      "source": "AP News"
+      "title": "Trump says he expects Castros to leave Cuba at New Year's Eve bash",
+      "source": "USA Today"
+    },
+    {
+      "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
+      "source": "KCRA"
     }
   ]
 }
