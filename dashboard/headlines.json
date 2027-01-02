@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T19:08:13-06:00",
+  "fetchedAt": "2027-01-01T19:23:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
-      "source": "CNN"
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "source": "NPR"
     },
     {
       "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
       "source": "NBC News"
     },
     {
+      "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+      "source": "AP News"
+    },
+    {
       "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
       "source": "Axios"
     },
     {
-      "title": "Truck explosion in New York City injures eight people",
-      "source": "BBC"
-    },
-    {
-      "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
-      "source": "AP News"
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "source": "The Guardian"
     }
   ]
 }
