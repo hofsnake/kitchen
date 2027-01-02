@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T22:23:12-06:00",
+  "fetchedAt": "2027-01-01T22:38:12-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "The Guardian"
     },
     {
-      "title": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
-      "source": "The Hill"
+      "title": "Truck explosion in New York City injures 8; man charged with reckless endangerment",
+      "source": "CBS News"
     },
     {
-      "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
-      "source": "CNN"
+      "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport after hydraulic issue",
+      "source": "CBS News"
     }
   ]
 }
