@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T21:08:13-06:00",
+  "fetchedAt": "2027-01-01T21:23:12-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "Reuters"
     },
     {
-      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+      "title": "Truck explosion in New York City injures 8; man charged with reckless endangerment",
       "source": "CBS News"
+    },
+    {
+      "title": "Trump escalates Iran attacks, sending oil prices higher",
+      "source": "Politico"
     },
     {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "source": "The Guardian"
     },
     {
-      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
-      "source": "Politico"
-    },
-    {
-      "title": "Plane crash closes Fort Lauderdale-Hollywood airport",
-      "source": "WSB-TV"
+      "title": "Fort Lauderdale-Hollywood International Airport closed due to aircraft emergency, FAA says",
+      "source": "WESH"
     }
   ]
 }
