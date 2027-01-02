@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T23:08:13-06:00",
+  "fetchedAt": "2027-01-01T23:23:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-      "source": "Reuters"
+      "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+      "source": "CNN"
+    },
+    {
+      "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+      "source": "NBC News"
     },
     {
       "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
       "source": "AP News"
     },
     {
+      "title": "Democrats face choice on how hard to fight Iran war",
+      "source": "Politico"
+    },
+    {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "source": "The Guardian"
-    },
-    {
-      "title": "Truck explosion in New York City injures 8; man charged with reckless endangerment",
-      "source": "CBS News"
-    },
-    {
-      "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport after hydraulic issue",
-      "source": "CBS News"
     }
   ]
 }
