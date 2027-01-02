@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T00:08:23-06:00",
+  "fetchedAt": "2027-01-02T05:46:05-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+      "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+      "source": "CNN"
+    },
+    {
+      "title": "East Village box truck explosion injures 8 on East 10th Street",
+      "source": "ABC7 New York"
+    },
+    {
+      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
+      "source": "WISN"
+    },
+    {
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
       "source": "Reuters"
     },
     {
-      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "source": "AP News"
-    },
-    {
-      "title": "Democrats face choice on how hard to fight Iran war",
-      "source": "Politico"
-    },
-    {
-      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
-      "source": "PBS"
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "source": "Axios"
     }
   ]
 }
