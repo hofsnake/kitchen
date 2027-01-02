@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T18:38:12-06:00",
+  "fetchedAt": "2027-01-01T18:53:12-06:00",
   "source": "Google News",
   "items": [
     {
@@ -15,12 +15,12 @@
       "source": "Axios"
     },
     {
-      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "source": "AP News"
+      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
+      "source": "CBS News"
     },
     {
-      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
-      "source": "Reuters"
+      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+      "source": "AP News"
     }
   ]
 }
