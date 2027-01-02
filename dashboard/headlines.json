@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T06:46:04-06:00",
+  "fetchedAt": "2027-01-02T07:01:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "The U.S. and Israel have launched new strikes against Iran",
-      "source": "NPR"
+      "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
+      "source": "Reuters"
     },
     {
-      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
-      "source": "WISN"
+      "title": "The road back to war: Inside Trump's decision to strike Iran again",
+      "source": "Axios"
+    },
+    {
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+      "source": "Politico"
     },
     {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
       "source": "ABC7 New York"
     },
     {
-      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters"
-    },
-    {
-      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-      "source": "Axios"
     }
   ]
 }
