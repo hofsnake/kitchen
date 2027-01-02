@@ -1,17 +1,9 @@
 {
-  "fetchedAt": "2027-01-01T20:53:13-06:00",
+  "fetchedAt": "2027-01-01T21:08:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US-Israeli attacks targeted Iran’s top leaders as well as suspected chemical weapons sites: Live updates",
-      "source": "CNN"
-    },
-    {
-      "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
-      "source": "NBC News"
-    },
-    {
-      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
       "source": "Reuters"
     },
     {
@@ -21,6 +13,14 @@
     {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "source": "The Guardian"
+    },
+    {
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+      "source": "Politico"
+    },
+    {
+      "title": "Plane crash closes Fort Lauderdale-Hollywood airport",
+      "source": "WSB-TV"
     }
   ]
 }
