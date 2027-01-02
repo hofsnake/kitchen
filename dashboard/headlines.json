@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2027-01-02T07:16:04-06:00",
+  "fetchedAt": "2027-01-02T07:31:04-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Iran retaliates across Middle East after US and Israel reignite war",
-      "source": "CNN"
-    },
     {
       "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
       "source": "Axios"
     },
     {
-      "title": "Box truck explodes on East Village street, injuring 8 as nearby buildings are checked for stability",
-      "source": "ABC7 New York"
+      "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+      "source": "NBC News"
     },
     {
       "title": "US restricts China's access to AI chips following Nvidia scandal",
@@ -21,6 +17,10 @@
     {
       "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
       "source": "WISN"
+    },
+    {
+      "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
+      "source": "CBS News"
     }
   ]
 }
