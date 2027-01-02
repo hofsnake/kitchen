@@ -1,10 +1,18 @@
 {
-  "fetchedAt": "2027-01-02T08:46:04-06:00",
+  "fetchedAt": "2027-01-02T09:01:05-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-      "source": "Axios"
+      "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
+      "source": "DW.com"
+    },
+    {
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+      "source": "Politico"
+    },
+    {
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "source": "The Guardian"
     },
     {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
@@ -13,14 +21,6 @@
     {
       "title": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters"
-    },
-    {
-      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-      "source": "The Guardian"
-    },
-    {
-      "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
-      "source": "CBS News"
     }
   ]
 }
