@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T09:01:05-06:00",
+  "fetchedAt": "2027-01-02T09:16:04-06:00",
   "source": "Google News",
   "items": [
-    {
-      "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
-      "source": "DW.com"
-    },
-    {
-      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
-      "source": "Politico"
-    },
     {
       "title": "White House intelligence release offers little to back Trump justification for Iran attack",
       "source": "The Guardian"
     },
     {
-      "title": "East Village box truck explosion injures 8 on East 10th Street",
-      "source": "ABC7 New York"
+      "title": "US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say",
+      "source": "POLITICO.eu"
     },
     {
       "title": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters"
+    },
+    {
+      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
+      "source": "WISN"
+    },
+    {
+      "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
+      "source": "CBS News"
     }
   ]
 }
