@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T07:01:04-06:00",
+  "fetchedAt": "2027-01-02T07:16:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
-      "source": "Reuters"
+      "title": "Iran retaliates across Middle East after US and Israel reignite war",
+      "source": "CNN"
     },
     {
-      "title": "The road back to war: Inside Trump's decision to strike Iran again",
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
       "source": "Axios"
     },
     {
-      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
-      "source": "Politico"
-    },
-    {
-      "title": "East Village box truck explosion injures 8 on East 10th Street",
+      "title": "Box truck explodes on East Village street, injuring 8 as nearby buildings are checked for stability",
       "source": "ABC7 New York"
     },
     {
       "title": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters"
+    },
+    {
+      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
+      "source": "WISN"
     }
   ]
 }
