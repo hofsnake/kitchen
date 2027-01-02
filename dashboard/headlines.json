@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T21:38:12-06:00",
+  "fetchedAt": "2027-01-01T21:53:12-06:00",
   "source": "Google News",
   "items": [
     {
@@ -11,16 +11,16 @@
       "source": "The Guardian"
     },
     {
-      "title": "Truck explosion in New York City injures 8; man charged with reckless endangerment",
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "source": "NPR"
+    },
+    {
+      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
       "source": "CBS News"
     },
     {
       "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
       "source": "Politico"
-    },
-    {
-      "title": "Plane crash closes Fort Lauderdale-Hollywood airport",
-      "source": "WSB-TV"
     }
   ]
 }
