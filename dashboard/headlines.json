@@ -1,7 +1,11 @@
 {
-  "fetchedAt": "2027-01-02T06:16:07-06:00",
+  "fetchedAt": "2027-01-02T06:31:05-06:00",
   "source": "Google News",
   "items": [
+    {
+      "title": "Iran retaliates across Middle East after US and Israel reignite war",
+      "source": "CNN"
+    },
     {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
       "source": "ABC7 New York"
@@ -15,12 +19,8 @@
       "source": "Reuters"
     },
     {
-      "title": "Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River",
-      "source": "ABC7 Los Angeles"
-    },
-    {
-      "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-      "source": "France 24"
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "source": "Axios"
     }
   ]
 }
