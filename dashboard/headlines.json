@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2027-01-01T23:53:23-06:00",
+  "fetchedAt": "2027-01-02T00:08:23-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Live updates: U.S., Israel launch new strikes against Iran",
-      "source": "PBS"
+      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+      "source": "Reuters"
     },
     {
       "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
@@ -15,12 +15,12 @@
       "source": "Politico"
     },
     {
-      "title": "Planning commission advances Trump projects in a marathon New Year’s Eve meeting",
-      "source": "NPR"
-    },
-    {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "source": "The Guardian"
+    },
+    {
+      "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+      "source": "PBS"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T22:08:12-06:00",
+  "fetchedAt": "2027-01-02T00:08:23-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,17 +8,17 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "post",
-        "statusText": "Final",
-        "start": "2027-01-02T01:30:00Z",
+        "state": "pre",
+        "statusText": "Scheduled",
+        "start": "2027-01-03T00:30:00Z",
         "timeTbd": false,
         "homeAway": "away",
-        "opponent": "Rockets",
-        "opponentName": "Houston Rockets",
-        "opponentAbbr": "HOU",
+        "opponent": "Hawks",
+        "opponentName": "Atlanta Hawks",
+        "opponentAbbr": "ATL",
         "usAbbr": "DAL",
-        "scoreUs": "114",
-        "scoreThem": "104"
+        "scoreUs": null,
+        "scoreThem": null
       }
     },
     {
