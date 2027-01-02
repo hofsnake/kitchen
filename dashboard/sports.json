@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T19:38:12-06:00",
+  "fetchedAt": "2027-01-01T19:53:12-06:00",
   "source": "ESPN",
   "teams": [
     {
@@ -8,8 +8,8 @@
       "league": "NBA",
       "ok": true,
       "game": {
-        "state": "pre",
-        "statusText": "Scheduled",
+        "state": "in",
+        "statusText": "6:13 - 1st",
         "start": "2027-01-02T01:30:00Z",
         "timeTbd": false,
         "homeAway": "away",
@@ -17,8 +17,8 @@
         "opponentName": "Houston Rockets",
         "opponentAbbr": "HOU",
         "usAbbr": "DAL",
-        "scoreUs": null,
-        "scoreThem": null
+        "scoreUs": "14",
+        "scoreThem": "6"
       }
     },
     {
