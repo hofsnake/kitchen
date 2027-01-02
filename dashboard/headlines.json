@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2027-01-02T08:31:04-06:00",
+  "fetchedAt": "2027-01-02T08:46:04-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Trump to hold news conference on renewed attacks on Iran",
-      "source": "NPR"
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "source": "Axios"
+    },
+    {
+      "title": "East Village box truck explosion injures 8 on East 10th Street",
+      "source": "ABC7 New York"
     },
     {
       "title": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters"
-    },
-    {
-      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
-      "source": "WISN"
     },
     {
       "title": "White House intelligence release offers little to back Trump justification for Iran attack",
