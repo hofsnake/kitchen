@@ -1,18 +1,14 @@
 {
-  "fetchedAt": "2027-01-02T06:01:05-06:00",
+  "fetchedAt": "2027-01-02T06:16:07-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Iran retaliates across Middle East after US and Israel reignite war",
-      "source": "CNN"
-    },
-    {
-      "title": "Brendan Dassey commutation news: Wisconsin Governor Tony Evers commutes life sentence of Netflix's 'Making a Murderer' subject",
-      "source": "ABC7 Chicago"
-    },
-    {
       "title": "East Village box truck explosion injures 8 on East 10th Street",
       "source": "ABC7 New York"
+    },
+    {
+      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
+      "source": "WISN"
     },
     {
       "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
@@ -21,6 +17,10 @@
     {
       "title": "Reported levee failure causes life-threatening flooding in Victorville, Hesperia along Mojave River",
       "source": "ABC7 Los Angeles"
+    },
+    {
+      "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+      "source": "France 24"
     }
   ]
 }
