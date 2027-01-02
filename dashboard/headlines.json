@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T18:08:00-06:00",
+  "fetchedAt": "2027-01-01T18:23:12-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
       "source": "Reuters"
-    },
-    {
-      "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
-      "source": "NBC News"
-    },
-    {
-      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-      "source": "Axios"
     },
     {
       "title": "New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains",
       "source": "AP News"
     },
     {
-      "title": "Truck explosion in New York City injures eight people",
-      "source": "BBC"
+      "title": "East Village box truck explosion injures 8 on East 10th Street",
+      "source": "ABC7 New York"
+    },
+    {
+      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "source": "CNN"
+    },
+    {
+      "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+      "source": "CBS News"
     }
   ]
 }
