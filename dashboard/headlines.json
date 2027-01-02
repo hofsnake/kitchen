@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T09:31:05-06:00",
+  "fetchedAt": "2027-01-02T09:46:05-06:00",
   "source": "Google News",
   "items": [
     {
@@ -7,20 +7,20 @@
       "source": "DW.com"
     },
     {
-      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-      "source": "The Guardian"
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "source": "PBS"
     },
     {
       "title": "US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say",
       "source": "POLITICO.eu"
     },
     {
-      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
-      "source": "Politico"
-    },
-    {
       "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
       "source": "CBS News"
+    },
+    {
+      "title": "East Village box truck explosion injures 8 on East 10th Street",
+      "source": "ABC7 New York"
     }
   ]
 }
