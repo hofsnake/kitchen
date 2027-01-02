@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-02T07:46:05-06:00",
-  "source": "NPR",
+  "fetchedAt": "2027-01-02T08:01:05-06:00",
+  "source": "Google News",
   "items": [
     {
-      "title": "Trump to hold news conference on renewed attacks on Iran",
-      "source": "NPR"
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "source": "Axios"
     },
     {
-      "title": "What to do if you're having trouble getting your estrogen patch",
-      "source": "NPR"
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "source": "Reuters"
     },
     {
-      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-      "source": "NPR"
+      "title": "Wisconsin governor grants early release for 'Making a Murderer' subject Brendan Dassey",
+      "source": "WISN"
     },
     {
-      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-      "source": "NPR"
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "source": "Al Jazeera"
     },
     {
-      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-      "source": "NPR"
+      "title": "New Year's storm batters California with flash floods, tornadoes and a mountain blizzard",
+      "source": "CBS News"
     }
   ]
 }
