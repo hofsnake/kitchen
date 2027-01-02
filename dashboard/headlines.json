@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T18:23:12-06:00",
+  "fetchedAt": "2027-01-01T18:38:12-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "source": "Reuters"
-    },
-    {
-      "title": "New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains",
-      "source": "AP News"
-    },
-    {
-      "title": "East Village box truck explosion injures 8 on East 10th Street",
-      "source": "ABC7 New York"
-    },
-    {
-      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
       "source": "CNN"
     },
     {
-      "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
-      "source": "CBS News"
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "source": "AP News"
+    },
+    {
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "source": "Axios"
+    },
+    {
+      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+      "source": "AP News"
+    },
+    {
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "source": "Reuters"
     }
   ]
 }
