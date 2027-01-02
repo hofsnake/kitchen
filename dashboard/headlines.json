@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2027-01-01T20:08:12-06:00",
+  "fetchedAt": "2027-01-01T20:23:12-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
-      "source": "CNN"
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "source": "Reuters"
     },
     {
       "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
@@ -15,8 +15,8 @@
       "source": "AP News"
     },
     {
-      "title": "Truck explosion in New York City injures 8; mayor says blast appears accidental",
-      "source": "CBS News"
+      "title": "Truck explosion in New York City injures eight people",
+      "source": "BBC"
     },
     {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
