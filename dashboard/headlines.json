@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T20:23:12-06:00",
+  "fetchedAt": "2027-01-01T20:38:13-06:00",
   "source": "Google News",
   "items": [
     {
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "source": "Reuters"
+      "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+      "source": "CBS News"
     },
     {
       "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
       "source": "NBC News"
     },
     {
-      "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
-      "source": "AP News"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
-      "source": "BBC"
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "source": "Reuters"
     },
     {
       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
       "source": "The Guardian"
+    },
+    {
+      "title": "Plane crash closes Fort Lauderdale-Hollywood airport",
+      "source": "WSB-TV"
     }
   ]
 }
